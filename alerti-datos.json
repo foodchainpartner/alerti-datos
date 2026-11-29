@@ -1,6 +1,115 @@
 {
- "revisado": "2026-11-25",
+ "revisado": "2026-11-29",
  "reg": [
+  {
+   "fecha": "2026-11-27",
+   "titulo": "España: Eroski amplía el retiro de huevos tras confirmar Salmonella en el productor",
+   "texto": "Eroski anunció el 27 de noviembre la retirada de huevos de marca propia suministrados por Larrabe Oilotegia, después de que se confirmara Salmonella en las instalaciones del productor el 26 de noviembre. Afecta a cinco referencias de huevos de suelo (lote L0222F, consumo preferente entre el 27 de noviembre y el 13 de diciembre) y a cuatro de jaula (lote L0233F, todas las unidades). Es la ampliación de una retirada preventiva del 17 de noviembre y de otra del 25 de noviembre. La compañía dice que todos los huevos afectados ya están fuera del mercado.",
+   "revisar": "Si compras o distribuyes huevos y ovoproductos en España, pide a tu proveedor el origen de la granja y confirma que no recibiste esos lotes.",
+   "markets": [
+    "es",
+    "eu"
+   ],
+   "topics": [
+    "micro"
+   ],
+   "cats": [
+    "huevos"
+   ],
+   "fuente": [
+    "Redacción Médica",
+    "https://www.redaccionmedica.com/nutricion/20261127/retirados-del-mercado-en-espana-varios-lotes-de-huevos-suelo-jaula-por-posible-salmonela/367134_0.html"
+   ],
+   "en": {
+    "titulo": "Spain: Eroski expands its egg recall after Salmonella is confirmed at the producer",
+    "texto": "On 27 November Eroski announced the withdrawal of own-brand eggs supplied by Larrabe Oilotegia, after Salmonella was confirmed at the producer's facilities on 26 November. It covers five free-range egg references (lot L0222F, best before between 27 November and 13 December) and four caged-hen references (lot L0233F, all units). It expands a precautionary recall of 17 November and another on 25 November. The company says all affected eggs are already off the market.",
+    "revisar": "If you buy or distribute eggs and egg products in Spain, ask your supplier for the farm of origin and confirm you did not receive those lots."
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "titulo": "UE: el reglamento contra la deforestación pone a los importadores europeos como \"policía de frontera\" para la carne y la soya del Mercosur",
+   "texto": "Según La Nación (27 de noviembre), el Reglamento (UE) 1115/2023 sobre productos libres de deforestación se aplicaría a partir de enero de 2027, tras dos aplazamientos. Cubre, entre otros, carne vacuna y soya. Los importadores europeos deberán verificar el origen y trasladar las exigencias a sus proveedores. La trazabilidad pasa a ser la condición para mantener el acceso. Argentina está clasificada como riesgo estándar y pide pasar a riesgo bajo. Polonia, Hungría y Malta aún no designaron organismos de control.",
+   "revisar": "Si exportas carne o soya a la UE, confirma con tu importador qué sistema de trazabilidad y qué datos de origen te va a pedir.",
+   "markets": [
+    "eu",
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "cereales"
+   ],
+   "fuente": [
+    "La Nación",
+    "https://lanacion.com.ar/economia/campo/policia-de-frontera-los-importadores-europeos-admiten-que-tendran-un-rol-sin-precedentes-por-una-nid27112026"
+   ],
+   "en": {
+    "titulo": "EU: the deforestation regulation makes European importers a \"border police\" for Mercosur beef and soy",
+    "texto": "According to La Nación (27 November), Regulation (EU) 1115/2023 on deforestation-free products would apply from January 2027, after two postponements. It covers, among others, beef and soy. European importers will have to verify origin and pass the requirements on to their suppliers. Traceability becomes the condition for keeping access. Argentina is classed as standard risk and is asking to move to low risk. Poland, Hungary and Malta have not yet designated control bodies.",
+    "revisar": "If you export beef or soy to the EU, confirm with your importer which traceability system and origin data it will ask you for."
+   }
+  },
+  {
+   "fecha": "2026-11-27",
+   "titulo": "UE y Mercosur: Macron llama \"dopada\" a la carne bovina brasileña y las entidades rurales del bloque responden",
+   "texto": "Según Ámbito (27 de noviembre), Emmanuel Macron dijo ante productores franceses que la carne bovina del Mercosur, en particular la brasileña, es \"dopada\" y entra a Europa sin cumplir las normas del bloque, y que Francia buscará reforzar los controles sanitarios. La UE aplica desde principios de septiembre de 2026 una restricción a varios productos de origen animal de Brasil, entre ellos carne bovina y aviar. El gobierno de Brasil rechazó los dichos. Diez entidades rurales de Brasil, Argentina, Paraguay, Uruguay, Chile y Bolivia pidieron criterios objetivos y proporcionales.",
+   "revisar": "Si exportas carne al mercado europeo, prepara documentación sanitaria completa: los controles pueden endurecerse.",
+   "markets": [
+    "eu",
+    "br",
+    "mercosur",
+    "ar",
+    "uy",
+    "py"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes"
+   ],
+   "fuente": [
+    "Ámbito",
+    "https://www.ambito.com/mundo/emmanuel-macron-califico-dopada-la-carne-brasil-y-genero-el-repudio-del-gobierno-lula-y-del-mercosur-n6350258"
+   ],
+   "en": {
+    "titulo": "EU and Mercosur: Macron calls Brazilian beef \"doped\" and the bloc's farm groups respond",
+    "texto": "According to Ámbito (27 November), Emmanuel Macron told French producers that Mercosur beef, particularly Brazilian, is \"doped\" and enters Europe without meeting the bloc's rules, and that France will seek to strengthen sanitary controls. Since early September 2026 the EU has applied a restriction on several animal-origin products from Brazil, including beef and poultry. Brazil's government rejected the remarks. Ten farm groups from Brazil, Argentina, Paraguay, Uruguay, Chile and Bolivia asked for objective and proportionate criteria.",
+    "revisar": "If you export beef to the European market, prepare complete sanitary documentation: controls may tighten."
+   }
+  },
+  {
+   "fecha": "2026-11-26",
+   "titulo": "México: Cofepris alerta por Ozempic, Saxenda, semaglutida y filgrastim falsificados, y por el untable Duvalín",
+   "texto": "Cofepris emitió alertas el 26 de noviembre por productos falsificados o ilegales. Incluyen Ozempic 2 mg con logotipo de Helix Labs, un fabricante sin registro en México, y Ozempic 0,25 y 0,5 mg de los lotes PP5K617 y PP7K381. También Saxenda lote MZF3L04, semaglutida genérica sin registro, y Filatil (filgrastim) lote 8515240918. Alertó además por Duvalín Untable de 900 g de cualquier lote, descontinuado desde 2021. Pide no comprar ni usar estos productos y verificar la autorización sanitaria de comercios y distribuidores.",
+   "revisar": "Si distribuyes medicamentos o alimentos en México, revisa que tus lotes y tus canales de venta estén autorizados y que no aparezcan en estas alertas.",
+   "markets": [
+    "mx"
+   ],
+   "topics": [
+    "fraude"
+   ],
+   "cats": [
+    "farmacia",
+    "cacaocafe"
+   ],
+   "fuente": [
+    "Infobae",
+    "https://www.infobae.com/mexico/2026/11/27/cofepris-emite-alerta-por-medicamentos-y-productos-falsificados-ozempic-y-hasta-duvalin-en-la-lista/"
+   ],
+   "en": {
+    "titulo": "Mexico: Cofepris warns of counterfeit Ozempic, Saxenda, semaglutide and filgrastim, and of Duvalín spread",
+    "texto": "On 26 November Cofepris issued alerts on counterfeit or illegal products. They include Ozempic 2 mg bearing the Helix Labs logo, a manufacturer with no registration in Mexico, and Ozempic 0.25 and 0.5 mg from lots PP5K617 and PP7K381. Also Saxenda lot MZF3L04, unregistered generic semaglutide and Filatil (filgrastim) lot 8515240918. It also warned about Duvalín spread in 900 g packs of any lot, discontinued since 2021. It asks people not to buy or use these products and to check the health authorisation of shops and distributors.",
+    "revisar": "If you distribute medicines or food in Mexico, check that your lots and sales channels are authorised and do not appear in these alerts."
+   }
+  },
   {
    "fecha": "2026-11-25",
    "titulo": "España: la AESAN alerta por fragmentos de vidrio en frutos secos y pipas de varias marcas",
@@ -57,265 +166,34 @@
     "texto": "The Trade Committee of the Interim Agreement met in Montevideo, according to Noticias Agropecuarias (23 November). Between May and September, Brazil exported US$12.21 billion of agricultural products to the EU (+14.8%), with the meat complex up 103.5% in value. Uruguay shipped US$860 million, but only US$38 million used the agreement's preferences. The 99,000-tonne beef quota at 7.5% has no split yet: Paraguay proposes equal shares, while Argentina, Brazil and Uruguay want a proportional criterion. EU sanitary and environmental requirements, such as traceability and the deforestation regulation, are still pending. The next meeting, with ministers, is on 3 December in Montevideo.",
     "revisar": "If you export meat, honey, rice, soy or fish to the EU, check whether your product uses the agreement's preference and what traceability you are asked for."
    }
-  },
+  }
+ ],
+ "emp": [
   {
-   "fecha": "2026-11-21",
-   "titulo": "UE y Reino Unido cierran un pacto sanitario y fitosanitario que reduciría los controles en frontera desde marzo de 2028",
-   "texto": "La UE y el Reino Unido concluyeron la negociación de tres acuerdos, entre ellos el pacto sanitario y fitosanitario para el comercio agroalimentario, según Prensa Mercosur (21 de noviembre). Permitiría reducir los controles fronterizos de alimentos a partir del 1 de marzo de 2028. Las partes prevén firmar los tres acuerdos a la vez, pero aún no hay calendario de entrada en vigor.",
-   "revisar": "Si exportas alimentos de origen animal o vegetal al Reino Unido o a la UE, sigue este pacto: podría cambiar certificados y controles en frontera.",
+   "fecha": "2026-11-24",
+   "tipo": "compra",
+   "empresa": "Sanofi / Insmed",
    "markets": [
-    "eu",
-    "uk"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "Prensa Mercosur",
-    "https://prensamercosur.org/2026/11/21/reino-unido-ue-y-reino-unido-acuerdan-facilitar-comercio-agroalimentario-y-movilidad-juvenil/"
-   ],
-   "en": {
-    "titulo": "EU and UK conclude a sanitary and phytosanitary pact that would cut border checks from March 2028",
-    "texto": "The EU and the UK concluded negotiations on three agreements, including the sanitary and phytosanitary pact for agri-food trade, according to Prensa Mercosur (21 November). It would allow border checks on food to be reduced from 1 March 2028. The parties plan to sign all three agreements together, but there is no entry-into-force date yet.",
-    "revisar": "If you export food of animal or plant origin to the UK or the EU, follow this pact: it could change certificates and border checks."
-   }
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "Argentina: nuevas reglas para la carne de la cuota 481 a la Unión Europea y vigilancia de empaques de ajo que exportan a Brasil",
-   "texto": "Según Bichos de Campo, el Boletín Oficial publicó el 20 de noviembre la Resolución 2003/2026 para la carne de la cuota 481 de la UE y la Resolución 957/2026 del SENASA para el ajo a Brasil. En la cuota 481, los animales se faenan primero y por tropa, las medias reses y los cortes se mantienen separados, el producto se identifica con la letra W y puede quedar excluido de la cuota si se incumple. En el ajo, el SENASA clasifica cada empaque por riesgo, exige el sistema SIG-APP, envases con información en portugués y vigila a quienes acumulen tres rechazos de Brasil. La nota no indica desde cuándo rigen.",
-   "revisar": "Si exportas carne a la UE por la cuota 481 o ajo a Brasil, confirma en el Boletín Oficial la fecha de vigencia y revisa la separación de lotes, el etiquetado y tu historial de rechazos.",
-   "markets": [
-    "ar",
-    "ue",
-    "br",
-    "mercosur"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes",
-    "frescos"
-   ],
-   "fuente": [
-    "Bichos de Campo",
-    "https://bichosdecampo.com/una-de-carne-y-otra-de-ajo-el-gobierno-refuerza-la-trazabilidad-de-la-cuota-481-y-pone-bajo-vigilancia-a-los-empaques-que-exportan-a-brasil/"
-   ],
-   "en": {
-    "titulo": "Argentina: new rules for beef under EU quota 481 and tighter oversight of garlic packers exporting to Brazil",
-    "texto": "According to Bichos de Campo, the Official Gazette published Resolution 2003/2026 for beef under EU quota 481 and SENASA Resolution 957/2026 for garlic to Brazil on 20 November. Under quota 481, animals are slaughtered first and by lot, carcasses and cuts are kept separate, product is marked with the letter W, and non-compliance can exclude it from the quota. For garlic, SENASA classifies each packing house by risk, requires the SIG-APP system and packaging information in Portuguese, and monitors packers with three rejections from Brazil. The article does not say when they take effect.",
-    "revisar": "If you export beef to the EU under quota 481 or garlic to Brazil, confirm the effective date in the Official Gazette and review lot separation, labelling and your rejection record."
-   }
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "España: la AESAN retira huevos Eroski por Salmonella Enteritidis tras cuatro casos en el País Vasco",
-   "texto": "La AESAN publicó el 20 de noviembre una alerta por huevos frescos de gallinas sueltas (tamaños M, L y XL, envases de 6, 12 y 18) de la marca Eroski, por posible Salmonella Enteritidis. Hay cuatro casos de salmonelosis en el País Vasco, con dos personas hospitalizadas. Los lotes empiezan por 0222F, con consumo preferente entre el 22 de noviembre y el 1 de diciembre, y se distribuyeron en ocho comunidades autónomas.",
-   "revisar": "Si exportas o compras huevos y ovoproductos de España, confirma con tu proveedor que no tiene lotes con ese código y revisa tu trazabilidad.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "micro"
-   ],
-   "cats": [
-    "huevos"
-   ],
-   "fuente": [
-    "Voz de Almería",
-    "https://www.lavozdealmeria.com/sociedad/salud/711549/alerta-sanitaria-retiran-huevos-conocida-marca-supermercados-salmonella.html"
-   ],
-   "en": {
-    "titulo": "Spain: AESAN withdraws Eroski eggs over Salmonella Enteritidis after four cases in the Basque Country",
-    "texto": "AESAN issued an alert on 20 November for fresh free-range eggs (sizes M, L and XL, packs of 6, 12 and 18) sold under the Eroski brand, over possible Salmonella Enteritidis. There are four salmonellosis cases in the Basque Country, with two people hospitalised. Lots start with 0222F, with best-before dates from 22 November to 1 December, and were distributed across eight autonomous communities.",
-    "revisar": "If you export or buy eggs and egg products from Spain, confirm with your supplier that it holds no lots with that code and check your traceability."
-   }
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "España: la AESAN retira seis helados La Quindianita por alérgenos que no figuran en la etiqueta",
-   "texto": "La AESAN comunicó el 20 de noviembre el retiro de seis variedades de helados La Quindianita (110 g): chocolate, yogur de maracuyá y yogur de mora con soya no declarada, maní con cacahuete no declarado, y ron con pasas y dulce de leche con sulfitos no declarados. Afecta a todos los envases de esas variedades sin el alérgeno en la etiqueta, no a un lote concreto. Se distribuyeron en Andalucía, Aragón, Cataluña y Madrid. La alerta llegó por el sistema de intercambio rápido SCIRI.",
-   "revisar": "Si importas o produces helados, postres o productos con soya, maní o sulfitos, revisa que la declaración de alérgenos coincida con la fórmula real de cada variedad.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "etiquetado"
-   ],
-   "cats": [
-    "lacteos"
-   ],
-   "fuente": [
-    "La Región",
-    "https://www.laregion.es/salud/alerta-alimentaria-retiran-mercado-seis_1_20261120-4501782.html"
-   ],
-   "en": {
-    "titulo": "Spain: AESAN withdraws six La Quindianita ice creams over allergens missing from the label",
-    "texto": "AESAN reported on 20 November the withdrawal of six La Quindianita ice cream varieties (110 g): chocolate, passion fruit yogurt and blackberry yogurt with undeclared soy, peanut with undeclared peanut, and rum raisin and dulce de leche with undeclared sulphites. It covers all packs of those varieties lacking the allergen on the label, not one lot. They were distributed in Andalusia, Aragon, Catalonia and Madrid. The alert came through the SCIRI rapid exchange system.",
-    "revisar": "If you import or make ice cream, desserts or products with soy, peanut or sulphites, check that the allergen declaration matches the real formula of each variety."
-   }
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "EE.UU.: Fresh & Ready amplía el retiro de sándwiches de biscuit por Listeria en siete estados",
-   "texto": "Fresh & Ready Foods amplió el 20 de noviembre su retiro del 8 de noviembre, tras la ampliación del retiro de C.H. Guenther & Son. Suma el biscuit con salchicha, huevo y queso (5,7 oz) y el biscuit con salsa gravy de salchicha (9,5 oz), hechos en Longview, Texas y distribuidos entre el 15 de octubre y el 11 de noviembre en Alabama, Arkansas, Luisiana, Misisipi, Oklahoma, Tennessee y Texas. No se han reportado enfermedades hasta ahora.",
-   "revisar": "Si compras panificados o masas listas de proveedores estadounidenses, pide la lista de sus proveedores de biscuits y revisa la trazabilidad por lote.",
-   "markets": [
-    "us"
-   ],
-   "topics": [
-    "micro"
-   ],
-   "cats": [
-    "cereales",
-    "carnes"
-   ],
-   "fuente": [
-    "Food Safety News",
-    "https://www.foodsafetynews.com/2026/11/fresh-ready-expands-recall-of-biscuit-sandwiches-because-of-listeria-risk/"
-   ],
-   "en": {
-    "titulo": "US: Fresh & Ready expands biscuit sandwich recall over Listeria across seven states",
-    "texto": "Fresh & Ready Foods expanded on 20 November its 8 November recall, following the expansion of the C.H. Guenther & Son recall. It adds the sausage, egg and cheese biscuit sandwich (5.7 oz) and the biscuit with sausage gravy (9.5 oz), made in Longview, Texas and distributed between 15 October and 11 November in Alabama, Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee and Texas. No illnesses have been reported to date.",
-    "revisar": "If you buy bakery items or ready dough from US suppliers, ask for their list of biscuit suppliers and check lot traceability."
-   }
-  },
-  {
-   "fecha": "2026-11-20",
-   "titulo": "México y UE: productores de EE.UU. reclaman por los nombres de quesos protegidos en el acuerdo con México",
-   "texto": "Según Expansión (20 de noviembre), productores lácteos estadounidenses llevaron a la revisión del T-MEC sus reclamos contra las indicaciones geográficas que la UE negoció con México, como feta, asiago y gruyere. La UE busca proteger 568 indicaciones geográficas, 336 de ellas de alimentos y bebidas. El acuerdo modernizado UE-México se firmó el 22 de mayo de 2026 y aún no entra en vigor. Términos como cheddar, gouda y mozzarella seguirán permitidos en México.",
-   "revisar": "Si vendes quesos o lácteos a México, revisa si el nombre de tu producto estará protegido y si tendrías que cambiar etiqueta o denominación.",
-   "markets": [
-    "mx",
-    "eu",
     "us",
-    "tmec"
-   ],
-   "topics": [
-    "etiquetado",
-    "cambios"
+    "eu"
    ],
    "cats": [
-    "lacteos"
+    "farmacia"
    ],
+   "titulo": "Sanofi compra la biofarmacéutica estadounidense Insmed por unos US$ 41.000 millones",
+   "texto": "Sanofi adquirirá Insmed Incorporated por 175 dólares en efectivo por acción, una prima del 23,8%, lo que suma unos 41.000 millones de dólares (37.600 millones de euros). Insmed tiene los medicamentos Brinsupri y Arikayce y una cartera en desarrollo. Ambos consejos aprobaron la operación. Falta la aprobación de los accionistas de Insmed y las autorizaciones regulatorias de EE. UU. y otros países. El cierre se prevé en el primer semestre de 2027.",
+   "senal": "Una compra de esta escala suele traer auditorías, cambios de proveedores y nuevos requisitos de calidad en la cadena de suministro.",
    "fuente": [
-    "Expansión",
-    "https://expansion.mx/economia/2026/11/20/disputa-quesos-mexico-union-europea-tmec"
+    "El Español",
+    "https://elespanol.com/invertia/observatorios/sanidad/20261124/farmaceutica-francesa-sanofi-comprara-insmed-millones-euros/1003744469596_0.html"
    ],
    "en": {
-    "titulo": "Mexico and EU: US producers object to cheese names protected in the EU-Mexico agreement",
-    "texto": "According to Expansión (20 November), US dairy producers took their objections to the geographical indications the EU negotiated with Mexico, such as feta, asiago and gruyere, to the USMCA review. The EU seeks to protect 568 geographical indications, 336 of them for food and drink. The modernised EU-Mexico agreement was signed on 22 May 2026 and is not yet in force. Terms such as cheddar, gouda and mozzarella will remain allowed in Mexico.",
-    "revisar": "If you sell cheese or dairy to Mexico, check whether your product name will be protected and whether you would need to change the label or name."
-   }
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "Argentina: el SENASA prohíbe los promotores de crecimiento con betaagonistas, como la ractopamina en cerdos",
-   "texto": "La Resolución 956/2026, publicada el 18 de noviembre en el Boletín Oficial, prohíbe en todo el país el uso y la venta de productos veterinarios promotores de crecimiento que contengan sustancias betaagonistas o de acción tirostática. Elimina la excepción que permitía la ractopamina en cerdos y deroga la Resolución 148/2006. Rige desde su publicación. Según Urgente24, el cambio busca cumplir exigencias de la Unión Europea en el marco del acuerdo con el Mercosur.",
-   "revisar": "Si exportas carne de cerdo u otras carnes desde Argentina, revisa con tus proveedores de animales que no se use ractopamina ni otros betaagonistas, y cómo separas lotes.",
-   "markets": [
-    "ar",
-    "mercosur",
-    "ue"
-   ],
-   "topics": [
-    "limites"
-   ],
-   "cats": [
-    "carnes"
-   ],
-   "fuente": [
-    "Boletín Oficial de Argentina, Resolución 956/2026 de SENASA",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/350501/20261118"
-   ],
-   "en": {
-    "titulo": "Argentina: SENASA bans growth promoters containing beta-agonists, such as ractopamine in pigs",
-    "texto": "Resolution 956/2026, published in the Official Gazette on 18 November, bans nationwide the use and sale of veterinary growth promoter products that contain beta-agonist or thyrostatic substances. It removes the exception that allowed ractopamine in pigs and repeals Resolution 148/2006. It applies from publication. According to Urgente24, the change aims to meet European Union requirements under the agreement with Mercosur.",
-    "revisar": "If you export pork or other meat from Argentina, check with your animal suppliers that ractopamine and other beta-agonists are not used, and how you separate lots."
-   }
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "Argentina: el SENASA prohíbe fumigar granos durante la carga y el transporte y endurece los requisitos de exportación",
-   "texto": "La Resolución 955/2026 del SENASA, aprobada el 17 de noviembre y vigente desde el 18, prohíbe aplicar fumigantes durante la carga de granos en camiones y vagones y durante el transporte al destino, salvo ciertos contenedores herméticos sellados por Aduana. En bodegas de barcos solo se permite fosfuro de aluminio o de magnesio, y queda prohibido el bromuro de metilo. Las empresas que hacen el tratamiento oficial deben cumplir condiciones sobre directores técnicos, operadores autorizados y equipos de medición calibrados. Datos de Saladillo Campo; el texto completo está en el Boletín Oficial.",
-   "revisar": "Si exportas granos desde Argentina, revisa con tu empresa fumigadora y tu terminal cómo cambian los tratamientos, la documentación y los tiempos de embarque.",
-   "markets": [
-    "ar",
-    "mercosur"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "cereales"
-   ],
-   "fuente": [
-    "Saladillo Campo",
-    "https://saladillocampo.com.ar/blog/2026/11/19/senasa-endurece-los-controles-para-exportar-granos-que-cambia-y-como-impacta-en-el-negocio/"
-   ],
-   "en": {
-    "titulo": "Argentina: SENASA bans fumigating grain during loading and transport and tightens export requirements",
-    "texto": "SENASA Resolution 955/2026, approved on 17 November and in force from the 18th, bans applying fumigants while grain is loaded into trucks and wagons and during transport to destination, except for certain hermetic containers sealed by Customs. In ship holds only aluminium or magnesium phosphide is allowed, and methyl bromide is prohibited. Companies carrying out the official treatment must meet conditions on technical directors, authorised operators and calibrated measuring equipment. Details from Saladillo Campo; the full text is in the Official Gazette.",
-    "revisar": "If you export grain from Argentina, check with your fumigation company and port terminal how treatments, paperwork and loading times change."
-   }
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "UE: el Tribunal de Cuentas Europeo dice que los límites de PFAS en alimentos cubren solo cuatro sustancias y piden actualizarlos",
-   "texto": "Una auditoría del Tribunal de Cuentas Europeo, publicada por Euronews el 18 de noviembre, concluye que los límites de la UE en alimentos cubren solo cuatro PFAS en ciertos productos, aunque se han detectado más de 50 en alimentos. Un tercio de los Estados miembros no hizo controles dirigidos de PFAS entre 2020 y 2025. Recomienda acelerar la restricción general de PFAS con una decisión en 2027, reforzar los controles nacionales y actualizar los límites de alimentos y agua cuando la evidencia lo justifique. Es una recomendación, no una norma nueva.",
-   "revisar": "Si exportas pescado, huevos o carne a la UE, ten presente que los controles y los límites de PFAS pueden endurecerse, y pregunta a tus proveedores por análisis de PFAS.",
-   "markets": [
-    "ue"
-   ],
-   "topics": [
-    "contaminantes"
-   ],
-   "cats": [
-    "pescados",
-    "huevos",
-    "carnes"
-   ],
-   "fuente": [
-    "Euronews",
-    "https://www.euronews.com/2026/11/18/eu-has-failed-to-curb-harmful-forever-chemicals-auditors-warn"
-   ],
-   "en": {
-    "titulo": "EU: Court of Auditors says EU food limits for PFAS cover only four substances and calls for them to be updated",
-    "texto": "An audit by the European Court of Auditors, reported by Euronews on 18 November, finds that EU food limits cover only four PFAS in certain products, although more than 50 have been detected in food. A third of member states carried out no targeted PFAS checks between 2020 and 2025. It recommends speeding up the universal PFAS restriction with a decision in 2027, strengthening national enforcement and updating food and drinking-water limits where the evidence supports it. These are recommendations, not new rules.",
-    "revisar": "If you export fish, eggs or meat to the EU, keep in mind that PFAS controls and limits may tighten, and ask your suppliers about PFAS testing."
-   }
-  },
-  {
-   "fecha": "2026-11-18",
-   "titulo": "Argentina: la ANMAT prohíbe un gel Sanicol por contaminación con Burkholderia cepacia",
-   "texto": "La ANMAT publicó el 18 de noviembre en el Boletín Oficial la Disposición 7368/2026, firmada el 13 de noviembre. Prohíbe el uso, la venta, la publicidad y la distribución en todo el país del gel neutro Sanicol, de Alcofrac SA, en todos sus lotes. Cinco lotes tenían recuentos sobre los límites y Burkholderia cepacia. Estaba inscripto como cosmético, pero se vendía como gel para ultrasonido, un uso médico no autorizado para esa categoría. La inspección también halló incumplimientos de buenas prácticas de fabricación y se abrió un sumario a la empresa.",
-   "revisar": "Si fabricas o importas cosméticos para Argentina, revisa que el rótulo no declare usos médicos y que tu control microbiológico cubra cada lote.",
-   "markets": [
-    "ar"
-   ],
-   "topics": [
-    "micro",
-    "etiquetado"
-   ],
-   "cats": [
-    "cosmeticos"
-   ],
-   "fuente": [
-    "Boletín Oficial",
-    "https://www.boletinoficial.gob.ar/detalleAviso/primera/350507/20261118"
-   ],
-   "en": {
-    "titulo": "Argentina: ANMAT bans a Sanicol gel over Burkholderia cepacia contamination",
-    "texto": "On 18 November ANMAT published Disposition 7368/2026 in the Official Gazette, signed on 13 November. It bans the use, sale, advertising and distribution nationwide of Sanicol neutral gel from Alcofrac SA, across all lots. Five lots had counts above the limits and Burkholderia cepacia. It was registered as a cosmetic but sold as an ultrasound gel, a medical use not allowed for that category. The inspection also found good manufacturing practice failures and a proceeding was opened against the company.",
-    "revisar": "If you make or import cosmetics for Argentina, check that the label does not declare medical uses and that your microbiological control covers every lot."
+    "titulo": "Sanofi buys US biopharma Insmed for about US$41 billion",
+    "texto": "Sanofi will acquire Insmed Incorporated for US$175 in cash per share, a 23.8% premium, totalling about US$41 billion (EUR 37.6 billion). Insmed has the medicines Brinsupri and Arikayce and a development pipeline. Both boards approved the deal. It still needs Insmed shareholder approval and regulatory clearances in the US and other countries. Closing is expected in the first half of 2027.",
+    "senal": "A deal of this size usually brings audits, supplier changes and new quality requirements across the supply chain."
    }
   }
  ],
- "emp": [],
  "ev": [
   {
    "ini": "2026-11-30",
@@ -1734,6 +1612,262 @@
      "titulo": "Brazil: Anvisa suspends and recalls supplements from three companies",
      "texto": "On 17 November Anvisa suspended sales of Norvy melatonin spray (no safety assessment for sublingual use and unauthorised advertising), all supplements from Nutrymed (the Goiânia inspection found expired raw materials, poor storage and no quality control) and the Nutri Bluwey and Nutri AN-T capsules from Morbach (insufficient documentation, ingredients not permitted for their function and calcium below the minimum). It ordered a recall and banned manufacture, import, distribution and advertising of the products.",
      "revisar": "If you make or import supplements for Brazil, check that every ingredient is permitted for the function you claim and that you hold quality documentation for each product."
+    }
+   },
+   {
+    "fecha": "2026-11-21",
+    "titulo": "UE y Reino Unido cierran un pacto sanitario y fitosanitario que reduciría los controles en frontera desde marzo de 2028",
+    "texto": "La UE y el Reino Unido concluyeron la negociación de tres acuerdos, entre ellos el pacto sanitario y fitosanitario para el comercio agroalimentario, según Prensa Mercosur (21 de noviembre). Permitiría reducir los controles fronterizos de alimentos a partir del 1 de marzo de 2028. Las partes prevén firmar los tres acuerdos a la vez, pero aún no hay calendario de entrada en vigor.",
+    "revisar": "Si exportas alimentos de origen animal o vegetal al Reino Unido o a la UE, sigue este pacto: podría cambiar certificados y controles en frontera.",
+    "markets": [
+     "eu",
+     "uk"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [],
+    "fuente": [
+     "Prensa Mercosur",
+     "https://prensamercosur.org/2026/11/21/reino-unido-ue-y-reino-unido-acuerdan-facilitar-comercio-agroalimentario-y-movilidad-juvenil/"
+    ],
+    "en": {
+     "titulo": "EU and UK conclude a sanitary and phytosanitary pact that would cut border checks from March 2028",
+     "texto": "The EU and the UK concluded negotiations on three agreements, including the sanitary and phytosanitary pact for agri-food trade, according to Prensa Mercosur (21 November). It would allow border checks on food to be reduced from 1 March 2028. The parties plan to sign all three agreements together, but there is no entry-into-force date yet.",
+     "revisar": "If you export food of animal or plant origin to the UK or the EU, follow this pact: it could change certificates and border checks."
+    }
+   },
+   {
+    "fecha": "2026-11-20",
+    "titulo": "Argentina: nuevas reglas para la carne de la cuota 481 a la Unión Europea y vigilancia de empaques de ajo que exportan a Brasil",
+    "texto": "Según Bichos de Campo, el Boletín Oficial publicó el 20 de noviembre la Resolución 2003/2026 para la carne de la cuota 481 de la UE y la Resolución 957/2026 del SENASA para el ajo a Brasil. En la cuota 481, los animales se faenan primero y por tropa, las medias reses y los cortes se mantienen separados, el producto se identifica con la letra W y puede quedar excluido de la cuota si se incumple. En el ajo, el SENASA clasifica cada empaque por riesgo, exige el sistema SIG-APP, envases con información en portugués y vigila a quienes acumulen tres rechazos de Brasil. La nota no indica desde cuándo rigen.",
+    "revisar": "Si exportas carne a la UE por la cuota 481 o ajo a Brasil, confirma en el Boletín Oficial la fecha de vigencia y revisa la separación de lotes, el etiquetado y tu historial de rechazos.",
+    "markets": [
+     "ar",
+     "ue",
+     "br",
+     "mercosur"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "frescos"
+    ],
+    "fuente": [
+     "Bichos de Campo",
+     "https://bichosdecampo.com/una-de-carne-y-otra-de-ajo-el-gobierno-refuerza-la-trazabilidad-de-la-cuota-481-y-pone-bajo-vigilancia-a-los-empaques-que-exportan-a-brasil/"
+    ],
+    "en": {
+     "titulo": "Argentina: new rules for beef under EU quota 481 and tighter oversight of garlic packers exporting to Brazil",
+     "texto": "According to Bichos de Campo, the Official Gazette published Resolution 2003/2026 for beef under EU quota 481 and SENASA Resolution 957/2026 for garlic to Brazil on 20 November. Under quota 481, animals are slaughtered first and by lot, carcasses and cuts are kept separate, product is marked with the letter W, and non-compliance can exclude it from the quota. For garlic, SENASA classifies each packing house by risk, requires the SIG-APP system and packaging information in Portuguese, and monitors packers with three rejections from Brazil. The article does not say when they take effect.",
+     "revisar": "If you export beef to the EU under quota 481 or garlic to Brazil, confirm the effective date in the Official Gazette and review lot separation, labelling and your rejection record."
+    }
+   },
+   {
+    "fecha": "2026-11-20",
+    "titulo": "España: la AESAN retira huevos Eroski por Salmonella Enteritidis tras cuatro casos en el País Vasco",
+    "texto": "La AESAN publicó el 20 de noviembre una alerta por huevos frescos de gallinas sueltas (tamaños M, L y XL, envases de 6, 12 y 18) de la marca Eroski, por posible Salmonella Enteritidis. Hay cuatro casos de salmonelosis en el País Vasco, con dos personas hospitalizadas. Los lotes empiezan por 0222F, con consumo preferente entre el 22 de noviembre y el 1 de diciembre, y se distribuyeron en ocho comunidades autónomas.",
+    "revisar": "Si exportas o compras huevos y ovoproductos de España, confirma con tu proveedor que no tiene lotes con ese código y revisa tu trazabilidad.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "micro"
+    ],
+    "cats": [
+     "huevos"
+    ],
+    "fuente": [
+     "Voz de Almería",
+     "https://www.lavozdealmeria.com/sociedad/salud/711549/alerta-sanitaria-retiran-huevos-conocida-marca-supermercados-salmonella.html"
+    ],
+    "en": {
+     "titulo": "Spain: AESAN withdraws Eroski eggs over Salmonella Enteritidis after four cases in the Basque Country",
+     "texto": "AESAN issued an alert on 20 November for fresh free-range eggs (sizes M, L and XL, packs of 6, 12 and 18) sold under the Eroski brand, over possible Salmonella Enteritidis. There are four salmonellosis cases in the Basque Country, with two people hospitalised. Lots start with 0222F, with best-before dates from 22 November to 1 December, and were distributed across eight autonomous communities.",
+     "revisar": "If you export or buy eggs and egg products from Spain, confirm with your supplier that it holds no lots with that code and check your traceability."
+    }
+   },
+   {
+    "fecha": "2026-11-20",
+    "titulo": "España: la AESAN retira seis helados La Quindianita por alérgenos que no figuran en la etiqueta",
+    "texto": "La AESAN comunicó el 20 de noviembre el retiro de seis variedades de helados La Quindianita (110 g): chocolate, yogur de maracuyá y yogur de mora con soya no declarada, maní con cacahuete no declarado, y ron con pasas y dulce de leche con sulfitos no declarados. Afecta a todos los envases de esas variedades sin el alérgeno en la etiqueta, no a un lote concreto. Se distribuyeron en Andalucía, Aragón, Cataluña y Madrid. La alerta llegó por el sistema de intercambio rápido SCIRI.",
+    "revisar": "Si importas o produces helados, postres o productos con soya, maní o sulfitos, revisa que la declaración de alérgenos coincida con la fórmula real de cada variedad.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "etiquetado"
+    ],
+    "cats": [
+     "lacteos"
+    ],
+    "fuente": [
+     "La Región",
+     "https://www.laregion.es/salud/alerta-alimentaria-retiran-mercado-seis_1_20261120-4501782.html"
+    ],
+    "en": {
+     "titulo": "Spain: AESAN withdraws six La Quindianita ice creams over allergens missing from the label",
+     "texto": "AESAN reported on 20 November the withdrawal of six La Quindianita ice cream varieties (110 g): chocolate, passion fruit yogurt and blackberry yogurt with undeclared soy, peanut with undeclared peanut, and rum raisin and dulce de leche with undeclared sulphites. It covers all packs of those varieties lacking the allergen on the label, not one lot. They were distributed in Andalusia, Aragon, Catalonia and Madrid. The alert came through the SCIRI rapid exchange system.",
+     "revisar": "If you import or make ice cream, desserts or products with soy, peanut or sulphites, check that the allergen declaration matches the real formula of each variety."
+    }
+   },
+   {
+    "fecha": "2026-11-20",
+    "titulo": "EE.UU.: Fresh & Ready amplía el retiro de sándwiches de biscuit por Listeria en siete estados",
+    "texto": "Fresh & Ready Foods amplió el 20 de noviembre su retiro del 8 de noviembre, tras la ampliación del retiro de C.H. Guenther & Son. Suma el biscuit con salchicha, huevo y queso (5,7 oz) y el biscuit con salsa gravy de salchicha (9,5 oz), hechos en Longview, Texas y distribuidos entre el 15 de octubre y el 11 de noviembre en Alabama, Arkansas, Luisiana, Misisipi, Oklahoma, Tennessee y Texas. No se han reportado enfermedades hasta ahora.",
+    "revisar": "Si compras panificados o masas listas de proveedores estadounidenses, pide la lista de sus proveedores de biscuits y revisa la trazabilidad por lote.",
+    "markets": [
+     "us"
+    ],
+    "topics": [
+     "micro"
+    ],
+    "cats": [
+     "cereales",
+     "carnes"
+    ],
+    "fuente": [
+     "Food Safety News",
+     "https://www.foodsafetynews.com/2026/11/fresh-ready-expands-recall-of-biscuit-sandwiches-because-of-listeria-risk/"
+    ],
+    "en": {
+     "titulo": "US: Fresh & Ready expands biscuit sandwich recall over Listeria across seven states",
+     "texto": "Fresh & Ready Foods expanded on 20 November its 8 November recall, following the expansion of the C.H. Guenther & Son recall. It adds the sausage, egg and cheese biscuit sandwich (5.7 oz) and the biscuit with sausage gravy (9.5 oz), made in Longview, Texas and distributed between 15 October and 11 November in Alabama, Arkansas, Louisiana, Mississippi, Oklahoma, Tennessee and Texas. No illnesses have been reported to date.",
+     "revisar": "If you buy bakery items or ready dough from US suppliers, ask for their list of biscuit suppliers and check lot traceability."
+    }
+   },
+   {
+    "fecha": "2026-11-20",
+    "titulo": "México y UE: productores de EE.UU. reclaman por los nombres de quesos protegidos en el acuerdo con México",
+    "texto": "Según Expansión (20 de noviembre), productores lácteos estadounidenses llevaron a la revisión del T-MEC sus reclamos contra las indicaciones geográficas que la UE negoció con México, como feta, asiago y gruyere. La UE busca proteger 568 indicaciones geográficas, 336 de ellas de alimentos y bebidas. El acuerdo modernizado UE-México se firmó el 22 de mayo de 2026 y aún no entra en vigor. Términos como cheddar, gouda y mozzarella seguirán permitidos en México.",
+    "revisar": "Si vendes quesos o lácteos a México, revisa si el nombre de tu producto estará protegido y si tendrías que cambiar etiqueta o denominación.",
+    "markets": [
+     "mx",
+     "eu",
+     "us",
+     "tmec"
+    ],
+    "topics": [
+     "etiquetado",
+     "cambios"
+    ],
+    "cats": [
+     "lacteos"
+    ],
+    "fuente": [
+     "Expansión",
+     "https://expansion.mx/economia/2026/11/20/disputa-quesos-mexico-union-europea-tmec"
+    ],
+    "en": {
+     "titulo": "Mexico and EU: US producers object to cheese names protected in the EU-Mexico agreement",
+     "texto": "According to Expansión (20 November), US dairy producers took their objections to the geographical indications the EU negotiated with Mexico, such as feta, asiago and gruyere, to the USMCA review. The EU seeks to protect 568 geographical indications, 336 of them for food and drink. The modernised EU-Mexico agreement was signed on 22 May 2026 and is not yet in force. Terms such as cheddar, gouda and mozzarella will remain allowed in Mexico.",
+     "revisar": "If you sell cheese or dairy to Mexico, check whether your product name will be protected and whether you would need to change the label or name."
+    }
+   },
+   {
+    "fecha": "2026-11-18",
+    "titulo": "Argentina: el SENASA prohíbe los promotores de crecimiento con betaagonistas, como la ractopamina en cerdos",
+    "texto": "La Resolución 956/2026, publicada el 18 de noviembre en el Boletín Oficial, prohíbe en todo el país el uso y la venta de productos veterinarios promotores de crecimiento que contengan sustancias betaagonistas o de acción tirostática. Elimina la excepción que permitía la ractopamina en cerdos y deroga la Resolución 148/2006. Rige desde su publicación. Según Urgente24, el cambio busca cumplir exigencias de la Unión Europea en el marco del acuerdo con el Mercosur.",
+    "revisar": "Si exportas carne de cerdo u otras carnes desde Argentina, revisa con tus proveedores de animales que no se use ractopamina ni otros betaagonistas, y cómo separas lotes.",
+    "markets": [
+     "ar",
+     "mercosur",
+     "ue"
+    ],
+    "topics": [
+     "limites"
+    ],
+    "cats": [
+     "carnes"
+    ],
+    "fuente": [
+     "Boletín Oficial de Argentina, Resolución 956/2026 de SENASA",
+     "https://www.boletinoficial.gob.ar/detalleAviso/primera/350501/20261118"
+    ],
+    "en": {
+     "titulo": "Argentina: SENASA bans growth promoters containing beta-agonists, such as ractopamine in pigs",
+     "texto": "Resolution 956/2026, published in the Official Gazette on 18 November, bans nationwide the use and sale of veterinary growth promoter products that contain beta-agonist or thyrostatic substances. It removes the exception that allowed ractopamine in pigs and repeals Resolution 148/2006. It applies from publication. According to Urgente24, the change aims to meet European Union requirements under the agreement with Mercosur.",
+     "revisar": "If you export pork or other meat from Argentina, check with your animal suppliers that ractopamine and other beta-agonists are not used, and how you separate lots."
+    }
+   },
+   {
+    "fecha": "2026-11-18",
+    "titulo": "Argentina: el SENASA prohíbe fumigar granos durante la carga y el transporte y endurece los requisitos de exportación",
+    "texto": "La Resolución 955/2026 del SENASA, aprobada el 17 de noviembre y vigente desde el 18, prohíbe aplicar fumigantes durante la carga de granos en camiones y vagones y durante el transporte al destino, salvo ciertos contenedores herméticos sellados por Aduana. En bodegas de barcos solo se permite fosfuro de aluminio o de magnesio, y queda prohibido el bromuro de metilo. Las empresas que hacen el tratamiento oficial deben cumplir condiciones sobre directores técnicos, operadores autorizados y equipos de medición calibrados. Datos de Saladillo Campo; el texto completo está en el Boletín Oficial.",
+    "revisar": "Si exportas granos desde Argentina, revisa con tu empresa fumigadora y tu terminal cómo cambian los tratamientos, la documentación y los tiempos de embarque.",
+    "markets": [
+     "ar",
+     "mercosur"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "cereales"
+    ],
+    "fuente": [
+     "Saladillo Campo",
+     "https://saladillocampo.com.ar/blog/2026/11/19/senasa-endurece-los-controles-para-exportar-granos-que-cambia-y-como-impacta-en-el-negocio/"
+    ],
+    "en": {
+     "titulo": "Argentina: SENASA bans fumigating grain during loading and transport and tightens export requirements",
+     "texto": "SENASA Resolution 955/2026, approved on 17 November and in force from the 18th, bans applying fumigants while grain is loaded into trucks and wagons and during transport to destination, except for certain hermetic containers sealed by Customs. In ship holds only aluminium or magnesium phosphide is allowed, and methyl bromide is prohibited. Companies carrying out the official treatment must meet conditions on technical directors, authorised operators and calibrated measuring equipment. Details from Saladillo Campo; the full text is in the Official Gazette.",
+     "revisar": "If you export grain from Argentina, check with your fumigation company and port terminal how treatments, paperwork and loading times change."
+    }
+   },
+   {
+    "fecha": "2026-11-18",
+    "titulo": "UE: el Tribunal de Cuentas Europeo dice que los límites de PFAS en alimentos cubren solo cuatro sustancias y piden actualizarlos",
+    "texto": "Una auditoría del Tribunal de Cuentas Europeo, publicada por Euronews el 18 de noviembre, concluye que los límites de la UE en alimentos cubren solo cuatro PFAS en ciertos productos, aunque se han detectado más de 50 en alimentos. Un tercio de los Estados miembros no hizo controles dirigidos de PFAS entre 2020 y 2025. Recomienda acelerar la restricción general de PFAS con una decisión en 2027, reforzar los controles nacionales y actualizar los límites de alimentos y agua cuando la evidencia lo justifique. Es una recomendación, no una norma nueva.",
+    "revisar": "Si exportas pescado, huevos o carne a la UE, ten presente que los controles y los límites de PFAS pueden endurecerse, y pregunta a tus proveedores por análisis de PFAS.",
+    "markets": [
+     "ue"
+    ],
+    "topics": [
+     "contaminantes"
+    ],
+    "cats": [
+     "pescados",
+     "huevos",
+     "carnes"
+    ],
+    "fuente": [
+     "Euronews",
+     "https://www.euronews.com/2026/11/18/eu-has-failed-to-curb-harmful-forever-chemicals-auditors-warn"
+    ],
+    "en": {
+     "titulo": "EU: Court of Auditors says EU food limits for PFAS cover only four substances and calls for them to be updated",
+     "texto": "An audit by the European Court of Auditors, reported by Euronews on 18 November, finds that EU food limits cover only four PFAS in certain products, although more than 50 have been detected in food. A third of member states carried out no targeted PFAS checks between 2020 and 2025. It recommends speeding up the universal PFAS restriction with a decision in 2027, strengthening national enforcement and updating food and drinking-water limits where the evidence supports it. These are recommendations, not new rules.",
+     "revisar": "If you export fish, eggs or meat to the EU, keep in mind that PFAS controls and limits may tighten, and ask your suppliers about PFAS testing."
+    }
+   },
+   {
+    "fecha": "2026-11-18",
+    "titulo": "Argentina: la ANMAT prohíbe un gel Sanicol por contaminación con Burkholderia cepacia",
+    "texto": "La ANMAT publicó el 18 de noviembre en el Boletín Oficial la Disposición 7368/2026, firmada el 13 de noviembre. Prohíbe el uso, la venta, la publicidad y la distribución en todo el país del gel neutro Sanicol, de Alcofrac SA, en todos sus lotes. Cinco lotes tenían recuentos sobre los límites y Burkholderia cepacia. Estaba inscripto como cosmético, pero se vendía como gel para ultrasonido, un uso médico no autorizado para esa categoría. La inspección también halló incumplimientos de buenas prácticas de fabricación y se abrió un sumario a la empresa.",
+    "revisar": "Si fabricas o importas cosméticos para Argentina, revisa que el rótulo no declare usos médicos y que tu control microbiológico cubra cada lote.",
+    "markets": [
+     "ar"
+    ],
+    "topics": [
+     "micro",
+     "etiquetado"
+    ],
+    "cats": [
+     "cosmeticos"
+    ],
+    "fuente": [
+     "Boletín Oficial",
+     "https://www.boletinoficial.gob.ar/detalleAviso/primera/350507/20261118"
+    ],
+    "en": {
+     "titulo": "Argentina: ANMAT bans a Sanicol gel over Burkholderia cepacia contamination",
+     "texto": "On 18 November ANMAT published Disposition 7368/2026 in the Official Gazette, signed on 13 November. It bans the use, sale, advertising and distribution nationwide of Sanicol neutral gel from Alcofrac SA, across all lots. Five lots had counts above the limits and Burkholderia cepacia. It was registered as a cosmetic but sold as an ultrasound gel, a medical use not allowed for that category. The inspection also found good manufacturing practice failures and a proceeding was opened against the company.",
+     "revisar": "If you make or import cosmetics for Argentina, check that the label does not declare medical uses and that your microbiological control covers every lot."
     }
    }
   ],
