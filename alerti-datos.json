@@ -207,6 +207,29 @@
  ],
  "ev": [
   {
+   "ini": "2026-12-07",
+   "fin": "2026-12-07",
+   "nombre": "Webinar FoodChain ID: cambios propuestos a los LMR de plaguicidas de la UE",
+   "lugar": "En línea (Zoom), 13:30 a 14:30 hora CST",
+   "markets": [
+    "eu"
+   ],
+   "tipo": "online",
+   "cats": [
+    "agroquimicos",
+    "frescos",
+    "frutos"
+   ],
+   "texto": "Madison Jackson (FoodChain ID) y Carmen Tiu (Global Food Standards Consulting) analizan la propuesta \"Omnibus X\" de la UE sobre límites máximos de residuos en alimentos y piensos importados, incluidos los basados en Codex. Cubre el estado de las negociaciones entre el Consejo y el Parlamento Europeo, las sustancias y productos más expuestos, y cómo priorizar mercados y combinaciones de cultivo y plaguicida. La página está en inglés y no indica el precio.",
+   "url": "https://www.foodchainid.com/event/eu-pesticide-mrl-proposal-webinar/",
+   "fuente": "FoodChain ID",
+   "en": {
+    "nombre": "FoodChain ID webinar: proposed changes to EU pesticide MRLs",
+    "lugar": "Online (Zoom), 1:30 to 2:30 pm CST",
+    "texto": "Madison Jackson (FoodChain ID) and Carmen Tiu (Global Food Standards Consulting) review the EU's \"Omnibus X\" proposal on maximum residue limits in imported food and feed, including those based on Codex. It covers the status of Council and Parliament negotiations, the most exposed substances and products, and how to prioritise markets and crop and pesticide combinations. The page is in English and does not state the price."
+   }
+  },
+  {
    "ini": "2026-12-09",
    "fin": "2026-12-09",
    "nombre": "Webinar: guía global de cumplimiento del etiquetado frontal (EE. UU., Canadá, México, Singapur, ANZ)",
@@ -563,7 +586,9 @@
     "ue"
    ],
    "tipo": "sector",
-   "cats": [],
+   "cats": [
+    "organicos"
+   ],
    "texto": "Feria mundial de alimentos orgánicos. Útil para exportadores a la Unión Europea que necesitan certificación orgánica.",
    "url": "https://www.biofach.de/en",
    "fuente": "BIOFACH"
