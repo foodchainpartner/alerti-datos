@@ -1,5 +1,5 @@
 {
- "revisado": "2026-11-29",
+ "revisado": "2026-12-01",
  "reg": [
   {
    "fecha": "2026-11-27",
@@ -86,6 +86,27 @@
    }
   },
   {
+   "fecha": "2026-11-27",
+   "titulo": "Colombia: el proyecto de ley de rescate fiscal subiría de 5 % a 19 % el impuesto a bebidas azucaradas y ultraprocesados",
+   "texto": "Según Chicanoticias (27 de noviembre), el proyecto de ley de rescate fiscal de 2026 subiría del 5 % al 19 % el impuesto a las bebidas azucaradas y a los productos ultraprocesados. Fenalco, que agrupa a los comerciantes, advierte que afectaría a las tiendas de barrio. La fuente no indica en qué etapa está el proyecto ni desde cuándo regiría.",
+   "revisar": "Si vendes bebidas azucaradas o ultraprocesados en Colombia, simula el efecto de un 19 % en tu precio y sigue el trámite del proyecto.",
+   "markets": [
+    "co"
+   ],
+   "cats": [
+    "bebidas"
+   ],
+   "fuente": [
+    "Chicanoticias",
+    "https://www.chicanoticias.com/2026/11/27/fenalco-aumento-impuestos/"
+   ],
+   "en": {
+    "titulo": "Colombia: the fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%",
+    "texto": "According to Chicanoticias (27 November), the 2026 fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%. Fenalco, which represents retailers, warns it would hit neighbourhood shops. The source does not say what stage the bill is at or when it would apply.",
+    "revisar": "If you sell sugary drinks or ultra-processed products in Colombia, model the effect of 19% on your price and follow the bill's progress."
+   }
+  },
+  {
    "fecha": "2026-11-26",
    "titulo": "México: Cofepris alerta por Ozempic, Saxenda, semaglutida y filgrastim falsificados, y por el untable Duvalín",
    "texto": "Cofepris emitió alertas el 26 de noviembre por productos falsificados o ilegales. Incluyen Ozempic 2 mg con logotipo de Helix Labs, un fabricante sin registro en México, y Ozempic 0,25 y 0,5 mg de los lotes PP5K617 y PP7K381. También Saxenda lote MZF3L04, semaglutida genérica sin registro, y Filatil (filgrastim) lote 8515240918. Alertó además por Duvalín Untable de 900 g de cualquier lote, descontinuado desde 2021. Pide no comprar ni usar estos productos y verificar la autorización sanitaria de comercios y distribuidores.",
@@ -136,35 +157,25 @@
    }
   },
   {
-   "fecha": "2026-11-23",
-   "titulo": "Mercosur y UE: primer balance del acuerdo interino a seis meses, con el reparto de la cuota de carne sin resolver",
-   "texto": "El Comité de Comercio del Acuerdo Interino se reunió en Montevideo, según Noticias Agropecuarias (23 de noviembre). Entre mayo y septiembre, Brasil exportó a la UE US$ 12.210 millones en productos agropecuarios (+14,8%), con el complejo cárnico +103,5% en valor. Uruguay envió US$ 860 millones, pero solo US$ 38 millones con preferencias del acuerdo. La cuota de carne vacuna de 99.000 toneladas al 7,5% sigue sin reparto: Paraguay propone partes iguales y Argentina, Brasil y Uruguay, un criterio proporcional. Siguen pendientes las exigencias sanitarias y ambientales de la UE, como trazabilidad y el reglamento contra la deforestación. La próxima reunión, con ministros, es el 3 de diciembre en Montevideo.",
-   "revisar": "Si exportas carne, miel, arroz, soya o pescado a la UE, revisa si tu producto usa la preferencia del acuerdo y qué trazabilidad te piden.",
+   "fecha": "2026-11-24",
+   "titulo": "UE: el Parlamento respalda el paquete que endurece las importaciones de productos orgánicos",
+   "texto": "El Parlamento Europeo confirmó el 24 de noviembre su apoyo al paquete, con 486 votos a favor, 39 en contra y 140 abstenciones, según Ecoportal. Los productos de fuera de la UE solo podrían usar el logotipo orgánico europeo si cumplen normas equivalentes. Los países con sistema reconocido como equivalente, como Nueva Zelanda, EE. UU., Argentina y Canadá, conservarían sus etiquetas. Los pequeños productores de granel quedarían exentos de certificación si venden menos de 40.000 euros y 10.000 kg al año. Falta la aprobación formal del Consejo y se busca cerrarlo antes de fin de 2026.",
+   "revisar": "Si exportas productos orgánicos a la UE, confirma si tu país tiene equivalencia reconocida y si tu certificación cubre el uso del logotipo europeo.",
    "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu"
-   ],
-   "topics": [
-    "cambios"
+    "eu",
+    "ar"
    ],
    "cats": [
-    "carnes",
-    "miel",
-    "cereales",
-    "pescados"
+    "organicos"
    ],
    "fuente": [
-    "Noticias Agropecuarias",
-    "https://www.noticiasagropecuarias.com/2026/11/23/mercosur-ue-los-primeros-6-meses-del-acuerdo-mostraron-avances-comerciales-y-diferencias-por-los-cupos-de-carne/"
+    "Ecoportal",
+    "https://www.ecoportal.net/mundo/europa-agricultura-ecologica-importaciones/"
    ],
    "en": {
-    "titulo": "Mercosur and EU: first six-month review of the interim agreement, with the beef quota split still unresolved",
-    "texto": "The Trade Committee of the Interim Agreement met in Montevideo, according to Noticias Agropecuarias (23 November). Between May and September, Brazil exported US$12.21 billion of agricultural products to the EU (+14.8%), with the meat complex up 103.5% in value. Uruguay shipped US$860 million, but only US$38 million used the agreement's preferences. The 99,000-tonne beef quota at 7.5% has no split yet: Paraguay proposes equal shares, while Argentina, Brazil and Uruguay want a proportional criterion. EU sanitary and environmental requirements, such as traceability and the deforestation regulation, are still pending. The next meeting, with ministers, is on 3 December in Montevideo.",
-    "revisar": "If you export meat, honey, rice, soy or fish to the EU, check whether your product uses the agreement's preference and what traceability you are asked for."
+    "titulo": "EU: Parliament backs the package that tightens imports of organic products",
+    "texto": "The European Parliament confirmed its support for the package on 24 November, with 486 votes in favour, 39 against and 140 abstentions, according to Ecoportal. Non-EU products could only use the EU organic logo if they meet equivalent standards. Countries whose system is recognised as equivalent, such as New Zealand, the US, Argentina and Canada, would keep their labels. Small bulk producers would be exempt from certification if they sell less than EUR 40,000 and 10,000 kg a year. It still needs formal Council approval and the aim is to close it before the end of 2026.",
+    "revisar": "If you export organic products to the EU, confirm whether your country has recognised equivalence and whether your certification covers use of the EU logo."
    }
   }
  ],
@@ -195,129 +206,6 @@
   }
  ],
  "ev": [
-  {
-   "ini": "2026-11-30",
-   "fin": "2026-12-01",
-   "nombre": "World Bulk Wine Exhibition (WBWE) 2026",
-   "lugar": "Ámsterdam, Países Bajos",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "alcohol"
-   ],
-   "texto": "Feria de vino a granel, con compradores y productores de varios países. Abre el primer día de la próxima semana.",
-   "url": "https://worldbulkwine.com/newfront",
-   "fuente": "Vinexposium",
-   "en": {
-    "nombre": "World Bulk Wine Exhibition (WBWE) 2026",
-    "lugar": "Amsterdam, Netherlands",
-    "texto": "Bulk wine trade fair with buyers and producers from several countries. It opens on the first day of next week."
-   }
-  },
-  {
-   "ini": "2026-12-01",
-   "fin": "2026-12-02",
-   "nombre": "Curso en línea: Regla de Trazabilidad de Alimentos de la FDA (FSMA 204)",
-   "lugar": "Online en vivo (Zoom), EE. UU.",
-   "markets": [
-    "us"
-   ],
-   "tipo": "online",
-   "cats": [
-    "frescos"
-   ],
-   "texto": "Curso de dos días de Food Safety & Quality Services, con certificado de la alianza FSPCA. Cubre si la empresa o sus productos están sujetos a la regla, la Lista de Alimentos con Trazabilidad, los eventos críticos de seguimiento y los elementos clave de datos, y cómo armar un plan de trazabilidad. Cuesta USD 750 por persona. La página muestra cupos y un aviso de agotado a la vez, así que conviene confirmar disponibilidad.",
-   "url": "https://fsqservices.com/events/fda-traceability-rule-online-dec-01-2026/",
-   "fuente": "Food Safety & Quality Services",
-   "en": {
-    "nombre": "Online course: FDA Food Traceability Rule (FSMA 204)",
-    "lugar": "Live online (Zoom), US",
-    "texto": "Two-day course from Food Safety & Quality Services, with an FSPCA certificate. It covers whether a company or its products are subject to the rule, the Food Traceability List, critical tracking events and key data elements, and how to build a traceability plan. It costs USD 750 per person. The page shows available seats and a sold-out notice at the same time, so confirm availability."
-   }
-  },
-  {
-   "ini": "2026-12-01",
-   "fin": "2026-12-01",
-   "nombre": "Taller RAPS en línea: cumplimiento de los PRRC bajo MDR/IVDR",
-   "lugar": "En línea",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "online",
-   "cats": [
-    "farmacia"
-   ],
-   "texto": "Taller sobre los retos de cumplimiento de la persona responsable del cumplimiento normativo (PRRC) bajo los reglamentos europeos de dispositivos médicos (MDR) y de diagnóstico in vitro (IVDR).",
-   "url": "https://www.raps.org/learn-develop/events/raps-workshop-prrc-perspectives-tackling-compliance-challenges-under-mdr-ivdr.html",
-   "fuente": "RAPS",
-   "en": {
-    "nombre": "RAPS online workshop: PRRC compliance challenges under MDR/IVDR",
-    "lugar": "Online",
-    "texto": "Workshop on the compliance challenges faced by the person responsible for regulatory compliance (PRRC) under the EU medical device (MDR) and in vitro diagnostic (IVDR) regulations."
-   }
-  },
-  {
-   "ini": "2026-12-02",
-   "fin": "2026-12-02",
-   "nombre": "Webinar CRN: regulaciones de la UE para ingredientes y envases",
-   "lugar": "Online, 9:00 hora de Nueva York",
-   "markets": [
-    "ue",
-    "us"
-   ],
-   "tipo": "online",
-   "cats": [],
-   "texto": "Webinar gratuito de 60 minutos con preguntas en vivo. Trata los ingredientes en evaluación en la UE y lo que podrían significar las próximas evaluaciones de EFSA, cómo se aplica en la práctica el reglamento de envases y residuos de envases (PPWR), y los criterios de declaraciones ambientales en envases.",
-   "url": "https://crnusa.org/node/7821",
-   "fuente": "CRN",
-   "en": {
-    "nombre": "CRN webinar: EU regulations for ingredients and packaging",
-    "lugar": "Online, 9:00 New York time",
-    "texto": "Free 60-minute webinar with live questions. It covers ingredients under review in the EU and what upcoming EFSA assessments could mean, how the Packaging and Packaging Waste Regulation (PPWR) works in practice, and the criteria for environmental claims on packaging."
-   }
-  },
-  {
-   "ini": "2026-12-03",
-   "fin": "2026-12-03",
-   "nombre": "13.º Seminario Gestión de la Inocuidad en la Industria Alimentaria",
-   "lugar": "Online en vivo, 9:00 a 13:00, Argentina",
-   "markets": [
-    "ar"
-   ],
-   "tipo": "online",
-   "cats": [],
-   "texto": "Seminario remoto con transmisión en vivo de la Universidad Nacional de Quilmes, el Consejo Profesional de Ingeniería Agronómica y Tasker Consultores. Es la edición número 13.",
-   "url": "https://www.unq.edu.ar/noticias/se-realizara-la-13-edicion-del-seminario-gestion-de-la-inocuidad-en-la-industria-alimentaria/",
-   "fuente": "Universidad Nacional de Quilmes",
-   "en": {
-    "nombre": "13th Seminar on Food Safety Management in the Food Industry",
-    "lugar": "Live online, 9:00 to 13:00, Argentina",
-    "texto": "Remote seminar with live streaming from the National University of Quilmes, the Professional Council of Agronomic Engineering and Tasker Consultores. This is the 13th edition."
-   }
-  },
-  {
-   "ini": "2026-12-03",
-   "fin": "2026-12-03",
-   "nombre": "Webinar NutraIngredients: diversificación de fuentes de omega-3",
-   "lugar": "En línea",
-   "markets": [
-    "global"
-   ],
-   "tipo": "online",
-   "cats": [
-    "suplementos"
-   ],
-   "texto": "Webinar patrocinado por Aker sobre cómo diversificar las fuentes de omega-3 para suplementos y alimentos.",
-   "url": "https://tinyurl.com/AkerEventlisting",
-   "fuente": "NutraIngredients",
-   "en": {
-    "nombre": "NutraIngredients webinar: diversifying omega-3 sources",
-    "lugar": "Online",
-    "texto": "Webinar sponsored by Aker on how to diversify omega-3 sources for supplements and food."
-   }
-  },
   {
    "ini": "2026-12-09",
    "fin": "2026-12-09",
@@ -545,6 +433,29 @@
     "tema": "Labelling",
     "pub": "6 Nov 2026",
     "tit": "Chile: the gluten-free foods decree is postponed from March 2027 to September 2028 (dedicated shelving, labelling and new definition)"
+   }
+  },
+  {
+   "f": "2026-12-11",
+   "lbl": "11 dic 2026",
+   "m": [
+    "us"
+   ],
+   "tema": "Cannabis",
+   "tit": "EE. UU.: la prohibición federal de productos de cáñamo con THC entra en su fase general; desde el 12 de noviembre ya rige la fase de cannabinoides sintéticos (solo se permiten 0,4 mg de THC total por envase)",
+   "fu": [
+    "Marijuana Moment",
+    "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/"
+   ],
+   "pub": "12 nov 2026",
+   "cats": [
+    "cannabis"
+   ],
+   "en": {
+    "lbl": "11 Dec 2026",
+    "tema": "Cannabis",
+    "pub": "12 Nov 2026",
+    "tit": "US: the federal ban on hemp products with THC enters its general phase; the synthetic cannabinoid phase has applied since 12 November (only 0.4 mg of total THC per package is allowed)"
    }
   }
  ],
@@ -1869,6 +1780,38 @@
      "texto": "On 18 November ANMAT published Disposition 7368/2026 in the Official Gazette, signed on 13 November. It bans the use, sale, advertising and distribution nationwide of Sanicol neutral gel from Alcofrac SA, across all lots. Five lots had counts above the limits and Burkholderia cepacia. It was registered as a cosmetic but sold as an ultrasound gel, a medical use not allowed for that category. The inspection also found good manufacturing practice failures and a proceeding was opened against the company.",
      "revisar": "If you make or import cosmetics for Argentina, check that the label does not declare medical uses and that your microbiological control covers every lot."
     }
+   },
+   {
+    "fecha": "2026-11-23",
+    "titulo": "Mercosur y UE: primer balance del acuerdo interino a seis meses, con el reparto de la cuota de carne sin resolver",
+    "texto": "El Comité de Comercio del Acuerdo Interino se reunió en Montevideo, según Noticias Agropecuarias (23 de noviembre). Entre mayo y septiembre, Brasil exportó a la UE US$ 12.210 millones en productos agropecuarios (+14,8%), con el complejo cárnico +103,5% en valor. Uruguay envió US$ 860 millones, pero solo US$ 38 millones con preferencias del acuerdo. La cuota de carne vacuna de 99.000 toneladas al 7,5% sigue sin reparto: Paraguay propone partes iguales y Argentina, Brasil y Uruguay, un criterio proporcional. Siguen pendientes las exigencias sanitarias y ambientales de la UE, como trazabilidad y el reglamento contra la deforestación. La próxima reunión, con ministros, es el 3 de diciembre en Montevideo.",
+    "revisar": "Si exportas carne, miel, arroz, soya o pescado a la UE, revisa si tu producto usa la preferencia del acuerdo y qué trazabilidad te piden.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "miel",
+     "cereales",
+     "pescados"
+    ],
+    "fuente": [
+     "Noticias Agropecuarias",
+     "https://www.noticiasagropecuarias.com/2026/11/23/mercosur-ue-los-primeros-6-meses-del-acuerdo-mostraron-avances-comerciales-y-diferencias-por-los-cupos-de-carne/"
+    ],
+    "en": {
+     "titulo": "Mercosur and EU: first six-month review of the interim agreement, with the beef quota split still unresolved",
+     "texto": "The Trade Committee of the Interim Agreement met in Montevideo, according to Noticias Agropecuarias (23 November). Between May and September, Brazil exported US$12.21 billion of agricultural products to the EU (+14.8%), with the meat complex up 103.5% in value. Uruguay shipped US$860 million, but only US$38 million used the agreement's preferences. The 99,000-tonne beef quota at 7.5% has no split yet: Paraguay proposes equal shares, while Argentina, Brazil and Uruguay want a proportional criterion. EU sanitary and environmental requirements, such as traceability and the deforestation regulation, are still pending. The next meeting, with ministers, is on 3 December in Montevideo.",
+     "revisar": "If you export meat, honey, rice, soy or fish to the EU, check whether your product uses the agreement's preference and what traceability you are asked for."
+    }
    }
   ],
   "emp": [
@@ -2594,6 +2537,129 @@
      "lugar": "Guadalajara, Jalisco, Mexico",
      "texto": "Agrifood industry forum in Mexico."
     }
+   },
+   {
+    "ini": "2026-11-30",
+    "fin": "2026-12-01",
+    "nombre": "World Bulk Wine Exhibition (WBWE) 2026",
+    "lugar": "Ámsterdam, Países Bajos",
+    "markets": [
+     "ue"
+    ],
+    "tipo": "sector",
+    "cats": [
+     "alcohol"
+    ],
+    "texto": "Feria de vino a granel, con compradores y productores de varios países. Abre el primer día de la próxima semana.",
+    "url": "https://worldbulkwine.com/newfront",
+    "fuente": "Vinexposium",
+    "en": {
+     "nombre": "World Bulk Wine Exhibition (WBWE) 2026",
+     "lugar": "Amsterdam, Netherlands",
+     "texto": "Bulk wine trade fair with buyers and producers from several countries. It opens on the first day of next week."
+    }
+   },
+   {
+    "ini": "2026-12-01",
+    "fin": "2026-12-02",
+    "nombre": "Curso en línea: Regla de Trazabilidad de Alimentos de la FDA (FSMA 204)",
+    "lugar": "Online en vivo (Zoom), EE. UU.",
+    "markets": [
+     "us"
+    ],
+    "tipo": "online",
+    "cats": [
+     "frescos"
+    ],
+    "texto": "Curso de dos días de Food Safety & Quality Services, con certificado de la alianza FSPCA. Cubre si la empresa o sus productos están sujetos a la regla, la Lista de Alimentos con Trazabilidad, los eventos críticos de seguimiento y los elementos clave de datos, y cómo armar un plan de trazabilidad. Cuesta USD 750 por persona. La página muestra cupos y un aviso de agotado a la vez, así que conviene confirmar disponibilidad.",
+    "url": "https://fsqservices.com/events/fda-traceability-rule-online-dec-01-2026/",
+    "fuente": "Food Safety & Quality Services",
+    "en": {
+     "nombre": "Online course: FDA Food Traceability Rule (FSMA 204)",
+     "lugar": "Live online (Zoom), US",
+     "texto": "Two-day course from Food Safety & Quality Services, with an FSPCA certificate. It covers whether a company or its products are subject to the rule, the Food Traceability List, critical tracking events and key data elements, and how to build a traceability plan. It costs USD 750 per person. The page shows available seats and a sold-out notice at the same time, so confirm availability."
+    }
+   },
+   {
+    "ini": "2026-12-01",
+    "fin": "2026-12-01",
+    "nombre": "Taller RAPS en línea: cumplimiento de los PRRC bajo MDR/IVDR",
+    "lugar": "En línea",
+    "markets": [
+     "ue"
+    ],
+    "tipo": "online",
+    "cats": [
+     "farmacia"
+    ],
+    "texto": "Taller sobre los retos de cumplimiento de la persona responsable del cumplimiento normativo (PRRC) bajo los reglamentos europeos de dispositivos médicos (MDR) y de diagnóstico in vitro (IVDR).",
+    "url": "https://www.raps.org/learn-develop/events/raps-workshop-prrc-perspectives-tackling-compliance-challenges-under-mdr-ivdr.html",
+    "fuente": "RAPS",
+    "en": {
+     "nombre": "RAPS online workshop: PRRC compliance challenges under MDR/IVDR",
+     "lugar": "Online",
+     "texto": "Workshop on the compliance challenges faced by the person responsible for regulatory compliance (PRRC) under the EU medical device (MDR) and in vitro diagnostic (IVDR) regulations."
+    }
+   },
+   {
+    "ini": "2026-12-02",
+    "fin": "2026-12-02",
+    "nombre": "Webinar CRN: regulaciones de la UE para ingredientes y envases",
+    "lugar": "Online, 9:00 hora de Nueva York",
+    "markets": [
+     "ue",
+     "us"
+    ],
+    "tipo": "online",
+    "cats": [],
+    "texto": "Webinar gratuito de 60 minutos con preguntas en vivo. Trata los ingredientes en evaluación en la UE y lo que podrían significar las próximas evaluaciones de EFSA, cómo se aplica en la práctica el reglamento de envases y residuos de envases (PPWR), y los criterios de declaraciones ambientales en envases.",
+    "url": "https://crnusa.org/node/7821",
+    "fuente": "CRN",
+    "en": {
+     "nombre": "CRN webinar: EU regulations for ingredients and packaging",
+     "lugar": "Online, 9:00 New York time",
+     "texto": "Free 60-minute webinar with live questions. It covers ingredients under review in the EU and what upcoming EFSA assessments could mean, how the Packaging and Packaging Waste Regulation (PPWR) works in practice, and the criteria for environmental claims on packaging."
+    }
+   },
+   {
+    "ini": "2026-12-03",
+    "fin": "2026-12-03",
+    "nombre": "13.º Seminario Gestión de la Inocuidad en la Industria Alimentaria",
+    "lugar": "Online en vivo, 9:00 a 13:00, Argentina",
+    "markets": [
+     "ar"
+    ],
+    "tipo": "online",
+    "cats": [],
+    "texto": "Seminario remoto con transmisión en vivo de la Universidad Nacional de Quilmes, el Consejo Profesional de Ingeniería Agronómica y Tasker Consultores. Es la edición número 13.",
+    "url": "https://www.unq.edu.ar/noticias/se-realizara-la-13-edicion-del-seminario-gestion-de-la-inocuidad-en-la-industria-alimentaria/",
+    "fuente": "Universidad Nacional de Quilmes",
+    "en": {
+     "nombre": "13th Seminar on Food Safety Management in the Food Industry",
+     "lugar": "Live online, 9:00 to 13:00, Argentina",
+     "texto": "Remote seminar with live streaming from the National University of Quilmes, the Professional Council of Agronomic Engineering and Tasker Consultores. This is the 13th edition."
+    }
+   },
+   {
+    "ini": "2026-12-03",
+    "fin": "2026-12-03",
+    "nombre": "Webinar NutraIngredients: diversificación de fuentes de omega-3",
+    "lugar": "En línea",
+    "markets": [
+     "global"
+    ],
+    "tipo": "online",
+    "cats": [
+     "suplementos"
+    ],
+    "texto": "Webinar patrocinado por Aker sobre cómo diversificar las fuentes de omega-3 para suplementos y alimentos.",
+    "url": "https://tinyurl.com/AkerEventlisting",
+    "fuente": "NutraIngredients",
+    "en": {
+     "nombre": "NutraIngredients webinar: diversifying omega-3 sources",
+     "lugar": "Online",
+     "texto": "Webinar sponsored by Aker on how to diversify omega-3 sources for supplements and food."
+    }
    }
   ],
   "plazos": [
@@ -2610,6 +2676,251 @@
      "https://www.noticiasgobierno.com/acuerdo-aditivos-coadyuvantes-alimentos-bebidas-suplementos-2026/"
     ],
     "pub": "21 ago 2026"
+   }
+  ]
+ },
+ "sec": {
+  "fraude": [
+   {
+    "fecha": "2026-11-25",
+    "titulo": "Operación OPSON XV: Interpol y Europol incautan alimentos y bebidas ilícitos por unos US$ 87 millones en 57 países",
+    "texto": "Interpol y Europol publicaron el 25 de noviembre el balance de la operación OPSON XV, realizada entre diciembre de 2025 y mayo de 2026. Hubo más de 17.000 inspecciones, 79 detenidos y 18 grupos de crimen organizado desarticulados. Se incautaron más de 526.000 artículos, 1.653 toneladas de alimentos y 227.800 litros de bebidas. En Portugal, 10.000 litros de aceite vegetal se vendían como aceite de oliva virgen extra. En Canadá, más de 10 toneladas de miel estaban adulteradas con jarabes de azúcar, detectadas con resonancia magnética nuclear. En España, 227 kg de pescado de piscifactoría se vendían como salvaje.",
+    "revisar": "Si compras aceite, miel, pescado o ingredientes de alto valor, revisa si tu evaluación de vulnerabilidad al fraude cubre estos casos y qué análisis pides a tus proveedores.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "Interpol",
+     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+    ],
+    "en": {
+     "titulo": "Operation OPSON XV: Interpol and Europol seize illicit food and drink worth about US$87 million across 57 countries",
+     "texto": "Interpol and Europol published on 25 November the results of Operation OPSON XV, run between December 2025 and May 2026. There were more than 17,000 inspections, 79 arrests and 18 organised crime groups dismantled. More than 526,000 items, 1,653 tonnes of food and 227,800 litres of drinks were seized. In Portugal, 10,000 litres of vegetable oil were sold as extra virgin olive oil. In Canada, more than 10 tonnes of honey were adulterated with sugar syrups, detected by nuclear magnetic resonance. In Spain, 227 kg of farmed fish were sold as wild.",
+     "revisar": "If you buy oil, honey, fish or high-value ingredients, check whether your food fraud vulnerability assessment covers these cases and which tests you ask your suppliers for."
+    }
+   },
+   {
+    "fecha": "2026-11-25",
+    "titulo": "Brasil: decomisan 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya",
+    "texto": "En el balance de OPSON XV, publicado el 25 de noviembre, Brasil figura con el decomiso de 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya. Ecuador incautó 19.920 unidades de bebidas alcohólicas ilícitas con nombres de marcas conocidas y presuntamente sin registro sanitario.",
+    "revisar": "Si importas azúcar, soya o bebidas alcohólicas de la región, pide certificados de análisis por lote y verifica el registro sanitario del productor.",
+    "markets": [
+     "br",
+     "mercosur",
+     "ec"
+    ],
+    "cats": [],
+    "fuente": [
+     "Interpol",
+     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+    ],
+    "en": {
+     "titulo": "Brazil: 90 tonnes of adulterated raw materials seized, including sugar and soy",
+     "texto": "In the OPSON XV results, published on 25 November, Brazil reports the seizure of 90 tonnes of adulterated raw materials, including sugar and soy. Ecuador seized 19,920 units of illicit alcoholic drinks bearing well-known brand names and allegedly without health registration.",
+     "revisar": "If you import sugar, soy or alcoholic drinks from the region, ask for certificates of analysis per lot and check the producer's health registration."
+    }
+   }
+  ],
+  "frontera": [
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: rechazan en frontera maní de Argentina por aflatoxina B1",
+    "texto": "El 27 de noviembre el sistema de alertas europeo (RASFF) registró un rechazo en frontera de maní de origen argentino por aflatoxina B1, notificado por los Países Bajos. El mismo día hubo otros rechazos por aflatoxinas en maní de China y almendras de EE. UU. (notificado por España), y por ocratoxina A en higos secos de Türkiye (notificado por Francia). Las notificaciones no traen marca ni lote.",
+    "revisar": "Si exportas maní o frutos secos a la UE, revisa tu plan de muestreo y los resultados de aflatoxinas por lote antes del embarque.",
+    "markets": [
+     "ar",
+     "mercosur",
+     "eu"
+    ],
+    "cats": [
+     "frutos"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: peanuts from Argentina rejected at the border for aflatoxin B1",
+     "texto": "On 27 November the European alert system (RASFF) logged a border rejection of Argentine-origin peanuts for aflatoxin B1, notified by the Netherlands. The same day there were other rejections for aflatoxins in peanuts from China and almonds from the US (notified by Spain), and for ochratoxin A in dried figs from Türkiye (notified by France). The notifications carry no brand or lot.",
+     "revisar": "If you export peanuts or nuts to the EU, review your sampling plan and aflatoxin results per lot before shipping."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: rechazan arroz de India por residuos de tiametoxam y triciclazol",
+    "texto": "El 27 de noviembre el RASFF registró un rechazo en frontera de arroz de India por residuos de tiametoxam y triciclazol, notificado por Italia. El mismo día se notificó una alerta por fresas de Etiopía con residuos de pesticidas, notificada por Bélgica.",
+    "revisar": "Si exportas arroz o fruta fresca a la UE, compara los residuos de tu análisis con los LMR europeos vigentes de cada sustancia, no con los del país de origen.",
+    "markets": [
+     "eu"
+    ],
+    "cats": [
+     "cereales",
+     "frescos"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: rice from India rejected over thiamethoxam and tricyclazole residues",
+     "texto": "On 27 November RASFF logged a border rejection of rice from India for thiamethoxam and tricyclazole residues, notified by Italy. The same day an alert was notified for strawberries from Ethiopia with pesticide residues, notified by Belgium.",
+     "revisar": "If you export rice or fresh fruit to the EU, compare the residues in your analysis with the current EU MRLs for each substance, not with those of the country of origin."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: alerta por pollo de Brasil con Salmonella, notificada por Suecia",
+    "texto": "El 27 de noviembre el RASFF publicó una alerta de producto en el mercado por pollo de origen brasileño con Salmonella, notificada por Suecia. Llega en la misma semana en que Francia pidió reforzar los controles sanitarios a la carne del Mercosur.",
+    "revisar": "Si exportas carne de ave a la UE, revisa tu programa de control de Salmonella y la documentación sanitaria de cada embarque.",
+    "markets": [
+     "br",
+     "mercosur",
+     "eu"
+    ],
+    "cats": [
+     "carnes"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: alert for chicken from Brazil with Salmonella, notified by Sweden",
+     "texto": "On 27 November RASFF published a product-on-the-market alert for Brazilian-origin chicken with Salmonella, notified by Sweden. It comes in the same week that France called for tougher sanitary controls on Mercosur meat.",
+     "revisar": "If you export poultry to the EU, review your Salmonella control programme and the sanitary documents for each shipment."
+    }
+   }
+  ],
+  "normas": [
+   {
+    "fecha": "2026-11-21",
+    "titulo": "FSSC 22000 versión 7: las auditorías con la versión 6 terminan el 30 de abril de 2027",
+    "texto": "Según ASC Food Safety (actualizado el 21 de noviembre de 2026), la versión 7 de FSSC 22000 se publicó en mayo de 2026. Las auditorías con la versión 6 valen hasta el 30 de abril de 2027. La ventana para auditar con la versión 7 va del 1 de mayo de 2027 al 30 de abril de 2028.",
+    "revisar": "Si tu planta usa FSSC 22000, programa la brecha contra la versión 7 y reserva fecha de auditoría antes del 30 de abril de 2027.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "ASC Food Safety",
+     "https://ascfoodsafety.com/fssc-brcgs-sqf-ifs-which-version-applies-2026/"
+    ],
+    "en": {
+     "titulo": "FSSC 22000 version 7: audits against version 6 end on 30 April 2027",
+     "texto": "According to ASC Food Safety (updated 21 November 2026), FSSC 22000 version 7 was published in May 2026. Audits against version 6 are valid until 30 April 2027. The window to audit against version 7 runs from 1 May 2027 to 30 April 2028.",
+     "revisar": "If your plant uses FSSC 22000, schedule the gap analysis against version 7 and book an audit date before 30 April 2027."
+    },
+    "fijo": true
+   },
+   {
+    "fecha": "2026-11-21",
+    "titulo": "SQF edición 10 ya está publicada, pero no entrará en vigor antes del 1 de enero de 2027",
+    "texto": "Según ASC Food Safety (actualizado el 21 de noviembre de 2026), la edición 10 del código SQF se publicó el 4 de marzo de 2026 y no entrará en vigor antes del 1 de enero de 2027. Mientras tanto se sigue auditando con la edición 9.",
+    "revisar": "Si estás certificado en SQF, empieza el análisis de brechas contra la edición 10 y pregunta a tu organismo certificador la fecha exacta de transición.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "ASC Food Safety",
+     "https://ascfoodsafety.com/fssc-brcgs-sqf-ifs-which-version-applies-2026/"
+    ],
+    "en": {
+     "titulo": "SQF edition 10 is published but will not take effect before 1 January 2027",
+     "texto": "According to ASC Food Safety (updated 21 November 2026), edition 10 of the SQF code was published on 4 March 2026 and will not take effect before 1 January 2027. Audits continue against edition 9 in the meantime.",
+     "revisar": "If you are SQF certified, start the gap analysis against edition 10 and ask your certification body for the exact transition date."
+    },
+    "fijo": true
+   },
+   {
+    "fecha": "2026-11-21",
+    "titulo": "BRCGS Food Safety: sigue vigente la Issue 9 y la Issue 10 se espera para 2027",
+    "texto": "Según ASC Food Safety (actualizado el 21 de noviembre de 2026), BRCGS Food Safety sigue en la Issue 9, publicada el 1 de agosto de 2022. La Issue 10 no se ha publicado y, según el informe anual de BRCGS, está prevista para 2027 sin fecha confirmada. Las position statements v4 entraron en vigor el 10 de agosto de 2026.",
+    "revisar": "Si tu planta usa BRCGS, revisa las position statements v4 en tu próxima auditoría y sigue el anuncio de la Issue 10.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "ASC Food Safety",
+     "https://ascfoodsafety.com/fssc-brcgs-sqf-ifs-which-version-applies-2026/"
+    ],
+    "en": {
+     "titulo": "BRCGS Food Safety: Issue 9 remains in force and Issue 10 is expected for 2027",
+     "texto": "According to ASC Food Safety (updated 21 November 2026), BRCGS Food Safety remains on Issue 9, published on 1 August 2022. Issue 10 has not been published and, per the BRCGS annual report, is planned for 2027 with no confirmed date. Position statements v4 took effect on 10 August 2026.",
+     "revisar": "If your plant uses BRCGS, review the v4 position statements before your next audit and watch for the Issue 10 announcement."
+    },
+    "fijo": true
+   },
+   {
+    "fecha": "2026-11-21",
+    "titulo": "IFS Food versión 8: obligatoria desde el 1 de enero de 2024 y sin transición pendiente",
+    "texto": "Según ASC Food Safety (actualizado el 21 de noviembre de 2026), IFS Food versión 8 es obligatoria desde el 1 de enero de 2024 y no hay una transición pendiente.",
+    "revisar": "Si tu planta usa IFS, no hay cambio de versión a la vista. Aprovecha para revisar las no conformidades más repetidas de tus últimas auditorías.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "ASC Food Safety",
+     "https://ascfoodsafety.com/fssc-brcgs-sqf-ifs-which-version-applies-2026/"
+    ],
+    "en": {
+     "titulo": "IFS Food version 8: mandatory since 1 January 2024 with no transition pending",
+     "texto": "According to ASC Food Safety (updated 21 November 2026), IFS Food version 8 has been mandatory since 1 January 2024 and there is no pending transition.",
+     "revisar": "If your plant uses IFS, no version change is in sight. Use the time to review the most repeated nonconformities from your last audits."
+    },
+    "fijo": true
+   }
+  ],
+  "lmr": [
+   {
+    "fecha": "2026-02-24",
+    "titulo": "UE: el Reglamento 2026/215 retira todos los LMR de dimoxistrobina y baja los de etefón y propamocarb",
+    "texto": "Según FruitToday (24 de febrero de 2026), el Reglamento (UE) 2026/215, adoptado el 29 de enero de 2026, modifica los anexos II y V del Reglamento (CE) 396/2005. La UE no renovó la dimoxistrobina y todos sus LMR pasaron al límite de determinación analítica. Bajan los LMR de etefón en manzanas y arándanos, y el de propamocarb en lechuga. La fuente no indica la fecha de aplicación.",
+    "revisar": "Si exportas fruta, hortalizas o frutos secos a la UE, revisa si tus programas de aplicación usan estas sustancias y confirma la fecha de aplicación en el Diario Oficial.",
+    "markets": [
+     "eu"
+    ],
+    "cats": [
+     "frescos",
+     "frutos",
+     "agroquimicos"
+    ],
+    "fuente": [
+     "FruitToday",
+     "https://fruittoday.com/en/the-european-commission-revises-residue-limits-for-three-key-crop-protection-substances/"
+    ],
+    "en": {
+     "titulo": "EU: Regulation 2026/215 withdraws all dimoxystrobin MRLs and lowers ethephon and propamocarb limits",
+     "texto": "According to FruitToday (24 February 2026), Regulation (EU) 2026/215, adopted on 29 January 2026, amends Annexes II and V of Regulation (EC) 396/2005. The EU did not renew dimoxystrobin and all its MRLs were set at the limit of analytical determination. Ethephon MRLs fall for apples and blueberries, and the propamocarb limit for lettuce falls. The source does not give the application date.",
+     "revisar": "If you export fruit, vegetables or nuts to the EU, check whether your spray programmes use these substances and confirm the application date in the Official Journal."
+    },
+    "fijo": true
+   },
+   {
+    "fecha": "2025-11-04",
+    "titulo": "Argentina: la Resolución 843/2025 del SENASA cambia el registro, la importación y los LMR de fitosanitarios",
+    "texto": "La Resolución 843/2025 del SENASA se publicó el 4 de noviembre de 2025 y rige desde el 5 de enero de 2026. Mientras no haya datos nacionales, el SENASA usa como referencia los LMR del país de origen o, si no existen, los límites de cuantificación. Los productos sin antecedentes locales pueden tener un registro transitorio de hasta dos años. Las empresas tienen tres años para adecuar etiquetado y clasificación al Sistema Globalmente Armonizado.",
+    "revisar": "Si vendes fitosanitarios o exportas productos tratados desde Argentina, revisa qué LMR de referencia se aplica a cada sustancia y la fecha de adecuación del etiquetado.",
+    "markets": [
+     "ar",
+     "mercosur"
+    ],
+    "cats": [
+     "agroquimicos"
+    ],
+    "fuente": [
+     "Revista Chacra",
+     "https://www.revistachacra.com.ar/portada/el-senasa-moderniza-la-regulacion-de-fitosanitarios-e-incorpora-nuevos-criterios-para-importacion-registro-y-control-7584/"
+    ],
+    "en": {
+     "titulo": "Argentina: SENASA Resolution 843/2025 changes registration, import and MRLs for plant protection products",
+     "texto": "SENASA Resolution 843/2025 was published on 4 November 2025 and applies from 5 January 2026. While there is no national data, SENASA uses the MRLs of the country of origin as a reference or, if none exist, the limits of quantification. Products with no local record can get a transitional registration of up to two years. Companies have three years to bring labelling and classification into line with the Globally Harmonized System.",
+     "revisar": "If you sell plant protection products or export treated produce from Argentina, check which reference MRL applies to each substance and the labelling deadline."
+    },
+    "fijo": true
    }
   ]
  }
