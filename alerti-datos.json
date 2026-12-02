@@ -1,6 +1,88 @@
 {
- "revisado": "2026-12-01",
+ "revisado": "2026-12-02",
  "reg": [
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Mercosur y UE: foro empresarial el 2 de diciembre y reunión de cancilleres el 3 en Montevideo, con exportaciones en alza",
+   "texto": "Según Infobae (1 de diciembre), el acuerdo se aplica de forma provisional desde el 1 de mayo y la ratificación definitiva de la UE sigue pendiente. El 2 de diciembre se hace en Punta del Este el primer foro empresarial Mercosur-UE, con unos 900 empresarios. El 3 de diciembre los cancilleres del Mercosur y el comisario europeo de Comercio revisan los primeros resultados. Las exportaciones europeas al Mercosur subieron 9 %. Argentina exportó US$ 1.900 millones agropecuarios a la UE entre mayo y agosto, 21 % sobre el promedio de los tres años anteriores, y dice haber cubierto en 24 horas el cupo completo de miel y de arroz. Uruguay exportó US$ 860 millones entre mayo y septiembre (+12 %) y Paraguay US$ 352 millones entre enero y septiembre (+16,5 %).",
+   "revisar": "Si exportas miel, arroz u otros productos con cupo, confirma con tu importador si te queda cupo y si tu producto usa la preferencia.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "miel",
+    "cereales"
+   ],
+   "fuente": [
+    "Infobae",
+    "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
+   ],
+   "en": {
+    "titulo": "Mercosur and EU: business forum on 2 December and foreign ministers' meeting on the 3rd in Montevideo, with exports rising",
+    "texto": "According to Infobae (1 December), the agreement has applied provisionally since 1 May and final EU ratification is still pending. On 2 December the first Mercosur-EU business forum is held in Punta del Este, with about 900 businesspeople. On 3 December the Mercosur foreign ministers and the European trade commissioner review the first results. European exports to Mercosur rose 9%. Argentina exported US$1.9 billion of farm goods to the EU between May and August, 21% above the average of the previous three years, and says it filled the full honey and rice quotas in 24 hours. Uruguay exported US$860 million between May and September (+12%) and Paraguay US$352 million between January and September (+16.5%).",
+    "revisar": "If you export honey, rice or other quota products, confirm with your importer whether quota remains and whether your product uses the preference."
+   }
+  },
+  {
+   "fecha": "2026-12-01",
+   "titulo": "Mercosur: las exportaciones europeas de medicamentos suben 45 % y las de cosméticos 30 % con el acuerdo",
+   "texto": "Según Infobae (1 de diciembre), el comisario europeo de Comercio, Maroš Šefčovič, informó que desde la aplicación provisional del acuerdo con el Mercosur, las exportaciones europeas de productos farmacéuticos a Argentina, Brasil, Uruguay y Paraguay subieron 45 %, y las de cosméticos 30 %. El total de exportaciones europeas al bloque subió 9 % en los primeros meses.",
+   "revisar": "Si vendes medicamentos o cosméticos en el Mercosur, revisa cómo cambian tus aranceles y la competencia de productos europeos.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "farmacia",
+    "cosmeticos"
+   ],
+   "fuente": [
+    "Infobae",
+    "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
+   ],
+   "en": {
+    "titulo": "Mercosur: European exports of medicines rise 45% and cosmetics 30% under the agreement",
+    "texto": "According to Infobae (1 December), European trade commissioner Maroš Šefčovič said that since the provisional application of the agreement with Mercosur, European exports of pharmaceutical products to Argentina, Brazil, Uruguay and Paraguay rose 45%, and cosmetics 30%. Total European exports to the bloc rose 9% in the first months.",
+    "revisar": "If you sell medicines or cosmetics in Mercosur, review how your tariffs change and the competition from European products."
+   }
+  },
+  {
+   "fecha": "2026-11-28",
+   "titulo": "China: desde el 1 de diciembre rigen plazos más cortos para retirar alimentos del mercado",
+   "texto": "Según Asia Daily (28 de noviembre), desde el 1 de diciembre de 2026 rige la versión revisada de las Medidas para la Gestión de la Retirada de Alimentos de la SAMR. Refuerza la responsabilidad de productores y operadores y endurece las sanciones. Los plazos para iniciar una retirada bajan de 48 a 36 horas si hay riesgo de intoxicación crónica o daño general a la salud, y de 72 a 48 horas por otros incumplimientos de seguridad. Se mantienen 24 horas si hay riesgo de intoxicación aguda o daño grave. En la fabricación por contrato, la marca responde por la seguridad alimentaria y ambas partes deben informar a la autoridad local dentro de 10 días hábiles de firmado el contrato. Lo producido antes del 1 de diciembre puede venderse hasta el fin de su vida útil.",
+   "revisar": "Si exportas a China o fabricas por contrato para una marca china, revisa tu procedimiento de retiro y de comunicación para cumplir 24, 36 y 48 horas.",
+   "markets": [
+    "cn"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "Asia Daily",
+    "https://asiadaily.org/news/21155/"
+   ],
+   "en": {
+    "titulo": "China: shorter deadlines to recall food from the market apply from 1 December",
+    "texto": "According to Asia Daily (28 November), the revised SAMR Measures for the Management of Food Recalls apply from 1 December 2026. They reinforce the responsibility of producers and operators and toughen penalties. The deadlines to start a recall fall from 48 to 36 hours for a risk of chronic poisoning or general harm to health, and from 72 to 48 hours for other safety failures. They stay at 24 hours for a risk of acute poisoning or serious harm. In contract manufacturing, the brand owner is responsible for food safety and both parties must inform the local authority within 10 working days of signing the contract. Food produced before 1 December may be sold until the end of its shelf life.",
+    "revisar": "If you export to China or manufacture under contract for a Chinese brand, review your recall and notification procedure to meet 24, 36 and 48 hours."
+   }
+  },
   {
    "fecha": "2026-11-27",
    "titulo": "España: Eroski amplía el retiro de huevos tras confirmar Salmonella en el productor",
@@ -107,6 +189,31 @@
    }
   },
   {
+   "fecha": "2026-11-27",
+   "titulo": "España: la AESAN alerta por fideos de Australia con mostaza sin declarar",
+   "texto": "La AESAN publicó el 27 de noviembre la alerta ES2026/716 por fideos procedentes de Australia con presencia no declarada de mostaza, con advertencia para personas alérgicas. El listado de la AESAN no indica marca ni distribución.",
+   "revisar": "Si importas fideos, pastas o salsas asiáticas, revisa que el etiquetado declare todos los alérgenos de la formulación real, incluida la mostaza.",
+   "markets": [
+    "es",
+    "eu"
+   ],
+   "topics": [
+    "etiquetado"
+   ],
+   "cats": [
+    "cereales"
+   ],
+   "fuente": [
+    "AESAN",
+    "https://www.aesan.gob.es/en/alertas/alertas-alimentarias"
+   ],
+   "en": {
+    "titulo": "Spain: AESAN warns of noodles from Australia with undeclared mustard",
+    "texto": "AESAN published alert ES2026/716 on 27 November for noodles from Australia with undeclared mustard, with a warning for allergic people. AESAN's list gives no brand or distribution.",
+    "revisar": "If you import noodles, pasta or Asian sauces, check that the label declares every allergen in the real formulation, including mustard."
+   }
+  },
+  {
    "fecha": "2026-11-26",
    "titulo": "México: Cofepris alerta por Ozempic, Saxenda, semaglutida y filgrastim falsificados, y por el untable Duvalín",
    "texto": "Cofepris emitió alertas el 26 de noviembre por productos falsificados o ilegales. Incluyen Ozempic 2 mg con logotipo de Helix Labs, un fabricante sin registro en México, y Ozempic 0,25 y 0,5 mg de los lotes PP5K617 y PP7K381. También Saxenda lote MZF3L04, semaglutida genérica sin registro, y Filatil (filgrastim) lote 8515240918. Alertó además por Duvalín Untable de 900 g de cualquier lote, descontinuado desde 2021. Pide no comprar ni usar estos productos y verificar la autorización sanitaria de comercios y distribuidores.",
@@ -155,56 +262,9 @@
     "texto": "AESAN published an alert on 25 November (ref. ES2026/712) over possible glass fragments in nut mixes and sunflower seeds from Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. Catalonia notified it through the SCIRI system, based on the company's own checks. Initial distribution covers most of Spain and the products are being withdrawn from sale.",
     "revisar": "If you buy or pack nuts and seeds, ask your supplier for the affected lots and review your foreign-body controls, such as detectors and checks on glass containers."
    }
-  },
-  {
-   "fecha": "2026-11-24",
-   "titulo": "UE: el Parlamento respalda el paquete que endurece las importaciones de productos orgánicos",
-   "texto": "El Parlamento Europeo confirmó el 24 de noviembre su apoyo al paquete, con 486 votos a favor, 39 en contra y 140 abstenciones, según Ecoportal. Los productos de fuera de la UE solo podrían usar el logotipo orgánico europeo si cumplen normas equivalentes. Los países con sistema reconocido como equivalente, como Nueva Zelanda, EE. UU., Argentina y Canadá, conservarían sus etiquetas. Los pequeños productores de granel quedarían exentos de certificación si venden menos de 40.000 euros y 10.000 kg al año. Falta la aprobación formal del Consejo y se busca cerrarlo antes de fin de 2026.",
-   "revisar": "Si exportas productos orgánicos a la UE, confirma si tu país tiene equivalencia reconocida y si tu certificación cubre el uso del logotipo europeo.",
-   "markets": [
-    "eu",
-    "ar"
-   ],
-   "cats": [
-    "organicos"
-   ],
-   "fuente": [
-    "Ecoportal",
-    "https://www.ecoportal.net/mundo/europa-agricultura-ecologica-importaciones/"
-   ],
-   "en": {
-    "titulo": "EU: Parliament backs the package that tightens imports of organic products",
-    "texto": "The European Parliament confirmed its support for the package on 24 November, with 486 votes in favour, 39 against and 140 abstentions, according to Ecoportal. Non-EU products could only use the EU organic logo if they meet equivalent standards. Countries whose system is recognised as equivalent, such as New Zealand, the US, Argentina and Canada, would keep their labels. Small bulk producers would be exempt from certification if they sell less than EUR 40,000 and 10,000 kg a year. It still needs formal Council approval and the aim is to close it before the end of 2026.",
-    "revisar": "If you export organic products to the EU, confirm whether your country has recognised equivalence and whether your certification covers use of the EU logo."
-   }
   }
  ],
- "emp": [
-  {
-   "fecha": "2026-11-24",
-   "tipo": "compra",
-   "empresa": "Sanofi / Insmed",
-   "markets": [
-    "us",
-    "eu"
-   ],
-   "cats": [
-    "farmacia"
-   ],
-   "titulo": "Sanofi compra la biofarmacéutica estadounidense Insmed por unos US$ 41.000 millones",
-   "texto": "Sanofi adquirirá Insmed Incorporated por 175 dólares en efectivo por acción, una prima del 23,8%, lo que suma unos 41.000 millones de dólares (37.600 millones de euros). Insmed tiene los medicamentos Brinsupri y Arikayce y una cartera en desarrollo. Ambos consejos aprobaron la operación. Falta la aprobación de los accionistas de Insmed y las autorizaciones regulatorias de EE. UU. y otros países. El cierre se prevé en el primer semestre de 2027.",
-   "senal": "Una compra de esta escala suele traer auditorías, cambios de proveedores y nuevos requisitos de calidad en la cadena de suministro.",
-   "fuente": [
-    "El Español",
-    "https://elespanol.com/invertia/observatorios/sanidad/20261124/farmaceutica-francesa-sanofi-comprara-insmed-millones-euros/1003744469596_0.html"
-   ],
-   "en": {
-    "titulo": "Sanofi buys US biopharma Insmed for about US$41 billion",
-    "texto": "Sanofi will acquire Insmed Incorporated for US$175 in cash per share, a 23.8% premium, totalling about US$41 billion (EUR 37.6 billion). Insmed has the medicines Brinsupri and Arikayce and a development pipeline. Both boards approved the deal. It still needs Insmed shareholder approval and regulatory clearances in the US and other countries. Closing is expected in the first half of 2027.",
-    "senal": "A deal of this size usually brings audits, supplier changes and new quality requirements across the supply chain."
-   }
-  }
- ],
+ "emp": [],
  "ev": [
   {
    "ini": "2026-12-07",
@@ -1837,6 +1897,28 @@
      "texto": "The Trade Committee of the Interim Agreement met in Montevideo, according to Noticias Agropecuarias (23 November). Between May and September, Brazil exported US$12.21 billion of agricultural products to the EU (+14.8%), with the meat complex up 103.5% in value. Uruguay shipped US$860 million, but only US$38 million used the agreement's preferences. The 99,000-tonne beef quota at 7.5% has no split yet: Paraguay proposes equal shares, while Argentina, Brazil and Uruguay want a proportional criterion. EU sanitary and environmental requirements, such as traceability and the deforestation regulation, are still pending. The next meeting, with ministers, is on 3 December in Montevideo.",
      "revisar": "If you export meat, honey, rice, soy or fish to the EU, check whether your product uses the agreement's preference and what traceability you are asked for."
     }
+   },
+   {
+    "fecha": "2026-11-24",
+    "titulo": "UE: el Parlamento respalda el paquete que endurece las importaciones de productos orgánicos",
+    "texto": "El Parlamento Europeo confirmó el 24 de noviembre su apoyo al paquete, con 486 votos a favor, 39 en contra y 140 abstenciones, según Ecoportal. Los productos de fuera de la UE solo podrían usar el logotipo orgánico europeo si cumplen normas equivalentes. Los países con sistema reconocido como equivalente, como Nueva Zelanda, EE. UU., Argentina y Canadá, conservarían sus etiquetas. Los pequeños productores de granel quedarían exentos de certificación si venden menos de 40.000 euros y 10.000 kg al año. Falta la aprobación formal del Consejo y se busca cerrarlo antes de fin de 2026.",
+    "revisar": "Si exportas productos orgánicos a la UE, confirma si tu país tiene equivalencia reconocida y si tu certificación cubre el uso del logotipo europeo.",
+    "markets": [
+     "eu",
+     "ar"
+    ],
+    "cats": [
+     "organicos"
+    ],
+    "fuente": [
+     "Ecoportal",
+     "https://www.ecoportal.net/mundo/europa-agricultura-ecologica-importaciones/"
+    ],
+    "en": {
+     "titulo": "EU: Parliament backs the package that tightens imports of organic products",
+     "texto": "The European Parliament confirmed its support for the package on 24 November, with 486 votes in favour, 39 against and 140 abstentions, according to Ecoportal. Non-EU products could only use the EU organic logo if they meet equivalent standards. Countries whose system is recognised as equivalent, such as New Zealand, the US, Argentina and Canada, would keep their labels. Small bulk producers would be exempt from certification if they sell less than EUR 40,000 and 10,000 kg a year. It still needs formal Council approval and the aim is to close it before the end of 2026.",
+     "revisar": "If you export organic products to the EU, confirm whether your country has recognised equivalence and whether your certification covers use of the EU logo."
+    }
    }
   ],
   "emp": [
@@ -2211,6 +2293,30 @@
      "titulo": "Spain: Grupo Tello buys Málaga meat processor Moreno Plaza and reaches €465 million in revenue",
      "texto": "Grupo Tello Alimentación has completed the purchase of Moreno Plaza, a fresh meat company in Alhaurín el Grande (Málaga) with €55 million in revenue and 157 employees. The combined group will reach €465 million and around 1,600 staff, and ranks among the top ten meat operators in Spain. The price was not disclosed.",
      "senal": "When two meat companies merge, specifications, audits and suppliers are often unified, and requirements can change for the businesses that sell to them."
+    }
+   },
+   {
+    "fecha": "2026-11-24",
+    "tipo": "compra",
+    "empresa": "Sanofi / Insmed",
+    "markets": [
+     "us",
+     "eu"
+    ],
+    "cats": [
+     "farmacia"
+    ],
+    "titulo": "Sanofi compra la biofarmacéutica estadounidense Insmed por unos US$ 41.000 millones",
+    "texto": "Sanofi adquirirá Insmed Incorporated por 175 dólares en efectivo por acción, una prima del 23,8%, lo que suma unos 41.000 millones de dólares (37.600 millones de euros). Insmed tiene los medicamentos Brinsupri y Arikayce y una cartera en desarrollo. Ambos consejos aprobaron la operación. Falta la aprobación de los accionistas de Insmed y las autorizaciones regulatorias de EE. UU. y otros países. El cierre se prevé en el primer semestre de 2027.",
+    "senal": "Una compra de esta escala suele traer auditorías, cambios de proveedores y nuevos requisitos de calidad en la cadena de suministro.",
+    "fuente": [
+     "El Español",
+     "https://elespanol.com/invertia/observatorios/sanidad/20261124/farmaceutica-francesa-sanofi-comprara-insmed-millones-euros/1003744469596_0.html"
+    ],
+    "en": {
+     "titulo": "Sanofi buys US biopharma Insmed for about US$41 billion",
+     "texto": "Sanofi will acquire Insmed Incorporated for US$175 in cash per share, a 23.8% premium, totalling about US$41 billion (EUR 37.6 billion). Insmed has the medicines Brinsupri and Arikayce and a development pipeline. Both boards approved the deal. It still needs Insmed shareholder approval and regulatory clearances in the US and other countries. Closing is expected in the first half of 2027.",
+     "senal": "A deal of this size usually brings audits, supplier changes and new quality requirements across the supply chain."
     }
    }
   ],
