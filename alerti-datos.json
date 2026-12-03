@@ -2,6 +2,35 @@
  "revisado": "2026-12-02",
  "reg": [
   {
+   "fecha": "2026-12-02",
+   "titulo": "Mercosur y UE: Sefcovic dice en Punta del Este que el reparto de cuotas de carne, aves y azúcar se resolverá; mañana se reúne con los cancilleres",
+   "texto": "Según EFE (2 de diciembre), en el foro empresarial de Punta del Este el comisario europeo de Comercio, Maros Sefcovic, dijo que el reparto de las cuotas de exportación del Mercosur a la UE es uno de los pasos más complejos y que confía en una solución. Los socios del Mercosur aún no definen qué porcentaje corresponde a cada país en carne, aves y azúcar. Sefcovic citó un aumento de 27 % en las exportaciones del Mercosur a la UE y de 9 % en las europeas al Mercosur, desde que el acuerdo se aplica de forma provisional (1 de mayo). La ratificación del Parlamento Europeo sigue pendiente. El jueves 3 de diciembre se reúne en Montevideo con los cancilleres del Mercosur. Argentina asume la presidencia pro tempore por seis meses.",
+   "revisar": "Si exportas carne, aves o azúcar a la UE, pregunta a tu autoridad o asociación sectorial cómo se repartirá el cupo antes de comprometer volúmenes.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes"
+   ],
+   "fuente": [
+    "EFE vía ABC Color",
+    "https://www.abc.com.py/internacionales/2026/12/02/comisario-europeo-cree-que-el-mercosur-resolvera-la-distribucion-de-cuotas-de-exportacion/"
+   ],
+   "en": {
+    "titulo": "Mercosur and EU: Sefcovic says in Punta del Este that the split of beef, poultry and sugar quotas will be resolved; he meets foreign ministers tomorrow",
+    "texto": "According to EFE (2 December), at the business forum in Punta del Este the European trade commissioner, Maros Sefcovic, said that splitting Mercosur's export quotas to the EU is one of the most complex steps and that he is confident of a solution. Mercosur members have not yet set each country's share of beef, poultry and sugar. Sefcovic cited a 27% rise in Mercosur exports to the EU and 9% in European exports to Mercosur since the agreement began applying provisionally (1 May). European Parliament ratification is still pending. On Thursday 3 December he meets the Mercosur foreign ministers in Montevideo. Argentina takes the pro tempore presidency for six months.",
+    "revisar": "If you export beef, poultry or sugar to the EU, ask your authority or trade association how the quota will be split before committing volumes."
+   }
+  },
+  {
    "fecha": "2026-12-01",
    "titulo": "Mercosur y UE: foro empresarial el 2 de diciembre y reunión de cancilleres el 3 en Montevideo, con exportaciones en alza",
    "texto": "Según Infobae (1 de diciembre), el acuerdo se aplica de forma provisional desde el 1 de mayo y la ratificación definitiva de la UE sigue pendiente. El 2 de diciembre se hace en Punta del Este el primer foro empresarial Mercosur-UE, con unos 900 empresarios. El 3 de diciembre los cancilleres del Mercosur y el comisario europeo de Comercio revisan los primeros resultados. Las exportaciones europeas al Mercosur subieron 9 %. Argentina exportó US$ 1.900 millones agropecuarios a la UE entre mayo y agosto, 21 % sobre el promedio de los tres años anteriores, y dice haber cubierto en 24 horas el cupo completo de miel y de arroz. Uruguay exportó US$ 860 millones entre mayo y septiembre (+12 %) y Paraguay US$ 352 millones entre enero y septiembre (+16,5 %).",
