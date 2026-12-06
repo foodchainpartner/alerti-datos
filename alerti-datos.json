@@ -2,6 +2,33 @@
  "revisado": "2026-12-06",
  "reg": [
   {
+   "fecha": "2026-12-04",
+   "titulo": "Mercosur: Argentina asume la presidencia pro tempore y promete quitar trabas para que los exportadores usen el acuerdo con la UE",
+   "texto": "Según Agrofy (4 de diciembre), Javier Milei asumió la presidencia pro tempore del Mercosur en la Cumbre 69, en Montevideo, y dijo que el primer paso es cumplir lo ya firmado e implementar los compromisos comerciales vigentes. El acuerdo con la UE se aplica de forma provisional desde el 1 de mayo. Argentina dijo que eliminará obstáculos burocráticos para que los exportadores aprovechen las diferencias arancelarias pactadas, e impulsará una revisión del arancel externo común, la simplificación de trámites y un mecanismo de transparencia para los nuevos acuerdos. La nota no menciona cuotas ni productos específicos.",
+   "revisar": "Si exportas desde Argentina, pregunta a tu despachante qué trámites de exportación a la UE se van a simplificar y cuándo; si exportas desde otro país del Mercosur, sigue qué decide cada gobierno sobre los trámites propios.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "Agrofy News",
+    "https://news.agrofy.com.ar/noticia/217144/milei-asumio-presidencia-pro-tempore-mercosur-pidio-cumplir-acuerdo-union-europea-libertad-cerrar-nu"
+   ],
+   "en": {
+    "titulo": "Mercosur: Argentina takes the pro tempore presidency and promises to remove obstacles so exporters can use the EU agreement",
+    "texto": "According to Agrofy (4 December), Javier Milei took over the Mercosur pro tempore presidency at Summit 69 in Montevideo and said the first step is to comply with what has been signed and implement the trade commitments already in force. The EU agreement has applied provisionally since 1 May. Argentina said it will remove bureaucratic obstacles so exporters can take advantage of the agreed tariff differences, and will push for a review of the common external tariff, simpler procedures and a transparency mechanism for new agreements. The article does not mention quotas or specific products.",
+    "revisar": "If you export from Argentina, ask your customs broker which export procedures to the EU will be simplified and when; if you export from another Mercosur country, follow what your own government decides on its procedures."
+   }
+  },
+  {
    "fecha": "2026-12-03",
    "titulo": "Mercosur y UE: la reunión ministerial no cerró el reparto de cuotas; Paraguay pide 25 % para cada país y el cupo sigue por orden de llegada",
    "texto": "El 3 de diciembre, en Montevideo, el canciller uruguayo Mario Lubetkin dijo junto al comisario europeo Maros Sefcovic que no hay acuerdo sobre las cuotas de exportación a la UE y que hay un proceso de flexibilización en curso. Paraguay propone repartirlas en partes iguales, 25 % cada país. Argentina, Brasil y Uruguay prefieren un reparto según capacidad productiva e historial exportador. Mientras tanto, el acceso funciona por orden de llegada. Según Economía.com.py, el reparto cubre carne, aves, cerdo, azúcar, etanol, arroz y miel; en carne vacuna la cuota anual del Mercosur es de 99.000 toneladas con arancel preferencial de 7,5 %, aplicada de forma gradual, y solo 11.000 toneladas se abrieron en el primer período de 2026. Argentina asume la presidencia pro tempore del Mercosur y le tocará buscar el entendimiento.",
