@@ -1,6 +1,60 @@
 {
- "revisado": "2026-12-02",
+ "revisado": "2026-12-06",
  "reg": [
+  {
+   "fecha": "2026-12-03",
+   "titulo": "Mercosur y UE: la reunión ministerial no cerró el reparto de cuotas; Paraguay pide 25 % para cada país y el cupo sigue por orden de llegada",
+   "texto": "El 3 de diciembre, en Montevideo, el canciller uruguayo Mario Lubetkin dijo junto al comisario europeo Maros Sefcovic que no hay acuerdo sobre las cuotas de exportación a la UE y que hay un proceso de flexibilización en curso. Paraguay propone repartirlas en partes iguales, 25 % cada país. Argentina, Brasil y Uruguay prefieren un reparto según capacidad productiva e historial exportador. Mientras tanto, el acceso funciona por orden de llegada. Según Economía.com.py, el reparto cubre carne, aves, cerdo, azúcar, etanol, arroz y miel; en carne vacuna la cuota anual del Mercosur es de 99.000 toneladas con arancel preferencial de 7,5 %, aplicada de forma gradual, y solo 11.000 toneladas se abrieron en el primer período de 2026. Argentina asume la presidencia pro tempore del Mercosur y le tocará buscar el entendimiento.",
+   "revisar": "Si exportas carne, miel, arroz o azúcar a la UE, hasta que haya reparto el cupo se agota por orden de llegada: coordina embarques y certificados con tu importador sin esperar el acuerdo.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "miel",
+    "cereales"
+   ],
+   "fuente": [
+    "Yahoo Noticias y Economía.com.py",
+    "https://es-us.noticias.yahoo.com/mercosur-logra-acordar-cuotas-exportaci%C3%B3n-195922295.html"
+   ],
+   "en": {
+    "titulo": "Mercosur and EU: the ministerial meeting did not settle the quota split; Paraguay asks for 25% per country and quota stays first come, first served",
+    "texto": "On 3 December in Montevideo, Uruguayan foreign minister Mario Lubetkin said, next to European commissioner Maros Sefcovic, that there is no agreement on export quotas to the EU and that a flexibilisation process is under way. Paraguay proposes an equal split, 25% per country. Argentina, Brazil and Uruguay prefer a split based on production capacity and export history. Meanwhile access works on a first-come basis. According to Economia.com.py, the split covers beef, poultry, pork, sugar, ethanol, rice and honey; in beef the annual Mercosur quota is 99,000 tonnes at a 7.5% preferential tariff, phased in, and only 11,000 tonnes were opened in the first period of 2026. Argentina takes the Mercosur pro tempore presidency and will have to seek an understanding.",
+    "revisar": "If you export beef, honey, rice or sugar to the EU, until there is a split the quota runs out first come, first served: coordinate shipments and certificates with your importer without waiting for the deal."
+   }
+  },
+  {
+   "fecha": "2026-12-04",
+   "titulo": "EE. UU.: proponen una definición oficial de alimento ultraprocesado; comentarios hasta el 4 de enero de 2027",
+   "texto": "Según Food Safety News (4 de diciembre), el expediente FDA-2025-N-1793 propone que un alimento procesado sea ultraprocesado si contiene un colorante certificado o un edulcorante no nutritivo, o un conservante químico o un ingrediente añadido que aporte dulzor, sabor o textura. Quedan fuera los preparados para lactantes, los alimentos medicinales, los que cumplen la definición de \"saludable\" de la FDA, los alimentos integrales y los de un solo ingrediente. Los comentarios se reciben en regulations.gov hasta el 4 de enero de 2027.",
+   "revisar": "Si exportas alimentos procesados a EE. UU., revisa tus fórmulas contra esos criterios (colorantes, edulcorantes, conservantes, saborizantes) y decide si presentas comentarios antes del 4 de enero.",
+   "markets": [
+    "us"
+   ],
+   "topics": [
+    "etiquetado",
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "Food Safety News",
+    "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
+   ],
+   "en": {
+    "titulo": "US: an official definition of ultra-processed food is proposed; comments due 4 January 2027",
+    "texto": "According to Food Safety News (4 December), docket FDA-2025-N-1793 proposes that a processed food be ultra-processed if it contains a certified colour or a non-nutritive sweetener, or a chemical preservative or an added ingredient that provides sweetness, flavour or texture. Infant formula, medical foods, foods that meet FDA's \"healthy\" definition, whole foods and single-ingredient foods are excluded. Comments are open on regulations.gov until 4 January 2027.",
+    "revisar": "If you export processed foods to the US, check your formulas against those criteria (colours, sweeteners, preservatives, flavourings) and decide whether to file comments before 4 January."
+   }
+  },
   {
    "fecha": "2026-12-02",
    "titulo": "Mercosur y UE: Sefcovic dice en Punta del Este que el reparto de cuotas de carne, aves y azúcar se resolverá; mañana se reúne con los cancilleres",
@@ -88,208 +142,6 @@
     "titulo": "Mercosur: European exports of medicines rise 45% and cosmetics 30% under the agreement",
     "texto": "According to Infobae (1 December), European trade commissioner Maroš Šefčovič said that since the provisional application of the agreement with Mercosur, European exports of pharmaceutical products to Argentina, Brazil, Uruguay and Paraguay rose 45%, and cosmetics 30%. Total European exports to the bloc rose 9% in the first months.",
     "revisar": "If you sell medicines or cosmetics in Mercosur, review how your tariffs change and the competition from European products."
-   }
-  },
-  {
-   "fecha": "2026-11-28",
-   "titulo": "China: desde el 1 de diciembre rigen plazos más cortos para retirar alimentos del mercado",
-   "texto": "Según Asia Daily (28 de noviembre), desde el 1 de diciembre de 2026 rige la versión revisada de las Medidas para la Gestión de la Retirada de Alimentos de la SAMR. Refuerza la responsabilidad de productores y operadores y endurece las sanciones. Los plazos para iniciar una retirada bajan de 48 a 36 horas si hay riesgo de intoxicación crónica o daño general a la salud, y de 72 a 48 horas por otros incumplimientos de seguridad. Se mantienen 24 horas si hay riesgo de intoxicación aguda o daño grave. En la fabricación por contrato, la marca responde por la seguridad alimentaria y ambas partes deben informar a la autoridad local dentro de 10 días hábiles de firmado el contrato. Lo producido antes del 1 de diciembre puede venderse hasta el fin de su vida útil.",
-   "revisar": "Si exportas a China o fabricas por contrato para una marca china, revisa tu procedimiento de retiro y de comunicación para cumplir 24, 36 y 48 horas.",
-   "markets": [
-    "cn"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "Asia Daily",
-    "https://asiadaily.org/news/21155/"
-   ],
-   "en": {
-    "titulo": "China: shorter deadlines to recall food from the market apply from 1 December",
-    "texto": "According to Asia Daily (28 November), the revised SAMR Measures for the Management of Food Recalls apply from 1 December 2026. They reinforce the responsibility of producers and operators and toughen penalties. The deadlines to start a recall fall from 48 to 36 hours for a risk of chronic poisoning or general harm to health, and from 72 to 48 hours for other safety failures. They stay at 24 hours for a risk of acute poisoning or serious harm. In contract manufacturing, the brand owner is responsible for food safety and both parties must inform the local authority within 10 working days of signing the contract. Food produced before 1 December may be sold until the end of its shelf life.",
-    "revisar": "If you export to China or manufacture under contract for a Chinese brand, review your recall and notification procedure to meet 24, 36 and 48 hours."
-   }
-  },
-  {
-   "fecha": "2026-11-27",
-   "titulo": "España: Eroski amplía el retiro de huevos tras confirmar Salmonella en el productor",
-   "texto": "Eroski anunció el 27 de noviembre la retirada de huevos de marca propia suministrados por Larrabe Oilotegia, después de que se confirmara Salmonella en las instalaciones del productor el 26 de noviembre. Afecta a cinco referencias de huevos de suelo (lote L0222F, consumo preferente entre el 27 de noviembre y el 13 de diciembre) y a cuatro de jaula (lote L0233F, todas las unidades). Es la ampliación de una retirada preventiva del 17 de noviembre y de otra del 25 de noviembre. La compañía dice que todos los huevos afectados ya están fuera del mercado.",
-   "revisar": "Si compras o distribuyes huevos y ovoproductos en España, pide a tu proveedor el origen de la granja y confirma que no recibiste esos lotes.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "micro"
-   ],
-   "cats": [
-    "huevos"
-   ],
-   "fuente": [
-    "Redacción Médica",
-    "https://www.redaccionmedica.com/nutricion/20261127/retirados-del-mercado-en-espana-varios-lotes-de-huevos-suelo-jaula-por-posible-salmonela/367134_0.html"
-   ],
-   "en": {
-    "titulo": "Spain: Eroski expands its egg recall after Salmonella is confirmed at the producer",
-    "texto": "On 27 November Eroski announced the withdrawal of own-brand eggs supplied by Larrabe Oilotegia, after Salmonella was confirmed at the producer's facilities on 26 November. It covers five free-range egg references (lot L0222F, best before between 27 November and 13 December) and four caged-hen references (lot L0233F, all units). It expands a precautionary recall of 17 November and another on 25 November. The company says all affected eggs are already off the market.",
-    "revisar": "If you buy or distribute eggs and egg products in Spain, ask your supplier for the farm of origin and confirm you did not receive those lots."
-   }
-  },
-  {
-   "fecha": "2026-11-27",
-   "titulo": "UE: el reglamento contra la deforestación pone a los importadores europeos como \"policía de frontera\" para la carne y la soya del Mercosur",
-   "texto": "Según La Nación (27 de noviembre), el Reglamento (UE) 1115/2023 sobre productos libres de deforestación se aplicaría a partir de enero de 2027, tras dos aplazamientos. Cubre, entre otros, carne vacuna y soya. Los importadores europeos deberán verificar el origen y trasladar las exigencias a sus proveedores. La trazabilidad pasa a ser la condición para mantener el acceso. Argentina está clasificada como riesgo estándar y pide pasar a riesgo bajo. Polonia, Hungría y Malta aún no designaron organismos de control.",
-   "revisar": "Si exportas carne o soya a la UE, confirma con tu importador qué sistema de trazabilidad y qué datos de origen te va a pedir.",
-   "markets": [
-    "eu",
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes",
-    "cereales"
-   ],
-   "fuente": [
-    "La Nación",
-    "https://lanacion.com.ar/economia/campo/policia-de-frontera-los-importadores-europeos-admiten-que-tendran-un-rol-sin-precedentes-por-una-nid27112026"
-   ],
-   "en": {
-    "titulo": "EU: the deforestation regulation makes European importers a \"border police\" for Mercosur beef and soy",
-    "texto": "According to La Nación (27 November), Regulation (EU) 1115/2023 on deforestation-free products would apply from January 2027, after two postponements. It covers, among others, beef and soy. European importers will have to verify origin and pass the requirements on to their suppliers. Traceability becomes the condition for keeping access. Argentina is classed as standard risk and is asking to move to low risk. Poland, Hungary and Malta have not yet designated control bodies.",
-    "revisar": "If you export beef or soy to the EU, confirm with your importer which traceability system and origin data it will ask you for."
-   }
-  },
-  {
-   "fecha": "2026-11-27",
-   "titulo": "UE y Mercosur: Macron llama \"dopada\" a la carne bovina brasileña y las entidades rurales del bloque responden",
-   "texto": "Según Ámbito (27 de noviembre), Emmanuel Macron dijo ante productores franceses que la carne bovina del Mercosur, en particular la brasileña, es \"dopada\" y entra a Europa sin cumplir las normas del bloque, y que Francia buscará reforzar los controles sanitarios. La UE aplica desde principios de septiembre de 2026 una restricción a varios productos de origen animal de Brasil, entre ellos carne bovina y aviar. El gobierno de Brasil rechazó los dichos. Diez entidades rurales de Brasil, Argentina, Paraguay, Uruguay, Chile y Bolivia pidieron criterios objetivos y proporcionales.",
-   "revisar": "Si exportas carne al mercado europeo, prepara documentación sanitaria completa: los controles pueden endurecerse.",
-   "markets": [
-    "eu",
-    "br",
-    "mercosur",
-    "ar",
-    "uy",
-    "py"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes"
-   ],
-   "fuente": [
-    "Ámbito",
-    "https://www.ambito.com/mundo/emmanuel-macron-califico-dopada-la-carne-brasil-y-genero-el-repudio-del-gobierno-lula-y-del-mercosur-n6350258"
-   ],
-   "en": {
-    "titulo": "EU and Mercosur: Macron calls Brazilian beef \"doped\" and the bloc's farm groups respond",
-    "texto": "According to Ámbito (27 November), Emmanuel Macron told French producers that Mercosur beef, particularly Brazilian, is \"doped\" and enters Europe without meeting the bloc's rules, and that France will seek to strengthen sanitary controls. Since early September 2026 the EU has applied a restriction on several animal-origin products from Brazil, including beef and poultry. Brazil's government rejected the remarks. Ten farm groups from Brazil, Argentina, Paraguay, Uruguay, Chile and Bolivia asked for objective and proportionate criteria.",
-    "revisar": "If you export beef to the European market, prepare complete sanitary documentation: controls may tighten."
-   }
-  },
-  {
-   "fecha": "2026-11-27",
-   "titulo": "Colombia: el proyecto de ley de rescate fiscal subiría de 5 % a 19 % el impuesto a bebidas azucaradas y ultraprocesados",
-   "texto": "Según Chicanoticias (27 de noviembre), el proyecto de ley de rescate fiscal de 2026 subiría del 5 % al 19 % el impuesto a las bebidas azucaradas y a los productos ultraprocesados. Fenalco, que agrupa a los comerciantes, advierte que afectaría a las tiendas de barrio. La fuente no indica en qué etapa está el proyecto ni desde cuándo regiría.",
-   "revisar": "Si vendes bebidas azucaradas o ultraprocesados en Colombia, simula el efecto de un 19 % en tu precio y sigue el trámite del proyecto.",
-   "markets": [
-    "co"
-   ],
-   "cats": [
-    "bebidas"
-   ],
-   "fuente": [
-    "Chicanoticias",
-    "https://www.chicanoticias.com/2026/11/27/fenalco-aumento-impuestos/"
-   ],
-   "en": {
-    "titulo": "Colombia: the fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%",
-    "texto": "According to Chicanoticias (27 November), the 2026 fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%. Fenalco, which represents retailers, warns it would hit neighbourhood shops. The source does not say what stage the bill is at or when it would apply.",
-    "revisar": "If you sell sugary drinks or ultra-processed products in Colombia, model the effect of 19% on your price and follow the bill's progress."
-   }
-  },
-  {
-   "fecha": "2026-11-27",
-   "titulo": "España: la AESAN alerta por fideos de Australia con mostaza sin declarar",
-   "texto": "La AESAN publicó el 27 de noviembre la alerta ES2026/716 por fideos procedentes de Australia con presencia no declarada de mostaza, con advertencia para personas alérgicas. El listado de la AESAN no indica marca ni distribución.",
-   "revisar": "Si importas fideos, pastas o salsas asiáticas, revisa que el etiquetado declare todos los alérgenos de la formulación real, incluida la mostaza.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "etiquetado"
-   ],
-   "cats": [
-    "cereales"
-   ],
-   "fuente": [
-    "AESAN",
-    "https://www.aesan.gob.es/en/alertas/alertas-alimentarias"
-   ],
-   "en": {
-    "titulo": "Spain: AESAN warns of noodles from Australia with undeclared mustard",
-    "texto": "AESAN published alert ES2026/716 on 27 November for noodles from Australia with undeclared mustard, with a warning for allergic people. AESAN's list gives no brand or distribution.",
-    "revisar": "If you import noodles, pasta or Asian sauces, check that the label declares every allergen in the real formulation, including mustard."
-   }
-  },
-  {
-   "fecha": "2026-11-26",
-   "titulo": "México: Cofepris alerta por Ozempic, Saxenda, semaglutida y filgrastim falsificados, y por el untable Duvalín",
-   "texto": "Cofepris emitió alertas el 26 de noviembre por productos falsificados o ilegales. Incluyen Ozempic 2 mg con logotipo de Helix Labs, un fabricante sin registro en México, y Ozempic 0,25 y 0,5 mg de los lotes PP5K617 y PP7K381. También Saxenda lote MZF3L04, semaglutida genérica sin registro, y Filatil (filgrastim) lote 8515240918. Alertó además por Duvalín Untable de 900 g de cualquier lote, descontinuado desde 2021. Pide no comprar ni usar estos productos y verificar la autorización sanitaria de comercios y distribuidores.",
-   "revisar": "Si distribuyes medicamentos o alimentos en México, revisa que tus lotes y tus canales de venta estén autorizados y que no aparezcan en estas alertas.",
-   "markets": [
-    "mx"
-   ],
-   "topics": [
-    "fraude"
-   ],
-   "cats": [
-    "farmacia",
-    "cacaocafe"
-   ],
-   "fuente": [
-    "Infobae",
-    "https://www.infobae.com/mexico/2026/11/27/cofepris-emite-alerta-por-medicamentos-y-productos-falsificados-ozempic-y-hasta-duvalin-en-la-lista/"
-   ],
-   "en": {
-    "titulo": "Mexico: Cofepris warns of counterfeit Ozempic, Saxenda, semaglutide and filgrastim, and of Duvalín spread",
-    "texto": "On 26 November Cofepris issued alerts on counterfeit or illegal products. They include Ozempic 2 mg bearing the Helix Labs logo, a manufacturer with no registration in Mexico, and Ozempic 0.25 and 0.5 mg from lots PP5K617 and PP7K381. Also Saxenda lot MZF3L04, unregistered generic semaglutide and Filatil (filgrastim) lot 8515240918. It also warned about Duvalín spread in 900 g packs of any lot, discontinued since 2021. It asks people not to buy or use these products and to check the health authorisation of shops and distributors.",
-    "revisar": "If you distribute medicines or food in Mexico, check that your lots and sales channels are authorised and do not appear in these alerts."
-   }
-  },
-  {
-   "fecha": "2026-11-25",
-   "titulo": "España: la AESAN alerta por fragmentos de vidrio en frutos secos y pipas de varias marcas",
-   "texto": "La AESAN publicó el 25 de noviembre una alerta (ref. ES2026/712) por posible presencia de fragmentos de vidrio en mezclas de frutos secos y pipas de girasol de Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour y Medina. La notificó Cataluña por el sistema SCIRI, a partir del autocontrol de la empresa. La distribución inicial cubre casi toda España y los productos se retiran de la venta.",
-   "revisar": "Si compras o envasas frutos secos y semillas, pide a tu proveedor los lotes afectados y revisa los controles de cuerpos extraños, como detectores y revisión de envases de vidrio.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "contaminantes"
-   ],
-   "cats": [
-    "frutos"
-   ],
-   "fuente": [
-    "AESAN",
-    "https://www.aesan.gob.es/alertas/2026_88"
-   ],
-   "en": {
-    "titulo": "Spain: AESAN warns of glass fragments in nuts and sunflower seeds from several brands",
-    "texto": "AESAN published an alert on 25 November (ref. ES2026/712) over possible glass fragments in nut mixes and sunflower seeds from Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. Catalonia notified it through the SCIRI system, based on the company's own checks. Initial distribution covers most of Spain and the products are being withdrawn from sale.",
-    "revisar": "If you buy or pack nuts and seeds, ask your supplier for the affected lots and review your foreign-body controls, such as detectors and checks on glass containers."
    }
   }
  ],
@@ -384,6 +236,26 @@
    }
   },
   {
+   "ini": "2026-12-16",
+   "fin": "2026-12-16",
+   "nombre": "Masterclass AINIA: legislación alimentaria 2027 en la UE y España",
+   "lugar": "En línea, 09:30 a 10:30 hora de España (100 €)",
+   "markets": [
+    "eu",
+    "es"
+   ],
+   "tipo": "inocuidad",
+   "cats": [],
+   "texto": "Masterclass de 60 minutos de AINIA sobre el panorama regulatorio 2027: nuevos límites de MOAH, el paquete de simplificación Food and Feed Safety Omnibus X, el nuevo modelo europeo para materiales en contacto con alimentos, alegaciones ambientales y nuevos alimentos. Inscripción hasta el 15 de diciembre a las 15:00 (hora de España).",
+   "url": "https://formacion.ainia.es/curso/legislacion-alimentaria-2027/",
+   "fuente": "AINIA",
+   "en": {
+    "nombre": "AINIA masterclass: food legislation 2027 in the EU and Spain",
+    "lugar": "Online, 09:30 to 10:30 Spanish time (EUR 100)",
+    "texto": "60-minute AINIA masterclass on the 2027 regulatory outlook: new MOAH limits, the Food and Feed Safety Omnibus X simplification package, the new European model for food contact materials, environmental claims and novel foods. Registration closes 15 December at 15:00 (Spanish time)."
+   }
+  },
+  {
    "ini": "2027-01-06",
    "fin": "2027-01-08",
    "nombre": "Indusfood Manufacturing 2027",
@@ -458,9 +330,111 @@
     "lugar": "San Francisco, US (Moscone Center)",
     "texto": "Specialty and gourmet food trade show in San Francisco. Useful for exporters looking for buyers in the US."
    }
+  },
+  {
+   "ini": "2027-01-25",
+   "fin": "2027-01-27",
+   "nombre": "Combination Products in the EU 2027 (RAPS)",
+   "lugar": "Bruselas, Bélgica",
+   "markets": [
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "farmacia"
+   ],
+   "texto": "Curso presencial sobre productos combinados en la UE.",
+   "url": "https://www.raps.org/learn-develop/events/2027-combination-products-in-the-eu.html",
+   "fuente": "RAPS",
+   "en": {
+    "nombre": "Combination Products in the EU 2027 (RAPS)",
+    "lugar": "Brussels, Belgium",
+    "texto": "In-person course on combination products in the EU."
+   }
+  },
+  {
+   "ini": "2027-01-26",
+   "fin": "2027-01-28",
+   "nombre": "International Feed Expo 2027 y Pet Food Conference",
+   "lugar": "Atlanta, EE. UU.",
+   "markets": [
+    "us"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "animal"
+   ],
+   "texto": "Feria de alimentación animal de la AFIA, con la conferencia de alimento para mascotas el 26 de enero.",
+   "url": "https://www.afia.org/events/calendar/2027-international-feed-expo/",
+   "fuente": "AFIA",
+   "en": {
+    "nombre": "International Feed Expo 2027 and Pet Food Conference",
+    "lugar": "Atlanta, USA",
+    "texto": "AFIA animal feed expo, with the pet food conference on 26 January."
+   }
+  },
+  {
+   "ini": "2027-02-03",
+   "fin": "2027-02-05",
+   "nombre": "Fruit Logistica 2027",
+   "lugar": "Berlín, Alemania",
+   "markets": [
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "frescos",
+    "frutos"
+   ],
+   "texto": "Feria internacional de frutas y hortalizas frescas, con exportadores de Latinoamérica y compradores europeos. Es una de las citas del año para reunirse con importadores de la UE.",
+   "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
+   "fuente": "Serviscomplet (calendario de ferias 2027)"
   }
  ],
  "plazos": [
+  {
+   "f": "2026-12-11",
+   "lbl": "11 dic 2026",
+   "m": [
+    "us"
+   ],
+   "tema": "Cannabis",
+   "tit": "EE. UU.: la prohibición federal de productos de cáñamo con THC entra en su fase general; desde el 12 de noviembre ya rige la fase de cannabinoides sintéticos (solo se permiten 0,4 mg de THC total por envase)",
+   "fu": [
+    "Marijuana Moment",
+    "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/"
+   ],
+   "pub": "12 nov 2026",
+   "cats": [
+    "cannabis"
+   ],
+   "en": {
+    "lbl": "11 Dec 2026",
+    "tema": "Cannabis",
+    "pub": "12 Nov 2026",
+    "tit": "US: the federal ban on hemp products with THC enters its general phase; the synthetic cannabinoid phase has applied since 12 November (only 0.4 mg of total THC per package is allowed)"
+   }
+  },
+  {
+   "f": "2027-01-04",
+   "lbl": "4 ene 2027",
+   "m": [
+    "us"
+   ],
+   "tema": "Etiquetado",
+   "tit": "EE. UU.: fecha límite para comentar la definición propuesta de alimento ultraprocesado (expediente FDA-2025-N-1793)",
+   "fu": [
+    "Food Safety News",
+    "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
+   ],
+   "pub": "4 dic 2026",
+   "en": {
+    "lbl": "4 Jan 2027",
+    "tema": "Labelling",
+    "pub": "4 Dec 2026",
+    "tit": "US: deadline to comment on the proposed definition of ultra-processed food (docket FDA-2025-N-1793)"
+   }
+  },
   {
    "f": "2027-04-01",
    "lbl": "1 abr 2027",
@@ -546,91 +520,9 @@
     "pub": "6 Nov 2026",
     "tit": "Chile: the gluten-free foods decree is postponed from March 2027 to September 2028 (dedicated shelving, labelling and new definition)"
    }
-  },
-  {
-   "f": "2026-12-11",
-   "lbl": "11 dic 2026",
-   "m": [
-    "us"
-   ],
-   "tema": "Cannabis",
-   "tit": "EE. UU.: la prohibición federal de productos de cáñamo con THC entra en su fase general; desde el 12 de noviembre ya rige la fase de cannabinoides sintéticos (solo se permiten 0,4 mg de THC total por envase)",
-   "fu": [
-    "Marijuana Moment",
-    "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/"
-   ],
-   "pub": "12 nov 2026",
-   "cats": [
-    "cannabis"
-   ],
-   "en": {
-    "lbl": "11 Dec 2026",
-    "tema": "Cannabis",
-    "pub": "12 Nov 2026",
-    "tit": "US: the federal ban on hemp products with THC enters its general phase; the synthetic cannabinoid phase has applied since 12 November (only 0.4 mg of total THC per package is allowed)"
-   }
   }
  ],
  "ev_futuro": [
-  {
-   "ini": "2027-01-25",
-   "fin": "2027-01-27",
-   "nombre": "Combination Products in the EU 2027 (RAPS)",
-   "lugar": "Bruselas, Bélgica",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "farmacia"
-   ],
-   "texto": "Curso presencial sobre productos combinados en la UE.",
-   "url": "https://www.raps.org/learn-develop/events/2027-combination-products-in-the-eu.html",
-   "fuente": "RAPS",
-   "en": {
-    "nombre": "Combination Products in the EU 2027 (RAPS)",
-    "lugar": "Brussels, Belgium",
-    "texto": "In-person course on combination products in the EU."
-   }
-  },
-  {
-   "ini": "2027-01-26",
-   "fin": "2027-01-28",
-   "nombre": "International Feed Expo 2027 y Pet Food Conference",
-   "lugar": "Atlanta, EE. UU.",
-   "markets": [
-    "us"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "animal"
-   ],
-   "texto": "Feria de alimentación animal de la AFIA, con la conferencia de alimento para mascotas el 26 de enero.",
-   "url": "https://www.afia.org/events/calendar/2027-international-feed-expo/",
-   "fuente": "AFIA",
-   "en": {
-    "nombre": "International Feed Expo 2027 and Pet Food Conference",
-    "lugar": "Atlanta, USA",
-    "texto": "AFIA animal feed expo, with the pet food conference on 26 January."
-   }
-  },
-  {
-   "ini": "2027-02-03",
-   "fin": "2027-02-05",
-   "nombre": "Fruit Logistica 2027",
-   "lugar": "Berlín, Alemania",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "frescos",
-    "frutos"
-   ],
-   "texto": "Feria internacional de frutas y hortalizas frescas, con exportadores de Latinoamérica y compradores europeos. Es una de las citas del año para reunirse con importadores de la UE.",
-   "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
-   "fuente": "Serviscomplet (calendario de ferias 2027)"
-  },
   {
    "ini": "2027-02-15",
    "fin": "2027-02-17",
@@ -1948,6 +1840,316 @@
      "texto": "The European Parliament confirmed its support for the package on 24 November, with 486 votes in favour, 39 against and 140 abstentions, according to Ecoportal. Non-EU products could only use the EU organic logo if they meet equivalent standards. Countries whose system is recognised as equivalent, such as New Zealand, the US, Argentina and Canada, would keep their labels. Small bulk producers would be exempt from certification if they sell less than EUR 40,000 and 10,000 kg a year. It still needs formal Council approval and the aim is to close it before the end of 2026.",
      "revisar": "If you export organic products to the EU, confirm whether your country has recognised equivalence and whether your certification covers use of the EU logo."
     }
+   },
+   {
+    "fecha": "2026-11-28",
+    "titulo": "China: desde el 1 de diciembre rigen plazos más cortos para retirar alimentos del mercado",
+    "texto": "Según Asia Daily (28 de noviembre), desde el 1 de diciembre de 2026 rige la versión revisada de las Medidas para la Gestión de la Retirada de Alimentos de la SAMR. Refuerza la responsabilidad de productores y operadores y endurece las sanciones. Los plazos para iniciar una retirada bajan de 48 a 36 horas si hay riesgo de intoxicación crónica o daño general a la salud, y de 72 a 48 horas por otros incumplimientos de seguridad. Se mantienen 24 horas si hay riesgo de intoxicación aguda o daño grave. En la fabricación por contrato, la marca responde por la seguridad alimentaria y ambas partes deben informar a la autoridad local dentro de 10 días hábiles de firmado el contrato. Lo producido antes del 1 de diciembre puede venderse hasta el fin de su vida útil.",
+    "revisar": "Si exportas a China o fabricas por contrato para una marca china, revisa tu procedimiento de retiro y de comunicación para cumplir 24, 36 y 48 horas.",
+    "markets": [
+     "cn"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [],
+    "fuente": [
+     "Asia Daily",
+     "https://asiadaily.org/news/21155/"
+    ],
+    "en": {
+     "titulo": "China: shorter deadlines to recall food from the market apply from 1 December",
+     "texto": "According to Asia Daily (28 November), the revised SAMR Measures for the Management of Food Recalls apply from 1 December 2026. They reinforce the responsibility of producers and operators and toughen penalties. The deadlines to start a recall fall from 48 to 36 hours for a risk of chronic poisoning or general harm to health, and from 72 to 48 hours for other safety failures. They stay at 24 hours for a risk of acute poisoning or serious harm. In contract manufacturing, the brand owner is responsible for food safety and both parties must inform the local authority within 10 working days of signing the contract. Food produced before 1 December may be sold until the end of its shelf life.",
+     "revisar": "If you export to China or manufacture under contract for a Chinese brand, review your recall and notification procedure to meet 24, 36 and 48 hours."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "España: Eroski amplía el retiro de huevos tras confirmar Salmonella en el productor",
+    "texto": "Eroski anunció el 27 de noviembre la retirada de huevos de marca propia suministrados por Larrabe Oilotegia, después de que se confirmara Salmonella en las instalaciones del productor el 26 de noviembre. Afecta a cinco referencias de huevos de suelo (lote L0222F, consumo preferente entre el 27 de noviembre y el 13 de diciembre) y a cuatro de jaula (lote L0233F, todas las unidades). Es la ampliación de una retirada preventiva del 17 de noviembre y de otra del 25 de noviembre. La compañía dice que todos los huevos afectados ya están fuera del mercado.",
+    "revisar": "Si compras o distribuyes huevos y ovoproductos en España, pide a tu proveedor el origen de la granja y confirma que no recibiste esos lotes.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "micro"
+    ],
+    "cats": [
+     "huevos"
+    ],
+    "fuente": [
+     "Redacción Médica",
+     "https://www.redaccionmedica.com/nutricion/20261127/retirados-del-mercado-en-espana-varios-lotes-de-huevos-suelo-jaula-por-posible-salmonela/367134_0.html"
+    ],
+    "en": {
+     "titulo": "Spain: Eroski expands its egg recall after Salmonella is confirmed at the producer",
+     "texto": "On 27 November Eroski announced the withdrawal of own-brand eggs supplied by Larrabe Oilotegia, after Salmonella was confirmed at the producer's facilities on 26 November. It covers five free-range egg references (lot L0222F, best before between 27 November and 13 December) and four caged-hen references (lot L0233F, all units). It expands a precautionary recall of 17 November and another on 25 November. The company says all affected eggs are already off the market.",
+     "revisar": "If you buy or distribute eggs and egg products in Spain, ask your supplier for the farm of origin and confirm you did not receive those lots."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: el reglamento contra la deforestación pone a los importadores europeos como \"policía de frontera\" para la carne y la soya del Mercosur",
+    "texto": "Según La Nación (27 de noviembre), el Reglamento (UE) 1115/2023 sobre productos libres de deforestación se aplicaría a partir de enero de 2027, tras dos aplazamientos. Cubre, entre otros, carne vacuna y soya. Los importadores europeos deberán verificar el origen y trasladar las exigencias a sus proveedores. La trazabilidad pasa a ser la condición para mantener el acceso. Argentina está clasificada como riesgo estándar y pide pasar a riesgo bajo. Polonia, Hungría y Malta aún no designaron organismos de control.",
+    "revisar": "Si exportas carne o soya a la UE, confirma con tu importador qué sistema de trazabilidad y qué datos de origen te va a pedir.",
+    "markets": [
+     "eu",
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "cereales"
+    ],
+    "fuente": [
+     "La Nación",
+     "https://lanacion.com.ar/economia/campo/policia-de-frontera-los-importadores-europeos-admiten-que-tendran-un-rol-sin-precedentes-por-una-nid27112026"
+    ],
+    "en": {
+     "titulo": "EU: the deforestation regulation makes European importers a \"border police\" for Mercosur beef and soy",
+     "texto": "According to La Nación (27 November), Regulation (EU) 1115/2023 on deforestation-free products would apply from January 2027, after two postponements. It covers, among others, beef and soy. European importers will have to verify origin and pass the requirements on to their suppliers. Traceability becomes the condition for keeping access. Argentina is classed as standard risk and is asking to move to low risk. Poland, Hungary and Malta have not yet designated control bodies.",
+     "revisar": "If you export beef or soy to the EU, confirm with your importer which traceability system and origin data it will ask you for."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE y Mercosur: Macron llama \"dopada\" a la carne bovina brasileña y las entidades rurales del bloque responden",
+    "texto": "Según Ámbito (27 de noviembre), Emmanuel Macron dijo ante productores franceses que la carne bovina del Mercosur, en particular la brasileña, es \"dopada\" y entra a Europa sin cumplir las normas del bloque, y que Francia buscará reforzar los controles sanitarios. La UE aplica desde principios de septiembre de 2026 una restricción a varios productos de origen animal de Brasil, entre ellos carne bovina y aviar. El gobierno de Brasil rechazó los dichos. Diez entidades rurales de Brasil, Argentina, Paraguay, Uruguay, Chile y Bolivia pidieron criterios objetivos y proporcionales.",
+    "revisar": "Si exportas carne al mercado europeo, prepara documentación sanitaria completa: los controles pueden endurecerse.",
+    "markets": [
+     "eu",
+     "br",
+     "mercosur",
+     "ar",
+     "uy",
+     "py"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes"
+    ],
+    "fuente": [
+     "Ámbito",
+     "https://www.ambito.com/mundo/emmanuel-macron-califico-dopada-la-carne-brasil-y-genero-el-repudio-del-gobierno-lula-y-del-mercosur-n6350258"
+    ],
+    "en": {
+     "titulo": "EU and Mercosur: Macron calls Brazilian beef \"doped\" and the bloc's farm groups respond",
+     "texto": "According to Ámbito (27 November), Emmanuel Macron told French producers that Mercosur beef, particularly Brazilian, is \"doped\" and enters Europe without meeting the bloc's rules, and that France will seek to strengthen sanitary controls. Since early September 2026 the EU has applied a restriction on several animal-origin products from Brazil, including beef and poultry. Brazil's government rejected the remarks. Ten farm groups from Brazil, Argentina, Paraguay, Uruguay, Chile and Bolivia asked for objective and proportionate criteria.",
+     "revisar": "If you export beef to the European market, prepare complete sanitary documentation: controls may tighten."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "Colombia: el proyecto de ley de rescate fiscal subiría de 5 % a 19 % el impuesto a bebidas azucaradas y ultraprocesados",
+    "texto": "Según Chicanoticias (27 de noviembre), el proyecto de ley de rescate fiscal de 2026 subiría del 5 % al 19 % el impuesto a las bebidas azucaradas y a los productos ultraprocesados. Fenalco, que agrupa a los comerciantes, advierte que afectaría a las tiendas de barrio. La fuente no indica en qué etapa está el proyecto ni desde cuándo regiría.",
+    "revisar": "Si vendes bebidas azucaradas o ultraprocesados en Colombia, simula el efecto de un 19 % en tu precio y sigue el trámite del proyecto.",
+    "markets": [
+     "co"
+    ],
+    "cats": [
+     "bebidas"
+    ],
+    "fuente": [
+     "Chicanoticias",
+     "https://www.chicanoticias.com/2026/11/27/fenalco-aumento-impuestos/"
+    ],
+    "en": {
+     "titulo": "Colombia: the fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%",
+     "texto": "According to Chicanoticias (27 November), the 2026 fiscal rescue bill would raise the tax on sugary drinks and ultra-processed products from 5% to 19%. Fenalco, which represents retailers, warns it would hit neighbourhood shops. The source does not say what stage the bill is at or when it would apply.",
+     "revisar": "If you sell sugary drinks or ultra-processed products in Colombia, model the effect of 19% on your price and follow the bill's progress."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "España: la AESAN alerta por fideos de Australia con mostaza sin declarar",
+    "texto": "La AESAN publicó el 27 de noviembre la alerta ES2026/716 por fideos procedentes de Australia con presencia no declarada de mostaza, con advertencia para personas alérgicas. El listado de la AESAN no indica marca ni distribución.",
+    "revisar": "Si importas fideos, pastas o salsas asiáticas, revisa que el etiquetado declare todos los alérgenos de la formulación real, incluida la mostaza.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "etiquetado"
+    ],
+    "cats": [
+     "cereales"
+    ],
+    "fuente": [
+     "AESAN",
+     "https://www.aesan.gob.es/en/alertas/alertas-alimentarias"
+    ],
+    "en": {
+     "titulo": "Spain: AESAN warns of noodles from Australia with undeclared mustard",
+     "texto": "AESAN published alert ES2026/716 on 27 November for noodles from Australia with undeclared mustard, with a warning for allergic people. AESAN's list gives no brand or distribution.",
+     "revisar": "If you import noodles, pasta or Asian sauces, check that the label declares every allergen in the real formulation, including mustard."
+    }
+   },
+   {
+    "fecha": "2026-11-26",
+    "titulo": "México: Cofepris alerta por Ozempic, Saxenda, semaglutida y filgrastim falsificados, y por el untable Duvalín",
+    "texto": "Cofepris emitió alertas el 26 de noviembre por productos falsificados o ilegales. Incluyen Ozempic 2 mg con logotipo de Helix Labs, un fabricante sin registro en México, y Ozempic 0,25 y 0,5 mg de los lotes PP5K617 y PP7K381. También Saxenda lote MZF3L04, semaglutida genérica sin registro, y Filatil (filgrastim) lote 8515240918. Alertó además por Duvalín Untable de 900 g de cualquier lote, descontinuado desde 2021. Pide no comprar ni usar estos productos y verificar la autorización sanitaria de comercios y distribuidores.",
+    "revisar": "Si distribuyes medicamentos o alimentos en México, revisa que tus lotes y tus canales de venta estén autorizados y que no aparezcan en estas alertas.",
+    "markets": [
+     "mx"
+    ],
+    "topics": [
+     "fraude"
+    ],
+    "cats": [
+     "farmacia",
+     "cacaocafe"
+    ],
+    "fuente": [
+     "Infobae",
+     "https://www.infobae.com/mexico/2026/11/27/cofepris-emite-alerta-por-medicamentos-y-productos-falsificados-ozempic-y-hasta-duvalin-en-la-lista/"
+    ],
+    "en": {
+     "titulo": "Mexico: Cofepris warns of counterfeit Ozempic, Saxenda, semaglutide and filgrastim, and of Duvalín spread",
+     "texto": "On 26 November Cofepris issued alerts on counterfeit or illegal products. They include Ozempic 2 mg bearing the Helix Labs logo, a manufacturer with no registration in Mexico, and Ozempic 0.25 and 0.5 mg from lots PP5K617 and PP7K381. Also Saxenda lot MZF3L04, unregistered generic semaglutide and Filatil (filgrastim) lot 8515240918. It also warned about Duvalín spread in 900 g packs of any lot, discontinued since 2021. It asks people not to buy or use these products and to check the health authorisation of shops and distributors.",
+     "revisar": "If you distribute medicines or food in Mexico, check that your lots and sales channels are authorised and do not appear in these alerts."
+    }
+   },
+   {
+    "fecha": "2026-11-25",
+    "titulo": "España: la AESAN alerta por fragmentos de vidrio en frutos secos y pipas de varias marcas",
+    "texto": "La AESAN publicó el 25 de noviembre una alerta (ref. ES2026/712) por posible presencia de fragmentos de vidrio en mezclas de frutos secos y pipas de girasol de Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour y Medina. La notificó Cataluña por el sistema SCIRI, a partir del autocontrol de la empresa. La distribución inicial cubre casi toda España y los productos se retiran de la venta.",
+    "revisar": "Si compras o envasas frutos secos y semillas, pide a tu proveedor los lotes afectados y revisa los controles de cuerpos extraños, como detectores y revisión de envases de vidrio.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "contaminantes"
+    ],
+    "cats": [
+     "frutos"
+    ],
+    "fuente": [
+     "AESAN",
+     "https://www.aesan.gob.es/alertas/2026_88"
+    ],
+    "en": {
+     "titulo": "Spain: AESAN warns of glass fragments in nuts and sunflower seeds from several brands",
+     "texto": "AESAN published an alert on 25 November (ref. ES2026/712) over possible glass fragments in nut mixes and sunflower seeds from Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. Catalonia notified it through the SCIRI system, based on the company's own checks. Initial distribution covers most of Spain and the products are being withdrawn from sale.",
+     "revisar": "If you buy or pack nuts and seeds, ask your supplier for the affected lots and review your foreign-body controls, such as detectors and checks on glass containers."
+    }
+   },
+   {
+    "fecha": "2026-11-25",
+    "titulo": "Operación OPSON XV: Interpol y Europol incautan alimentos y bebidas ilícitos por unos US$ 87 millones en 57 países",
+    "texto": "Interpol y Europol publicaron el 25 de noviembre el balance de la operación OPSON XV, realizada entre diciembre de 2025 y mayo de 2026. Hubo más de 17.000 inspecciones, 79 detenidos y 18 grupos de crimen organizado desarticulados. Se incautaron más de 526.000 artículos, 1.653 toneladas de alimentos y 227.800 litros de bebidas. En Portugal, 10.000 litros de aceite vegetal se vendían como aceite de oliva virgen extra. En Canadá, más de 10 toneladas de miel estaban adulteradas con jarabes de azúcar, detectadas con resonancia magnética nuclear. En España, 227 kg de pescado de piscifactoría se vendían como salvaje.",
+    "revisar": "Si compras aceite, miel, pescado o ingredientes de alto valor, revisa si tu evaluación de vulnerabilidad al fraude cubre estos casos y qué análisis pides a tus proveedores.",
+    "markets": [
+     "global"
+    ],
+    "cats": [],
+    "fuente": [
+     "Interpol",
+     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+    ],
+    "en": {
+     "titulo": "Operation OPSON XV: Interpol and Europol seize illicit food and drink worth about US$87 million across 57 countries",
+     "texto": "Interpol and Europol published on 25 November the results of Operation OPSON XV, run between December 2025 and May 2026. There were more than 17,000 inspections, 79 arrests and 18 organised crime groups dismantled. More than 526,000 items, 1,653 tonnes of food and 227,800 litres of drinks were seized. In Portugal, 10,000 litres of vegetable oil were sold as extra virgin olive oil. In Canada, more than 10 tonnes of honey were adulterated with sugar syrups, detected by nuclear magnetic resonance. In Spain, 227 kg of farmed fish were sold as wild.",
+     "revisar": "If you buy oil, honey, fish or high-value ingredients, check whether your food fraud vulnerability assessment covers these cases and which tests you ask your suppliers for."
+    }
+   },
+   {
+    "fecha": "2026-11-25",
+    "titulo": "Brasil: decomisan 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya",
+    "texto": "En el balance de OPSON XV, publicado el 25 de noviembre, Brasil figura con el decomiso de 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya. Ecuador incautó 19.920 unidades de bebidas alcohólicas ilícitas con nombres de marcas conocidas y presuntamente sin registro sanitario.",
+    "revisar": "Si importas azúcar, soya o bebidas alcohólicas de la región, pide certificados de análisis por lote y verifica el registro sanitario del productor.",
+    "markets": [
+     "br",
+     "mercosur",
+     "ec"
+    ],
+    "cats": [],
+    "fuente": [
+     "Interpol",
+     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+    ],
+    "en": {
+     "titulo": "Brazil: 90 tonnes of adulterated raw materials seized, including sugar and soy",
+     "texto": "In the OPSON XV results, published on 25 November, Brazil reports the seizure of 90 tonnes of adulterated raw materials, including sugar and soy. Ecuador seized 19,920 units of illicit alcoholic drinks bearing well-known brand names and allegedly without health registration.",
+     "revisar": "If you import sugar, soy or alcoholic drinks from the region, ask for certificates of analysis per lot and check the producer's health registration."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: rechazan en frontera maní de Argentina por aflatoxina B1",
+    "texto": "El 27 de noviembre el sistema de alertas europeo (RASFF) registró un rechazo en frontera de maní de origen argentino por aflatoxina B1, notificado por los Países Bajos. El mismo día hubo otros rechazos por aflatoxinas en maní de China y almendras de EE. UU. (notificado por España), y por ocratoxina A en higos secos de Türkiye (notificado por Francia). Las notificaciones no traen marca ni lote.",
+    "revisar": "Si exportas maní o frutos secos a la UE, revisa tu plan de muestreo y los resultados de aflatoxinas por lote antes del embarque.",
+    "markets": [
+     "ar",
+     "mercosur",
+     "eu"
+    ],
+    "cats": [
+     "frutos"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: peanuts from Argentina rejected at the border for aflatoxin B1",
+     "texto": "On 27 November the European alert system (RASFF) logged a border rejection of Argentine-origin peanuts for aflatoxin B1, notified by the Netherlands. The same day there were other rejections for aflatoxins in peanuts from China and almonds from the US (notified by Spain), and for ochratoxin A in dried figs from Türkiye (notified by France). The notifications carry no brand or lot.",
+     "revisar": "If you export peanuts or nuts to the EU, review your sampling plan and aflatoxin results per lot before shipping."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: rechazan arroz de India por residuos de tiametoxam y triciclazol",
+    "texto": "El 27 de noviembre el RASFF registró un rechazo en frontera de arroz de India por residuos de tiametoxam y triciclazol, notificado por Italia. El mismo día se notificó una alerta por fresas de Etiopía con residuos de pesticidas, notificada por Bélgica.",
+    "revisar": "Si exportas arroz o fruta fresca a la UE, compara los residuos de tu análisis con los LMR europeos vigentes de cada sustancia, no con los del país de origen.",
+    "markets": [
+     "eu"
+    ],
+    "cats": [
+     "cereales",
+     "frescos"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: rice from India rejected over thiamethoxam and tricyclazole residues",
+     "texto": "On 27 November RASFF logged a border rejection of rice from India for thiamethoxam and tricyclazole residues, notified by Italy. The same day an alert was notified for strawberries from Ethiopia with pesticide residues, notified by Belgium.",
+     "revisar": "If you export rice or fresh fruit to the EU, compare the residues in your analysis with the current EU MRLs for each substance, not with those of the country of origin."
+    }
+   },
+   {
+    "fecha": "2026-11-27",
+    "titulo": "UE: alerta por pollo de Brasil con Salmonella, notificada por Suecia",
+    "texto": "El 27 de noviembre el RASFF publicó una alerta de producto en el mercado por pollo de origen brasileño con Salmonella, notificada por Suecia. Llega en la misma semana en que Francia pidió reforzar los controles sanitarios a la carne del Mercosur.",
+    "revisar": "Si exportas carne de ave a la UE, revisa tu programa de control de Salmonella y la documentación sanitaria de cada embarque.",
+    "markets": [
+     "br",
+     "mercosur",
+     "eu"
+    ],
+    "cats": [
+     "carnes"
+    ],
+    "fuente": [
+     "RASFF, vía Recalled or Not",
+     "https://www.recalledornot.com/latest-eu-recalls"
+    ],
+    "en": {
+     "titulo": "EU: alert for chicken from Brazil with Salmonella, notified by Sweden",
+     "texto": "On 27 November RASFF published a product-on-the-market alert for Brazilian-origin chicken with Salmonella, notified by Sweden. It comes in the same week that France called for tougher sanitary controls on Mercosur meat.",
+     "revisar": "If you export poultry to the EU, review your Salmonella control programme and the sanitary documents for each shipment."
+    }
    }
   ],
   "emp": [
@@ -2842,116 +3044,50 @@
  "sec": {
   "fraude": [
    {
-    "fecha": "2026-11-25",
-    "titulo": "Operación OPSON XV: Interpol y Europol incautan alimentos y bebidas ilícitos por unos US$ 87 millones en 57 países",
-    "texto": "Interpol y Europol publicaron el 25 de noviembre el balance de la operación OPSON XV, realizada entre diciembre de 2025 y mayo de 2026. Hubo más de 17.000 inspecciones, 79 detenidos y 18 grupos de crimen organizado desarticulados. Se incautaron más de 526.000 artículos, 1.653 toneladas de alimentos y 227.800 litros de bebidas. En Portugal, 10.000 litros de aceite vegetal se vendían como aceite de oliva virgen extra. En Canadá, más de 10 toneladas de miel estaban adulteradas con jarabes de azúcar, detectadas con resonancia magnética nuclear. En España, 227 kg de pescado de piscifactoría se vendían como salvaje.",
-    "revisar": "Si compras aceite, miel, pescado o ingredientes de alto valor, revisa si tu evaluación de vulnerabilidad al fraude cubre estos casos y qué análisis pides a tus proveedores.",
+    "fecha": "2026-12-03",
+    "titulo": "Colombia: desarticulan en Bogotá una red de licor adulterado con 3.657 botellas y miles de sellos y etiquetas falsos",
+    "texto": "Según la Alcaldía de Bogotá (3 de diciembre), siete personas fueron capturadas en allanamientos. Se incautaron 3.657 botellas de licor adulterado, 8.922 sellos falsificados, 12.138 etiquetas falsificadas, 21.142 tapas, 8 máquinas y 31 troqueles. La red operaba en Cundinamarca y Huila. La nota no indica sustancias ni marcas.",
+    "revisar": "Si importas o distribuyes bebidas alcohólicas en Colombia, verifica sellos y registro sanitario del proveedor y desconfía de precios por debajo del mercado.",
     "markets": [
-     "global"
+     "co"
     ],
-    "cats": [],
+    "cats": [
+     "alcohol"
+    ],
     "fuente": [
-     "Interpol",
-     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+     "Alcaldía de Bogotá",
+     "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/desarticulada-red-de-fabricacion-y-venta-de-licor-adulterado-en-bogota"
     ],
     "en": {
-     "titulo": "Operation OPSON XV: Interpol and Europol seize illicit food and drink worth about US$87 million across 57 countries",
-     "texto": "Interpol and Europol published on 25 November the results of Operation OPSON XV, run between December 2025 and May 2026. There were more than 17,000 inspections, 79 arrests and 18 organised crime groups dismantled. More than 526,000 items, 1,653 tonnes of food and 227,800 litres of drinks were seized. In Portugal, 10,000 litres of vegetable oil were sold as extra virgin olive oil. In Canada, more than 10 tonnes of honey were adulterated with sugar syrups, detected by nuclear magnetic resonance. In Spain, 227 kg of farmed fish were sold as wild.",
-     "revisar": "If you buy oil, honey, fish or high-value ingredients, check whether your food fraud vulnerability assessment covers these cases and which tests you ask your suppliers for."
+     "titulo": "Colombia: a network of adulterated liquor is dismantled in Bogotá, with 3,657 bottles and thousands of fake seals and labels",
+     "texto": "According to the Bogotá city government (3 December), seven people were arrested in raids. Seized were 3,657 bottles of adulterated liquor, 8,922 counterfeit seals, 12,138 counterfeit labels, 21,142 caps, 8 machines and 31 dies. The network operated in Cundinamarca and Huila. The note names no substances or brands.",
+     "revisar": "If you import or distribute alcoholic drinks in Colombia, verify the supplier's seals and health registration and be wary of prices below the market."
     }
    },
    {
-    "fecha": "2026-11-25",
-    "titulo": "Brasil: decomisan 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya",
-    "texto": "En el balance de OPSON XV, publicado el 25 de noviembre, Brasil figura con el decomiso de 90 toneladas de materias primas adulteradas, entre ellas azúcar y soya. Ecuador incautó 19.920 unidades de bebidas alcohólicas ilícitas con nombres de marcas conocidas y presuntamente sin registro sanitario.",
-    "revisar": "Si importas azúcar, soya o bebidas alcohólicas de la región, pide certificados de análisis por lote y verifica el registro sanitario del productor.",
+    "fecha": "2026-12-02",
+    "titulo": "Argentina: una harina vendida como de almendras no contenía almendras, solo trigo, maíz y arroz",
+    "texto": "Según BVC Noticias (2 de diciembre), un consumidor compró harina de almendras y el análisis mostró trigo, maíz y arroz, sin almendras. En un taller virtual con la Universidad Nacional del Sur, bromatología municipal, el Observatorio de Calidad Botánica y la OMIC también se reportaron irregularidades en orégano, cúrcuma, ají molido y pimentón, sin más detalle. Advierten riesgo para celíacos y dietas restrictivas.",
+    "revisar": "Si compras harinas de frutos secos o especias molidas, pide análisis de identidad y de alérgenos por lote.",
     "markets": [
-     "br",
-     "mercosur",
-     "ec"
+     "ar"
     ],
-    "cats": [],
+    "cats": [
+     "frutos",
+     "especias"
+    ],
     "fuente": [
-     "Interpol",
-     "https://www.interpol.int/en/News-and-Events/News/2026/Global-operation-seizes-illicit-food-and-beverages-worth-USD-87-million"
+     "BVC Noticias",
+     "https://bvcnoticias.com.ar/2026/12/alimentos-adulterados-la-omic-recomienda-prestar-atencion-al-rotulado/"
     ],
     "en": {
-     "titulo": "Brazil: 90 tonnes of adulterated raw materials seized, including sugar and soy",
-     "texto": "In the OPSON XV results, published on 25 November, Brazil reports the seizure of 90 tonnes of adulterated raw materials, including sugar and soy. Ecuador seized 19,920 units of illicit alcoholic drinks bearing well-known brand names and allegedly without health registration.",
-     "revisar": "If you import sugar, soy or alcoholic drinks from the region, ask for certificates of analysis per lot and check the producer's health registration."
+     "titulo": "Argentina: a flour sold as almond flour contained no almonds, only wheat, corn and rice",
+     "texto": "According to BVC Noticias (2 December), a consumer bought almond flour and analysis showed wheat, corn and rice, with no almonds. At a virtual workshop with the Universidad Nacional del Sur, municipal food inspection, the Observatorio de Calidad Botánica and the OMIC, irregularities were also reported in oregano, turmeric, ground chilli and paprika, without further detail. They warn of risk for coeliac people and restrictive diets.",
+     "revisar": "If you buy nut flours or ground spices, ask for identity and allergen analysis per lot."
     }
    }
   ],
-  "frontera": [
-   {
-    "fecha": "2026-11-27",
-    "titulo": "UE: rechazan en frontera maní de Argentina por aflatoxina B1",
-    "texto": "El 27 de noviembre el sistema de alertas europeo (RASFF) registró un rechazo en frontera de maní de origen argentino por aflatoxina B1, notificado por los Países Bajos. El mismo día hubo otros rechazos por aflatoxinas en maní de China y almendras de EE. UU. (notificado por España), y por ocratoxina A en higos secos de Türkiye (notificado por Francia). Las notificaciones no traen marca ni lote.",
-    "revisar": "Si exportas maní o frutos secos a la UE, revisa tu plan de muestreo y los resultados de aflatoxinas por lote antes del embarque.",
-    "markets": [
-     "ar",
-     "mercosur",
-     "eu"
-    ],
-    "cats": [
-     "frutos"
-    ],
-    "fuente": [
-     "RASFF, vía Recalled or Not",
-     "https://www.recalledornot.com/latest-eu-recalls"
-    ],
-    "en": {
-     "titulo": "EU: peanuts from Argentina rejected at the border for aflatoxin B1",
-     "texto": "On 27 November the European alert system (RASFF) logged a border rejection of Argentine-origin peanuts for aflatoxin B1, notified by the Netherlands. The same day there were other rejections for aflatoxins in peanuts from China and almonds from the US (notified by Spain), and for ochratoxin A in dried figs from Türkiye (notified by France). The notifications carry no brand or lot.",
-     "revisar": "If you export peanuts or nuts to the EU, review your sampling plan and aflatoxin results per lot before shipping."
-    }
-   },
-   {
-    "fecha": "2026-11-27",
-    "titulo": "UE: rechazan arroz de India por residuos de tiametoxam y triciclazol",
-    "texto": "El 27 de noviembre el RASFF registró un rechazo en frontera de arroz de India por residuos de tiametoxam y triciclazol, notificado por Italia. El mismo día se notificó una alerta por fresas de Etiopía con residuos de pesticidas, notificada por Bélgica.",
-    "revisar": "Si exportas arroz o fruta fresca a la UE, compara los residuos de tu análisis con los LMR europeos vigentes de cada sustancia, no con los del país de origen.",
-    "markets": [
-     "eu"
-    ],
-    "cats": [
-     "cereales",
-     "frescos"
-    ],
-    "fuente": [
-     "RASFF, vía Recalled or Not",
-     "https://www.recalledornot.com/latest-eu-recalls"
-    ],
-    "en": {
-     "titulo": "EU: rice from India rejected over thiamethoxam and tricyclazole residues",
-     "texto": "On 27 November RASFF logged a border rejection of rice from India for thiamethoxam and tricyclazole residues, notified by Italy. The same day an alert was notified for strawberries from Ethiopia with pesticide residues, notified by Belgium.",
-     "revisar": "If you export rice or fresh fruit to the EU, compare the residues in your analysis with the current EU MRLs for each substance, not with those of the country of origin."
-    }
-   },
-   {
-    "fecha": "2026-11-27",
-    "titulo": "UE: alerta por pollo de Brasil con Salmonella, notificada por Suecia",
-    "texto": "El 27 de noviembre el RASFF publicó una alerta de producto en el mercado por pollo de origen brasileño con Salmonella, notificada por Suecia. Llega en la misma semana en que Francia pidió reforzar los controles sanitarios a la carne del Mercosur.",
-    "revisar": "Si exportas carne de ave a la UE, revisa tu programa de control de Salmonella y la documentación sanitaria de cada embarque.",
-    "markets": [
-     "br",
-     "mercosur",
-     "eu"
-    ],
-    "cats": [
-     "carnes"
-    ],
-    "fuente": [
-     "RASFF, vía Recalled or Not",
-     "https://www.recalledornot.com/latest-eu-recalls"
-    ],
-    "en": {
-     "titulo": "EU: alert for chicken from Brazil with Salmonella, notified by Sweden",
-     "texto": "On 27 November RASFF published a product-on-the-market alert for Brazilian-origin chicken with Salmonella, notified by Sweden. It comes in the same week that France called for tougher sanitary controls on Mercosur meat.",
-     "revisar": "If you export poultry to the EU, review your Salmonella control programme and the sanitary documents for each shipment."
-    }
-   }
-  ],
+  "frontera": [],
   "normas": [
    {
     "fecha": "2026-11-21",
