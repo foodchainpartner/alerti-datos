@@ -1,6 +1,81 @@
 {
- "revisado": "2026-12-06",
+ "revisado": "2026-12-08",
  "reg": [
+  {
+   "fecha": "2026-12-08",
+   "titulo": "España: alerta de la AESAN por posible vidrio en 25 lotes de pipas, mezclas de frutos secos y cócteles de aperitivo de siete marcas",
+   "texto": "Según Madres Hoy (8 de diciembre), la alerta, comunicada por el sistema SCIRI, afecta a 25 lotes de siete marcas: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour y Medina. Son pipas, mezclas de frutos secos y cócteles de aperitivo en distintos formatos, por la posible presencia de fragmentos de vidrio. La distribución inicial llegó a la mayor parte de España y las autoridades autonómicas comprueban que los lotes se retiren de la venta.",
+   "revisar": "Si compras o envasas frutos secos y semillas para España, pide a tu proveedor el informe de detección de cuerpos extraños y revisa el origen del lote.",
+   "markets": [
+    "es",
+    "eu"
+   ],
+   "topics": [
+    "contaminantes"
+   ],
+   "cats": [
+    "frutos"
+   ],
+   "fuente": [
+    "Madres Hoy",
+    "https://madreshoy.com/la-aesan-alerta-de-posible-vidrio-en-25-lotes-de-frutos-secos-de-siete-marcas-y-pide-no-consumirlos/"
+   ],
+   "en": {
+    "titulo": "Spain: AESAN alert for possible glass in 25 lots of sunflower seeds, nut mixes and aperitif cocktails from seven brands",
+    "texto": "According to Madres Hoy (8 December), the alert, sent through the SCIRI system, covers 25 lots from seven brands: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. They are sunflower seeds, nut mixes and aperitif cocktails in several formats, for possible glass fragments. Initial distribution reached most of Spain and regional authorities are checking that the lots are withdrawn from sale.",
+    "revisar": "If you buy or pack nuts and seeds for Spain, ask your supplier for the foreign-body detection report and check the origin of the lot."
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "titulo": "Paraguay pide a la UE que sus normas de residuos y producción no frenen el acceso de productos paraguayos y reclama reparto justo de cuotas",
+   "texto": "Según ABC Color (7 de diciembre), en la cumbre del Mercosur del 4 de diciembre en Montevideo el canciller Rubén Ramírez Lezcano pidió al comisario Maroš Šefčovič una implementación efectiva y equilibrada del acuerdo interino y avanzar en la administración de los contingentes arancelarios. Citó como riesgo las iniciativas regulatorias de la UE, con los límites máximos de residuos y las condiciones de producción como ejemplos. El presidente Pedro Alliana pidió una distribución justa de las cuotas entre los países del Mercosur. La nota no nombra normas ni productos concretos ni da plazos.",
+   "revisar": "Si exportas desde Paraguay a la UE, revisa tus residuos y la trazabilidad de producción contra los límites vigentes de la UE antes de comprometer volúmenes.",
+   "markets": [
+    "py",
+    "mercosur",
+    "eu"
+   ],
+   "topics": [
+    "limites",
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "ABC Color",
+    "https://www.abc.com.py/politica/2026/12/07/cancilleria-insiste-a-la-union-europea-sobre-regulaciones-a-productos-paraguayos/"
+   ],
+   "en": {
+    "titulo": "Paraguay asks the EU that its residue and production rules not block access for Paraguayan products, and demands a fair quota split",
+    "texto": "According to ABC Color (7 December), at the Mercosur summit of 4 December in Montevideo, foreign minister Rubén Ramírez Lezcano asked commissioner Maroš Šefčovič for effective and balanced implementation of the interim agreement and progress on managing tariff-rate quotas. He named EU regulatory initiatives as a risk, with maximum residue limits and production conditions as examples. President Pedro Alliana asked for a fair distribution of quotas among Mercosur countries. The article names no specific rules or products and gives no deadlines.",
+    "revisar": "If you export from Paraguay to the EU, check your residues and production traceability against current EU limits before committing volumes."
+   }
+  },
+  {
+   "fecha": "2026-12-04",
+   "titulo": "UE y Mercosur: el comercio de mercancías crece 18 % en los primeros cinco meses del acuerdo y las frutas europeas suben cerca de 30 % con arancel de 10 % a 0",
+   "texto": "Según Agronews Castilla y León (6 de diciembre), con datos que la Comisión Europea difundió el 4 de diciembre, el comercio bilateral de mercancías creció 18 % en los primeros cinco meses de aplicación provisional del acuerdo (desde el 1 de mayo). Las exportaciones europeas de manzanas, peras, ciruelas, melocotones y nectarinas subieron cerca de 30 %, con un arancel que pasó de 10 % a 0. Entre las importaciones desde el Mercosur aumentaron las proteaginosas. La nota advierte que los datos agregados no permiten medir el efecto sobre cada explotación, ni sobre precios o rentabilidad.",
+   "revisar": "Si exportas fruta fresca o proteaginosas entre la UE y el Mercosur, revisa el arancel y el cupo que te corresponden y confirma con tu importador que el certificado de origen está al día.",
+   "markets": [
+    "eu",
+    "mercosur"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "frescos"
+   ],
+   "fuente": [
+    "Agronews Castilla y León",
+    "https://www.agronewscastillayleon.com/acuerdo-ue-mercosur-comercio-agricultura-diciembre-2026"
+   ],
+   "en": {
+    "titulo": "EU and Mercosur: goods trade grows 18% in the first five months of the agreement and European fruit rises about 30% with a tariff cut from 10% to 0",
+    "texto": "According to Agronews Castilla y León (6 December), citing data the European Commission released on 4 December, bilateral goods trade grew 18% in the first five months of provisional application (from 1 May). European exports of apples, pears, plums, peaches and nectarines rose about 30%, with the tariff falling from 10% to 0. Among imports from Mercosur, protein crops increased. The article warns that aggregate data cannot show the effect on individual farms, nor on prices or profitability.",
+    "revisar": "If you export fresh fruit or protein crops between the EU and Mercosur, check the tariff and quota that apply to you and confirm with your importer that the certificate of origin is up to date."
+   }
+  },
   {
    "fecha": "2026-12-04",
    "titulo": "Mercosur: Argentina asume la presidencia pro tempore y promete quitar trabas para que los exportadores usen el acuerdo con la UE",
@@ -26,6 +101,29 @@
     "titulo": "Mercosur: Argentina takes the pro tempore presidency and promises to remove obstacles so exporters can use the EU agreement",
     "texto": "According to Agrofy (4 December), Javier Milei took over the Mercosur pro tempore presidency at Summit 69 in Montevideo and said the first step is to comply with what has been signed and implement the trade commitments already in force. The EU agreement has applied provisionally since 1 May. Argentina said it will remove bureaucratic obstacles so exporters can take advantage of the agreed tariff differences, and will push for a review of the common external tariff, simpler procedures and a transparency mechanism for new agreements. The article does not mention quotas or specific products.",
     "revisar": "If you export from Argentina, ask your customs broker which export procedures to the EU will be simplified and when; if you export from another Mercosur country, follow what your own government decides on its procedures."
+   }
+  },
+  {
+   "fecha": "2026-12-04",
+   "titulo": "EE. UU.: proponen una definición oficial de alimento ultraprocesado; comentarios hasta el 4 de enero de 2027",
+   "texto": "Según Food Safety News (4 de diciembre), el expediente FDA-2025-N-1793 propone que un alimento procesado sea ultraprocesado si contiene un colorante certificado o un edulcorante no nutritivo, o un conservante químico o un ingrediente añadido que aporte dulzor, sabor o textura. Quedan fuera los preparados para lactantes, los alimentos medicinales, los que cumplen la definición de \"saludable\" de la FDA, los alimentos integrales y los de un solo ingrediente. Los comentarios se reciben en regulations.gov hasta el 4 de enero de 2027.",
+   "revisar": "Si exportas alimentos procesados a EE. UU., revisa tus fórmulas contra esos criterios (colorantes, edulcorantes, conservantes, saborizantes) y decide si presentas comentarios antes del 4 de enero.",
+   "markets": [
+    "us"
+   ],
+   "topics": [
+    "etiquetado",
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "Food Safety News",
+    "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
+   ],
+   "en": {
+    "titulo": "US: an official definition of ultra-processed food is proposed; comments due 4 January 2027",
+    "texto": "According to Food Safety News (4 December), docket FDA-2025-N-1793 proposes that a processed food be ultra-processed if it contains a certified colour or a non-nutritive sweetener, or a chemical preservative or an added ingredient that provides sweetness, flavour or texture. Infant formula, medical foods, foods that meet FDA's \"healthy\" definition, whole foods and single-ingredient foods are excluded. Comments are open on regulations.gov until 4 January 2027.",
+    "revisar": "If you export processed foods to the US, check your formulas against those criteria (colours, sweeteners, preservatives, flavourings) and decide whether to file comments before 4 January."
    }
   },
   {
@@ -57,29 +155,6 @@
     "titulo": "Mercosur and EU: the ministerial meeting did not settle the quota split; Paraguay asks for 25% per country and quota stays first come, first served",
     "texto": "On 3 December in Montevideo, Uruguayan foreign minister Mario Lubetkin said, next to European commissioner Maros Sefcovic, that there is no agreement on export quotas to the EU and that a flexibilisation process is under way. Paraguay proposes an equal split, 25% per country. Argentina, Brazil and Uruguay prefer a split based on production capacity and export history. Meanwhile access works on a first-come basis. According to Economia.com.py, the split covers beef, poultry, pork, sugar, ethanol, rice and honey; in beef the annual Mercosur quota is 99,000 tonnes at a 7.5% preferential tariff, phased in, and only 11,000 tonnes were opened in the first period of 2026. Argentina takes the Mercosur pro tempore presidency and will have to seek an understanding.",
     "revisar": "If you export beef, honey, rice or sugar to the EU, until there is a split the quota runs out first come, first served: coordinate shipments and certificates with your importer without waiting for the deal."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "titulo": "EE. UU.: proponen una definición oficial de alimento ultraprocesado; comentarios hasta el 4 de enero de 2027",
-   "texto": "Según Food Safety News (4 de diciembre), el expediente FDA-2025-N-1793 propone que un alimento procesado sea ultraprocesado si contiene un colorante certificado o un edulcorante no nutritivo, o un conservante químico o un ingrediente añadido que aporte dulzor, sabor o textura. Quedan fuera los preparados para lactantes, los alimentos medicinales, los que cumplen la definición de \"saludable\" de la FDA, los alimentos integrales y los de un solo ingrediente. Los comentarios se reciben en regulations.gov hasta el 4 de enero de 2027.",
-   "revisar": "Si exportas alimentos procesados a EE. UU., revisa tus fórmulas contra esos criterios (colorantes, edulcorantes, conservantes, saborizantes) y decide si presentas comentarios antes del 4 de enero.",
-   "markets": [
-    "us"
-   ],
-   "topics": [
-    "etiquetado",
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "Food Safety News",
-    "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
-   ],
-   "en": {
-    "titulo": "US: an official definition of ultra-processed food is proposed; comments due 4 January 2027",
-    "texto": "According to Food Safety News (4 December), docket FDA-2025-N-1793 proposes that a processed food be ultra-processed if it contains a certified colour or a non-nutritive sweetener, or a chemical preservative or an added ingredient that provides sweetness, flavour or texture. Infant formula, medical foods, foods that meet FDA's \"healthy\" definition, whole foods and single-ingredient foods are excluded. Comments are open on regulations.gov until 4 January 2027.",
-    "revisar": "If you export processed foods to the US, check your formulas against those criteria (colours, sweeteners, preservatives, flavourings) and decide whether to file comments before 4 January."
    }
   },
   {
@@ -174,73 +249,6 @@
  ],
  "emp": [],
  "ev": [
-  {
-   "ini": "2026-12-07",
-   "fin": "2026-12-07",
-   "nombre": "Webinar FoodChain ID: cambios propuestos a los LMR de plaguicidas de la UE",
-   "lugar": "En línea (Zoom), 13:30 a 14:30 hora CST",
-   "markets": [
-    "eu"
-   ],
-   "tipo": "online",
-   "cats": [
-    "agroquimicos",
-    "frescos",
-    "frutos"
-   ],
-   "texto": "Madison Jackson (FoodChain ID) y Carmen Tiu (Global Food Standards Consulting) analizan la propuesta \"Omnibus X\" de la UE sobre límites máximos de residuos en alimentos y piensos importados, incluidos los basados en Codex. Cubre el estado de las negociaciones entre el Consejo y el Parlamento Europeo, las sustancias y productos más expuestos, y cómo priorizar mercados y combinaciones de cultivo y plaguicida. La página está en inglés y no indica el precio.",
-   "url": "https://www.foodchainid.com/event/eu-pesticide-mrl-proposal-webinar/",
-   "fuente": "FoodChain ID",
-   "en": {
-    "nombre": "FoodChain ID webinar: proposed changes to EU pesticide MRLs",
-    "lugar": "Online (Zoom), 1:30 to 2:30 pm CST",
-    "texto": "Madison Jackson (FoodChain ID) and Carmen Tiu (Global Food Standards Consulting) review the EU's \"Omnibus X\" proposal on maximum residue limits in imported food and feed, including those based on Codex. It covers the status of Council and Parliament negotiations, the most exposed substances and products, and how to prioritise markets and crop and pesticide combinations. The page is in English and does not state the price."
-   }
-  },
-  {
-   "ini": "2026-12-09",
-   "fin": "2026-12-09",
-   "nombre": "Webinar: guía global de cumplimiento del etiquetado frontal (EE. UU., Canadá, México, Singapur, ANZ)",
-   "lugar": "Online, 16:00 hora de Singapur (en inglés)",
-   "markets": [
-    "us",
-    "ca",
-    "mx",
-    "global"
-   ],
-   "tipo": "online",
-   "cats": [],
-   "texto": "Webinar gratuito de REACH24H en inglés con preguntas en vivo. Repasa las tendencias del etiquetado frontal, los símbolos obligatorios de Canadá, la dirección de la FDA, los sellos de advertencia de la NOM-051 en México, Nutri-Grade en Singapur y Health Star Rating en Australia y Nueva Zelanda. Las diapositivas y la grabación son solo para miembros premium.",
-   "url": "https://en.reach24h.com/events/webinar/global-front-of-pack-fop-labeling-compliance-playbook-us-canada-mexico-singapore-anz",
-   "fuente": "REACH24H",
-   "en": {
-    "nombre": "Webinar: global front-of-pack labelling compliance playbook (US, Canada, Mexico, Singapore, ANZ)",
-    "lugar": "Online, 16:00 Singapore time",
-    "texto": "Free REACH24H webinar in English with live questions. It reviews front-of-pack labelling trends, Canada's mandatory symbols, the FDA's direction, the NOM-051 warning labels in Mexico, Nutri-Grade in Singapore and the Health Star Rating in Australia and New Zealand. Slides and the recording are for premium members only."
-   }
-  },
-  {
-   "ini": "2026-12-09",
-   "fin": "2026-12-11",
-   "nombre": "DIA/RAPS: fundamentos de productos combinados (EE. UU., UE y otros)",
-   "lugar": "En línea",
-   "markets": [
-    "us",
-    "ue"
-   ],
-   "tipo": "online",
-   "cats": [
-    "farmacia"
-   ],
-   "texto": "Curso en línea sobre los fundamentos regulatorios de los productos combinados (medicamento y dispositivo) en EE. UU., la UE y otros mercados.",
-   "url": "https://www.raps.org/learn-develop/events/dia-raps-fundamentals-of-combination-products-regulatory-and-practical-insights-from-the-us-the-eu-and-beyond.html",
-   "fuente": "RAPS",
-   "en": {
-    "nombre": "DIA/RAPS: fundamentals of combination products (US, EU and beyond)",
-    "lugar": "Online",
-    "texto": "Online course on the regulatory fundamentals of combination products (drug and device) in the US, the EU and other markets."
-   }
-  },
   {
    "ini": "2026-12-15",
    "fin": "2026-12-15",
@@ -3048,6 +3056,73 @@
      "nombre": "NutraIngredients webinar: diversifying omega-3 sources",
      "lugar": "Online",
      "texto": "Webinar sponsored by Aker on how to diversify omega-3 sources for supplements and food."
+    }
+   },
+   {
+    "ini": "2026-12-07",
+    "fin": "2026-12-07",
+    "nombre": "Webinar FoodChain ID: cambios propuestos a los LMR de plaguicidas de la UE",
+    "lugar": "En línea (Zoom), 13:30 a 14:30 hora CST",
+    "markets": [
+     "eu"
+    ],
+    "tipo": "online",
+    "cats": [
+     "agroquimicos",
+     "frescos",
+     "frutos"
+    ],
+    "texto": "Madison Jackson (FoodChain ID) y Carmen Tiu (Global Food Standards Consulting) analizan la propuesta \"Omnibus X\" de la UE sobre límites máximos de residuos en alimentos y piensos importados, incluidos los basados en Codex. Cubre el estado de las negociaciones entre el Consejo y el Parlamento Europeo, las sustancias y productos más expuestos, y cómo priorizar mercados y combinaciones de cultivo y plaguicida. La página está en inglés y no indica el precio.",
+    "url": "https://www.foodchainid.com/event/eu-pesticide-mrl-proposal-webinar/",
+    "fuente": "FoodChain ID",
+    "en": {
+     "nombre": "FoodChain ID webinar: proposed changes to EU pesticide MRLs",
+     "lugar": "Online (Zoom), 1:30 to 2:30 pm CST",
+     "texto": "Madison Jackson (FoodChain ID) and Carmen Tiu (Global Food Standards Consulting) review the EU's \"Omnibus X\" proposal on maximum residue limits in imported food and feed, including those based on Codex. It covers the status of Council and Parliament negotiations, the most exposed substances and products, and how to prioritise markets and crop and pesticide combinations. The page is in English and does not state the price."
+    }
+   },
+   {
+    "ini": "2026-12-09",
+    "fin": "2026-12-09",
+    "nombre": "Webinar: guía global de cumplimiento del etiquetado frontal (EE. UU., Canadá, México, Singapur, ANZ)",
+    "lugar": "Online, 16:00 hora de Singapur (en inglés)",
+    "markets": [
+     "us",
+     "ca",
+     "mx",
+     "global"
+    ],
+    "tipo": "online",
+    "cats": [],
+    "texto": "Webinar gratuito de REACH24H en inglés con preguntas en vivo. Repasa las tendencias del etiquetado frontal, los símbolos obligatorios de Canadá, la dirección de la FDA, los sellos de advertencia de la NOM-051 en México, Nutri-Grade en Singapur y Health Star Rating en Australia y Nueva Zelanda. Las diapositivas y la grabación son solo para miembros premium.",
+    "url": "https://en.reach24h.com/events/webinar/global-front-of-pack-fop-labeling-compliance-playbook-us-canada-mexico-singapore-anz",
+    "fuente": "REACH24H",
+    "en": {
+     "nombre": "Webinar: global front-of-pack labelling compliance playbook (US, Canada, Mexico, Singapore, ANZ)",
+     "lugar": "Online, 16:00 Singapore time",
+     "texto": "Free REACH24H webinar in English with live questions. It reviews front-of-pack labelling trends, Canada's mandatory symbols, the FDA's direction, the NOM-051 warning labels in Mexico, Nutri-Grade in Singapore and the Health Star Rating in Australia and New Zealand. Slides and the recording are for premium members only."
+    }
+   },
+   {
+    "ini": "2026-12-09",
+    "fin": "2026-12-11",
+    "nombre": "DIA/RAPS: fundamentos de productos combinados (EE. UU., UE y otros)",
+    "lugar": "En línea",
+    "markets": [
+     "us",
+     "ue"
+    ],
+    "tipo": "online",
+    "cats": [
+     "farmacia"
+    ],
+    "texto": "Curso en línea sobre los fundamentos regulatorios de los productos combinados (medicamento y dispositivo) en EE. UU., la UE y otros mercados.",
+    "url": "https://www.raps.org/learn-develop/events/dia-raps-fundamentals-of-combination-products-regulatory-and-practical-insights-from-the-us-the-eu-and-beyond.html",
+    "fuente": "RAPS",
+    "en": {
+     "nombre": "DIA/RAPS: fundamentals of combination products (US, EU and beyond)",
+     "lugar": "Online",
+     "texto": "Online course on the regulatory fundamentals of combination products (drug and device) in the US, the EU and other markets."
     }
    }
   ],
