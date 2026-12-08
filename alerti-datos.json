@@ -692,6 +692,25 @@
    "fuente": "Serviscomplet (calendario de ferias 2027)"
   },
   {
+   "ini": "2027-04-27",
+   "fin": "2027-04-29",
+   "nombre": "Expo ANTAD 2027",
+   "lugar": "Guadalajara, México (Expo Guadalajara)",
+   "markets": [
+    "mx"
+   ],
+   "tipo": "sector",
+   "cats": [],
+   "texto": "Plataforma B2B del sector retail con compradores y tomadores de decisión; según el sitio, 7 de cada 10 visitantes de la edición anterior eran líderes o decisores.",
+   "url": "https://expoantad.com.mx/",
+   "fuente": "Expo ANTAD",
+   "en": {
+    "nombre": "Expo ANTAD 2027",
+    "lugar": "Guadalajara, Mexico (Expo Guadalajara)",
+    "texto": "B2B retail platform with buyers and decision makers; according to the site, 7 in 10 visitors at the last edition were leaders or decision makers."
+   }
+  },
+  {
    "ini": "2027-05-10",
    "fin": "2027-05-13",
    "nombre": "Food Safety Summit 2027",
@@ -750,6 +769,26 @@
    "fuente": "Fispal Tecnologia"
   },
   {
+   "ini": "2027-06-28",
+   "fin": "2027-06-30",
+   "nombre": "Congreso Latam de Inocuidad Alimentaria 2027",
+   "lugar": "Cancún, México",
+   "markets": [
+    "mx",
+    "latam"
+   ],
+   "tipo": "inocuidad",
+   "cats": [],
+   "texto": "Organizado por Grupo Delcen. Conferencias, paneles, talleres y networking sobre esquemas GFSI (SQF, BRCGS, FSSC 22000), cambios en regulaciones de USDA y FDA, FSMA, pensamiento basado en riesgos y cultura de inocuidad. El sitio menciona confirmaciones de Nestlé, McDonald's, Barilla y Wendy's; no indica precio.",
+   "url": "https://congresolatam.com/",
+   "fuente": "Grupo Delcen",
+   "en": {
+    "nombre": "Latam Food Safety Congress 2027",
+    "lugar": "Cancún, Mexico",
+    "texto": "Organised by Grupo Delcen. Talks, panels, workshops and networking on GFSI schemes (SQF, BRCGS, FSSC 22000), USDA and FDA regulatory changes, FSMA, risk-based thinking and food safety culture. The site mentions confirmations from Nestlé, McDonald's, Barilla and Wendy's; no price is given."
+   }
+  },
+  {
    "ini": "2027-07-11",
    "fin": "2027-07-14",
    "nombre": "IFT FIRST 2027",
@@ -776,6 +815,25 @@
    "texto": "Reunión anual de la Asociación Internacional para la Protección de Alimentos, con trabajos científicos sobre inocuidad.",
    "url": "https://www.foodprotection.org/annualmeeting/",
    "fuente": "IAFP"
+  },
+  {
+   "ini": "2027-09-22",
+   "fin": "2027-09-24",
+   "nombre": "Expoalimentaria Perú 2027",
+   "lugar": "Lima, Perú",
+   "markets": [
+    "pe"
+   ],
+   "tipo": "sector",
+   "cats": [],
+   "texto": "Feria de alimentos y bebidas de Lima. Fecha según Eventseye; confirmar con el organizador antes de planear el viaje.",
+   "url": "https://www.eventseye.com/fairs/f-expoalimentaria-peru-19061-1.html",
+   "fuente": "Eventseye",
+   "en": {
+    "nombre": "Expoalimentaria Peru 2027",
+    "lugar": "Lima, Peru",
+    "texto": "Food and beverage fair in Lima. Date per Eventseye; confirm with the organiser before planning the trip."
+   }
   }
  ],
  "archivo": {
