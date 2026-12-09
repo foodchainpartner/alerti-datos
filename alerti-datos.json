@@ -128,6 +128,31 @@
   },
   {
    "fecha": "2026-12-03",
+   "titulo": "UE: se publica la reforma farmacéutica (Reglamento 2026/2648 y Directiva 2026/2649); entra en vigor el 23 de diciembre y se aplica por completo en diciembre de 2028",
+   "texto": "Según la AEMPS (nota del 3 de diciembre), la nueva legislación farmacéutica de la UE entra en vigor el 23 de diciembre y algunas disposiciones se aplican desde esa fecha, como los entornos de pruebas regulatorios (regulatory sandboxes). El paquete se aplica por completo en diciembre de 2028, salvo excepciones al período general de transición. Cambios clave: la evaluación de nuevos medicamentos baja de 210 a 180 días; los comités científicos de la EMA pasan de cinco a dos (CHMP y PRAC); se crea un bono transferible de exclusividad de datos para antimicrobianos, con consulta pública abierta hasta el 31 de enero de 2027; y los laboratorios deberán avisar antes de problemas de suministro y tener planes obligatorios de prevención de desabastecimiento para medicamentos de receta.",
+   "revisar": "Si exportas medicamentos a la UE, revisa con tu equipo regulatorio qué disposiciones aplican desde el 23 de diciembre y cuáles esperan a 2028, y evalúa si tu empresa debe presentar comentarios en la consulta sobre antimicrobianos.",
+   "markets": [
+    "eu",
+    "es"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "farmacia"
+   ],
+   "fuente": [
+    "AEMPS",
+    "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/"
+   ],
+   "en": {
+    "titulo": "EU: the pharmaceutical reform is published (Regulation 2026/2648 and Directive 2026/2649); it enters into force on 23 December and applies fully in December 2028",
+    "texto": "According to AEMPS (note of 3 December), the new EU pharmaceutical legislation enters into force on 23 December and some provisions apply from that date, such as regulatory sandboxes. The package applies in full in December 2028, with exceptions to the general transition period. Key changes: assessment of new medicines falls from 210 to 180 days; EMA scientific committees go from five to two (CHMP and PRAC); a transferable data exclusivity voucher is created for antimicrobials, with a public consultation open until 31 January 2027; and manufacturers must give earlier notice of supply problems and have mandatory shortage-prevention plans for prescription medicines.",
+    "revisar": "If you export medicines to the EU, check with your regulatory team which provisions apply from 23 December and which wait until 2028, and decide whether your company should file comments in the antimicrobials consultation."
+   }
+  },
+  {
+   "fecha": "2026-12-03",
    "titulo": "Mercosur y UE: la reunión ministerial no cerró el reparto de cuotas; Paraguay pide 25 % para cada país y el cupo sigue por orden de llegada",
    "texto": "El 3 de diciembre, en Montevideo, el canciller uruguayo Mario Lubetkin dijo junto al comisario europeo Maros Sefcovic que no hay acuerdo sobre las cuotas de exportación a la UE y que hay un proceso de flexibilización en curso. Paraguay propone repartirlas en partes iguales, 25 % cada país. Argentina, Brasil y Uruguay prefieren un reparto según capacidad productiva e historial exportador. Mientras tanto, el acceso funciona por orden de llegada. Según Economía.com.py, el reparto cubre carne, aves, cerdo, azúcar, etanol, arroz y miel; en carne vacuna la cuota anual del Mercosur es de 99.000 toneladas con arancel preferencial de 7,5 %, aplicada de forma gradual, y solo 11.000 toneladas se abrieron en el primer período de 2026. Argentina asume la presidencia pro tempore del Mercosur y le tocará buscar el entendimiento.",
    "revisar": "Si exportas carne, miel, arroz o azúcar a la UE, hasta que haya reparto el cupo se agota por orden de llegada: coordina embarques y certificados con tu importador sin esperar el acuerdo.",
@@ -451,6 +476,30 @@
    }
   },
   {
+   "f": "2026-12-23",
+   "lbl": "23 dic 2026",
+   "m": [
+    "eu",
+    "es"
+   ],
+   "tema": "Cambios",
+   "tit": "UE: entra en vigor la reforma farmacéutica (Reglamento 2026/2648 y Directiva 2026/2649)",
+   "fu": [
+    "AEMPS",
+    "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/"
+   ],
+   "pub": "3 dic 2026",
+   "cats": [
+    "farmacia"
+   ],
+   "en": {
+    "lbl": "23 Dec 2026",
+    "tema": "Changes",
+    "pub": "3 Dec 2026",
+    "tit": "EU: the pharmaceutical reform enters into force (Regulation 2026/2648 and Directive 2026/2649)"
+   }
+  },
+  {
    "f": "2027-01-04",
    "lbl": "4 ene 2027",
    "m": [
@@ -468,6 +517,30 @@
     "tema": "Labelling",
     "pub": "4 Dec 2026",
     "tit": "US: deadline to comment on the proposed definition of ultra-processed food (docket FDA-2025-N-1793)"
+   }
+  },
+  {
+   "f": "2027-01-31",
+   "lbl": "31 ene 2027",
+   "m": [
+    "eu",
+    "es"
+   ],
+   "tema": "Cambios",
+   "tit": "UE: cierra la consulta pública sobre el bono transferible de exclusividad de datos para antimicrobianos",
+   "fu": [
+    "AEMPS",
+    "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/"
+   ],
+   "pub": "3 dic 2026",
+   "cats": [
+    "farmacia"
+   ],
+   "en": {
+    "lbl": "31 Jan 2027",
+    "tema": "Changes",
+    "pub": "3 Dec 2026",
+    "tit": "EU: public consultation closes on the transferable data exclusivity voucher for antimicrobials"
    }
   },
   {
