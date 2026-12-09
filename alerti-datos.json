@@ -34,7 +34,8 @@
    "markets": [
     "py",
     "mercosur",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "limites",
@@ -58,7 +59,8 @@
    "revisar": "Si exportas fruta fresca o proteaginosas entre la UE y el Mercosur, revisa el arancel y el cupo que te corresponden y confirma con tu importador que el certificado de origen está al día.",
    "markets": [
     "eu",
-    "mercosur"
+    "mercosur",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -87,7 +89,8 @@
     "br",
     "uy",
     "py",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -133,7 +136,8 @@
    "revisar": "Si exportas medicamentos a la UE, revisa con tu equipo regulatorio qué disposiciones aplican desde el 23 de diciembre y cuáles esperan a 2028, y evalúa si tu empresa debe presentar comentarios en la consulta sobre antimicrobianos.",
    "markets": [
     "eu",
-    "es"
+    "es",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -162,7 +166,8 @@
     "br",
     "uy",
     "py",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -193,7 +198,8 @@
     "br",
     "uy",
     "py",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -222,7 +228,8 @@
     "br",
     "uy",
     "py",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -252,7 +259,8 @@
     "br",
     "uy",
     "py",
-    "eu"
+    "eu",
+    "ue"
    ],
    "topics": [
     "cambios"
@@ -480,7 +488,8 @@
    "lbl": "23 dic 2026",
    "m": [
     "eu",
-    "es"
+    "es",
+    "ue"
    ],
    "tema": "Cambios",
    "tit": "UE: entra en vigor la reforma farmacéutica (Reglamento 2026/2648 y Directiva 2026/2649)",
@@ -524,7 +533,8 @@
    "lbl": "31 ene 2027",
    "m": [
     "eu",
-    "es"
+    "es",
+    "ue"
    ],
    "tema": "Cambios",
    "tit": "UE: cierra la consulta pública sobre el bono transferible de exclusividad de datos para antimicrobianos",
