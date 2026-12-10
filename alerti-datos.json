@@ -1,6 +1,34 @@
 {
- "revisado": "2026-12-08",
+ "revisado": "2026-12-09",
  "reg": [
+  {
+   "fecha": "2026-12-09",
+   "titulo": "UE: los Estados miembros no aprueban reabrir la importación de carne de ave y miel de Brasil; la suspensión sigue y hay nueva reunión en enero",
+   "texto": "Según AFP (9 de diciembre), la Comisión Europea propuso volver a incluir a Brasil en la lista de países autorizados a exportar carne de ave y miel a la UE, pero los Estados miembros no alcanzaron la mayoría cualificada y varios, entre ellos Francia, se abstuvieron. La suspensión comenzó a principios de septiembre, cuando Bruselas pidió garantías contra el uso abusivo de antibióticos en la ganadería. Una auditoría de carne de ave y miel hecha entre el 24 de agosto y el 4 de septiembre dio resultados satisfactorios. Las importaciones de carne de vacuno brasileña también están suspendidas desde septiembre, con un plazo más largo para reanudarlas. En 2025 Brasil aportó cerca de 29 % de la carne de ave importada por la UE y cerca de una cuarta parte de la de vacuno. Bruselas planea recurrir la decisión y hay una nueva reunión prevista para enero.",
+   "revisar": "Si exportas carne de ave, miel o carne de vacuno de Brasil a la UE, no comprometas embarques hasta la reunión de enero; si compras en la UE, busca proveedores alternativos y pide garantías sobre el uso de antibióticos.",
+   "markets": [
+    "br",
+    "mercosur",
+    "eu",
+    "ue"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "miel"
+   ],
+   "fuente": [
+    "AFP vía Yahoo Noticias",
+    "https://es-us.noticias.yahoo.com/ue-mantiene-suspensi%C3%B3n-importaci%C3%B3n-carne-132849580.html"
+   ],
+   "en": {
+    "titulo": "EU: member states do not approve reopening imports of Brazilian poultry and honey; the suspension continues and another meeting is set for January",
+    "texto": "According to AFP (9 December), the European Commission proposed putting Brazil back on the list of countries authorised to export poultry and honey to the EU, but member states did not reach a qualified majority and several, including France, abstained. The suspension began in early September, when Brussels asked for guarantees against the abusive use of antibiotics in livestock. An audit of poultry and honey carried out between 24 August and 4 September gave satisfactory results. Brazilian beef imports have also been suspended since September, with a longer timeline for resuming them. In 2025 Brazil supplied about 29% of the poultry the EU imported and about a quarter of its beef. Brussels plans to appeal the decision and another meeting is planned for January.",
+    "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not commit shipments until the January meeting; if you buy in the EU, look for alternative suppliers and ask for guarantees on antibiotic use."
+   }
+  },
   {
    "fecha": "2026-12-08",
    "titulo": "España: alerta de la AESAN por posible vidrio en 25 lotes de pipas, mezclas de frutos secos y cócteles de aperitivo de siete marcas",
@@ -215,68 +243,6 @@
     "titulo": "Mercosur and EU: Sefcovic says in Punta del Este that the split of beef, poultry and sugar quotas will be resolved; he meets foreign ministers tomorrow",
     "texto": "According to EFE (2 December), at the business forum in Punta del Este the European trade commissioner, Maros Sefcovic, said that splitting Mercosur's export quotas to the EU is one of the most complex steps and that he is confident of a solution. Mercosur members have not yet set each country's share of beef, poultry and sugar. Sefcovic cited a 27% rise in Mercosur exports to the EU and 9% in European exports to Mercosur since the agreement began applying provisionally (1 May). European Parliament ratification is still pending. On Thursday 3 December he meets the Mercosur foreign ministers in Montevideo. Argentina takes the pro tempore presidency for six months.",
     "revisar": "If you export beef, poultry or sugar to the EU, ask your authority or trade association how the quota will be split before committing volumes."
-   }
-  },
-  {
-   "fecha": "2026-12-01",
-   "titulo": "Mercosur y UE: foro empresarial el 2 de diciembre y reunión de cancilleres el 3 en Montevideo, con exportaciones en alza",
-   "texto": "Según Infobae (1 de diciembre), el acuerdo se aplica de forma provisional desde el 1 de mayo y la ratificación definitiva de la UE sigue pendiente. El 2 de diciembre se hace en Punta del Este el primer foro empresarial Mercosur-UE, con unos 900 empresarios. El 3 de diciembre los cancilleres del Mercosur y el comisario europeo de Comercio revisan los primeros resultados. Las exportaciones europeas al Mercosur subieron 9 %. Argentina exportó US$ 1.900 millones agropecuarios a la UE entre mayo y agosto, 21 % sobre el promedio de los tres años anteriores, y dice haber cubierto en 24 horas el cupo completo de miel y de arroz. Uruguay exportó US$ 860 millones entre mayo y septiembre (+12 %) y Paraguay US$ 352 millones entre enero y septiembre (+16,5 %).",
-   "revisar": "Si exportas miel, arroz u otros productos con cupo, confirma con tu importador si te queda cupo y si tu producto usa la preferencia.",
-   "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "miel",
-    "cereales"
-   ],
-   "fuente": [
-    "Infobae",
-    "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
-   ],
-   "en": {
-    "titulo": "Mercosur and EU: business forum on 2 December and foreign ministers' meeting on the 3rd in Montevideo, with exports rising",
-    "texto": "According to Infobae (1 December), the agreement has applied provisionally since 1 May and final EU ratification is still pending. On 2 December the first Mercosur-EU business forum is held in Punta del Este, with about 900 businesspeople. On 3 December the Mercosur foreign ministers and the European trade commissioner review the first results. European exports to Mercosur rose 9%. Argentina exported US$1.9 billion of farm goods to the EU between May and August, 21% above the average of the previous three years, and says it filled the full honey and rice quotas in 24 hours. Uruguay exported US$860 million between May and September (+12%) and Paraguay US$352 million between January and September (+16.5%).",
-    "revisar": "If you export honey, rice or other quota products, confirm with your importer whether quota remains and whether your product uses the preference."
-   }
-  },
-  {
-   "fecha": "2026-12-01",
-   "titulo": "Mercosur: las exportaciones europeas de medicamentos suben 45 % y las de cosméticos 30 % con el acuerdo",
-   "texto": "Según Infobae (1 de diciembre), el comisario europeo de Comercio, Maroš Šefčovič, informó que desde la aplicación provisional del acuerdo con el Mercosur, las exportaciones europeas de productos farmacéuticos a Argentina, Brasil, Uruguay y Paraguay subieron 45 %, y las de cosméticos 30 %. El total de exportaciones europeas al bloque subió 9 % en los primeros meses.",
-   "revisar": "Si vendes medicamentos o cosméticos en el Mercosur, revisa cómo cambian tus aranceles y la competencia de productos europeos.",
-   "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "farmacia",
-    "cosmeticos"
-   ],
-   "fuente": [
-    "Infobae",
-    "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
-   ],
-   "en": {
-    "titulo": "Mercosur: European exports of medicines rise 45% and cosmetics 30% under the agreement",
-    "texto": "According to Infobae (1 December), European trade commissioner Maroš Šefčovič said that since the provisional application of the agreement with Mercosur, European exports of pharmaceutical products to Argentina, Brazil, Uruguay and Paraguay rose 45%, and cosmetics 30%. Total European exports to the bloc rose 9% in the first months.",
-    "revisar": "If you sell medicines or cosmetics in Mercosur, review how your tariffs change and the competition from European products."
    }
   }
  ],
@@ -2325,6 +2291,68 @@
      "titulo": "EU: alert for chicken from Brazil with Salmonella, notified by Sweden",
      "texto": "On 27 November RASFF published a product-on-the-market alert for Brazilian-origin chicken with Salmonella, notified by Sweden. It comes in the same week that France called for tougher sanitary controls on Mercosur meat.",
      "revisar": "If you export poultry to the EU, review your Salmonella control programme and the sanitary documents for each shipment."
+    }
+   },
+   {
+    "fecha": "2026-12-01",
+    "titulo": "Mercosur y UE: foro empresarial el 2 de diciembre y reunión de cancilleres el 3 en Montevideo, con exportaciones en alza",
+    "texto": "Según Infobae (1 de diciembre), el acuerdo se aplica de forma provisional desde el 1 de mayo y la ratificación definitiva de la UE sigue pendiente. El 2 de diciembre se hace en Punta del Este el primer foro empresarial Mercosur-UE, con unos 900 empresarios. El 3 de diciembre los cancilleres del Mercosur y el comisario europeo de Comercio revisan los primeros resultados. Las exportaciones europeas al Mercosur subieron 9 %. Argentina exportó US$ 1.900 millones agropecuarios a la UE entre mayo y agosto, 21 % sobre el promedio de los tres años anteriores, y dice haber cubierto en 24 horas el cupo completo de miel y de arroz. Uruguay exportó US$ 860 millones entre mayo y septiembre (+12 %) y Paraguay US$ 352 millones entre enero y septiembre (+16,5 %).",
+    "revisar": "Si exportas miel, arroz u otros productos con cupo, confirma con tu importador si te queda cupo y si tu producto usa la preferencia.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "miel",
+     "cereales"
+    ],
+    "fuente": [
+     "Infobae",
+     "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
+    ],
+    "en": {
+     "titulo": "Mercosur and EU: business forum on 2 December and foreign ministers' meeting on the 3rd in Montevideo, with exports rising",
+     "texto": "According to Infobae (1 December), the agreement has applied provisionally since 1 May and final EU ratification is still pending. On 2 December the first Mercosur-EU business forum is held in Punta del Este, with about 900 businesspeople. On 3 December the Mercosur foreign ministers and the European trade commissioner review the first results. European exports to Mercosur rose 9%. Argentina exported US$1.9 billion of farm goods to the EU between May and August, 21% above the average of the previous three years, and says it filled the full honey and rice quotas in 24 hours. Uruguay exported US$860 million between May and September (+12%) and Paraguay US$352 million between January and September (+16.5%).",
+     "revisar": "If you export honey, rice or other quota products, confirm with your importer whether quota remains and whether your product uses the preference."
+    }
+   },
+   {
+    "fecha": "2026-12-01",
+    "titulo": "Mercosur: las exportaciones europeas de medicamentos suben 45 % y las de cosméticos 30 % con el acuerdo",
+    "texto": "Según Infobae (1 de diciembre), el comisario europeo de Comercio, Maroš Šefčovič, informó que desde la aplicación provisional del acuerdo con el Mercosur, las exportaciones europeas de productos farmacéuticos a Argentina, Brasil, Uruguay y Paraguay subieron 45 %, y las de cosméticos 30 %. El total de exportaciones europeas al bloque subió 9 % en los primeros meses.",
+    "revisar": "Si vendes medicamentos o cosméticos en el Mercosur, revisa cómo cambian tus aranceles y la competencia de productos europeos.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "farmacia",
+     "cosmeticos"
+    ],
+    "fuente": [
+     "Infobae",
+     "https://www.infobae.com/espana/2026/12/01/el-acuerdo-ue-mercosur-empieza-a-dar-resultados-las-exportaciones-europeas-crecen-un-9-y-las-agricolas-sudamericanas-un-21/"
+    ],
+    "en": {
+     "titulo": "Mercosur: European exports of medicines rise 45% and cosmetics 30% under the agreement",
+     "texto": "According to Infobae (1 December), European trade commissioner Maroš Šefčovič said that since the provisional application of the agreement with Mercosur, European exports of pharmaceutical products to Argentina, Brazil, Uruguay and Paraguay rose 45%, and cosmetics 30%. Total European exports to the bloc rose 9% in the first months.",
+     "revisar": "If you sell medicines or cosmetics in Mercosur, review how your tariffs change and the competition from European products."
     }
    }
   ],
