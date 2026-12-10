@@ -450,6 +450,31 @@
    }
   },
   {
+   "f": "2026-12-18",
+   "lbl": "18 dic 2026",
+   "m": [
+    "eu",
+    "ue",
+    "es"
+   ],
+   "tema": "Eventos",
+   "cats": [
+    "envases"
+   ],
+   "tit": "Último día de la tarifa Super Early Bird (1.495 € industria) del seminario de Keller and Heckman sobre envases en contacto con alimentos, Bruselas, 16 y 17 de marzo de 2027",
+   "fu": [
+    "Keller and Heckman",
+    "https://www.khlaw.com/events/2027-eu-food-packaging-law-seminar"
+   ],
+   "pub": "9 dic 2026",
+   "en": {
+    "lbl": "18 Dec 2026",
+    "tema": "Events",
+    "pub": "9 Dec 2026",
+    "tit": "Last day of the Super Early Bird rate (EUR 1,495 industry) for the Keller and Heckman food packaging law seminar, Brussels, 16-17 March 2027"
+   }
+  },
+  {
    "f": "2026-12-23",
    "lbl": "23 dic 2026",
    "m": [
@@ -695,6 +720,29 @@
    "fuente": "Expo West"
   },
   {
+   "ini": "2027-03-03",
+   "fin": "2027-03-04",
+   "nombre": "OKPLAST 2027: VI Seminario Internacional sobre Legislación de Plásticos",
+   "lugar": "Valencia, España (Fundación ADEIT), presencial",
+   "markets": [
+    "es",
+    "eu",
+    "ue"
+   ],
+   "tipo": "inocuidad",
+   "cats": [
+    "envases"
+   ],
+   "texto": "Seminario de 12 horas de AIMPLAS: marco regulatorio de plásticos, sustancias restringidas, circularidad (ecodiseño, reciclado, greenwashing), envases y residuos de envases, y plásticos en contacto con alimentos. Entrada general 500 €, empresas socias 400 €, estudiantes 100 €.",
+   "url": "https://www.aimplas.es/jornadas/okplast-seminario-legislacion-plastico/",
+   "fuente": "AIMPLAS",
+   "en": {
+    "nombre": "OKPLAST 2027: 6th International Seminar on Plastics Legislation",
+    "lugar": "Valencia, Spain (Fundación ADEIT), in person",
+    "texto": "12-hour AIMPLAS seminar: the plastics regulatory framework, restricted substances, circularity (ecodesign, recycling, greenwashing), packaging and packaging waste, and plastics in food contact. General entry EUR 500, member companies EUR 400, students EUR 100."
+   }
+  },
+  {
    "ini": "2027-03-15",
    "fin": "2027-03-19",
    "nombre": "Gulfood 2027",
@@ -707,6 +755,29 @@
    "texto": "Feria de alimentos y bebidas para exportadores que apuntan a Medio Oriente.",
    "url": "https://www.foodingredientsfirst.com/events/gulfood-2027.html",
    "fuente": "Food Ingredients First"
+  },
+  {
+   "ini": "2027-03-16",
+   "fin": "2027-03-17",
+   "nombre": "2027 EU Food Packaging Law Seminar (Keller and Heckman)",
+   "lugar": "Bruselas, Bélgica (Steigenberger Wiltcher's), presencial",
+   "markets": [
+    "eu",
+    "ue",
+    "es"
+   ],
+   "tipo": "inocuidad",
+   "cats": [
+    "envases"
+   ],
+   "texto": "Seminario de dos días sobre novedades legales y regulatorias de materiales en contacto con alimentos en la UE y a nivel mundial. Industria: 1.495 € hasta el 18 de diciembre, 1.595 € hasta el 5 de febrero y 1.695 € después; consultoras, laboratorios y proveedores pagan más. La agenda detallada aún no está publicada.",
+   "url": "https://www.khlaw.com/events/2027-eu-food-packaging-law-seminar",
+   "fuente": "Keller and Heckman",
+   "en": {
+    "nombre": "2027 EU Food Packaging Law Seminar (Keller and Heckman)",
+    "lugar": "Brussels, Belgium (Steigenberger Wiltcher's), in person",
+    "texto": "Two-day seminar on legal and regulatory developments in food contact materials in the EU and worldwide. Industry: EUR 1,495 until 18 December, EUR 1,595 until 5 February and EUR 1,695 after; consultancies, laboratories and service providers pay more. The detailed agenda is not yet published."
+   }
   },
   {
    "ini": "2027-04-06",
@@ -739,6 +810,27 @@
    "texto": "Feria mundial de pescados y mariscos, junto con Seafood Processing Global. Reúne a compradores y proveedores de todo el mundo.",
    "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
    "fuente": "Serviscomplet (calendario de ferias 2027)"
+  },
+  {
+   "ini": "2027-04-20",
+   "fin": "2027-04-21",
+   "nombre": "Complimentary Food Contact Conference (Steptoe), quinta edición",
+   "lugar": "Washington, D. C., EE. UU. (oficina de Steptoe), presencial",
+   "markets": [
+    "us"
+   ],
+   "tipo": "inocuidad",
+   "cats": [
+    "envases"
+   ],
+   "texto": "Conferencia gratuita sobre los últimos avances en la regulación de envases para alimentos y las actividades globales de materiales en contacto con alimentos, con sesiones interactivas. Se puede proponer temas al inscribirse.",
+   "url": "https://www.steptoe.com/en/events/complimentary-food-contact-conference-april-2027.html",
+   "fuente": "Steptoe",
+   "en": {
+    "nombre": "Complimentary Food Contact Conference (Steptoe), fifth edition",
+    "lugar": "Washington, D.C., USA (Steptoe office), in person",
+    "texto": "Free conference on the latest developments in food packaging regulation and global food contact material activity, with interactive sessions. Topics can be proposed at registration."
+   }
   },
   {
    "ini": "2027-04-27",
@@ -802,6 +894,28 @@
    "texto": "Feria de la industria de servicios de alimentos y restaurantes en EE.UU.",
    "url": "https://www.nationalrestaurantshow.com",
    "fuente": "National Restaurant Association"
+  },
+  {
+   "ini": "2027-06-02",
+   "fin": "2027-06-03",
+   "nombre": "Food Packaging Europe 2027: PPWR, PFAS and EPR",
+   "lugar": "Ámsterdam, Países Bajos",
+   "markets": [
+    "eu",
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "envases"
+   ],
+   "texto": "Conferencia sobre PPWR, PFAS y EPR: afirmaciones ambientales verificables, contenido reciclado apto para contacto con alimentos, sustitución de PFAS con pruebas que piden los compradores y conciliación de los registros nacionales de EPR con las normas europeas. La página no muestra precio.",
+   "url": "https://www.europe.food-packaging-summit.com/",
+   "fuente": "Food Packaging Europe",
+   "en": {
+    "nombre": "Food Packaging Europe 2027: PPWR, PFAS and EPR",
+    "lugar": "Amsterdam, Netherlands",
+    "texto": "Conference on PPWR, PFAS and EPR: verifiable environmental claims, food-contact-grade recycled content, PFAS substitution with the tests buyers require, and reconciling national EPR registers with European rules. The page shows no price."
+   }
   },
   {
    "ini": "2027-06-22",
@@ -882,6 +996,29 @@
     "nombre": "Expoalimentaria Peru 2027",
     "lugar": "Lima, Peru",
     "texto": "Food and beverage fair in Lima. Date per Eventseye; confirm with the organiser before planning the trip."
+   }
+  },
+  {
+   "ini": "2027-10-12",
+   "fin": "2027-10-14",
+   "nombre": "Sustainability in Packaging Europe 2027 (Smithers)",
+   "lugar": "Barcelona, España (Hyatt Regency Barcelona Tower)",
+   "markets": [
+    "es",
+    "eu",
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "envases"
+   ],
+   "texto": "Cuatro talleres previos y dos días de conferencia con más de 45 presentaciones sobre PPWR, EPR, diseño para reciclaje, contenido reciclado, eco-modulación y envases flexibles. La página no muestra precio.",
+   "url": "https://www.sustainability-in-packaging.com/event/sustainability-in-packaging-europe/home",
+   "fuente": "Smithers",
+   "en": {
+    "nombre": "Sustainability in Packaging Europe 2027 (Smithers)",
+    "lugar": "Barcelona, Spain (Hyatt Regency Barcelona Tower)",
+    "texto": "Four pre-conference workshops and two conference days with over 45 presentations on PPWR, EPR, design for recycling, recycled content, eco-modulation and flexible packaging. The page shows no price."
    }
   }
  ],
