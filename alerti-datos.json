@@ -1,6 +1,34 @@
 {
- "revisado": "2026-12-09",
+ "revisado": "2026-12-10",
  "reg": [
+  {
+   "fecha": "2026-12-10",
+   "titulo": "UE: un alto cargo europeo dice que hay voluntad de acelerar el acuerdo con el Mercosur, pero la suspensión de carne de Brasil sigue y la de pollo y miel se evalúa",
+   "texto": "Delphine Pronk, directora general de Relaciones Exteriores de la UE para las Américas, dijo a Estadão durante su visita a Brasil que existe voluntad política para acelerar la aplicación del acuerdo. Según sus datos, las exportaciones brasileñas a Europa crecieron más de 30 % desde el 1 de mayo de 2026 y las europeas a Brasil, 4 %. La carne de Brasil sigue suspendida desde septiembre porque el país salió de la lista de países habilitados por la norma europea sobre antimicrobianos; las conversaciones continúan y la UE dice estar dispuesta a escuchar propuestas brasileñas. La posible reapertura de pollo y miel se evalúa técnicamente y no adelantó una decisión. No confirmó si el Parlamento Europeo podrá ratificar el acuerdo en mayo de 2027.",
+   "revisar": "Si exportas carne, pollo o miel de Brasil a la UE, mantén los embarques en pausa y sigue las decisiones de enero; si exportas otros productos del Mercosur, el acuerdo sigue aplicándose de forma provisional desde el 1 de mayo.",
+   "markets": [
+    "br",
+    "mercosur",
+    "eu",
+    "ue"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "miel"
+   ],
+   "fuente": [
+    "Prensa Mercosur (basado en Estadão)",
+    "https://prensamercosur.org/2026/12/10/mercosur-la-union-europea-defiende-acelerar-el-acuerdo-comercial-pero-reconoce-que-las-restricciones-a-productos-brasilenos-siguen-sin-resolverse/"
+   ],
+   "en": {
+    "titulo": "EU: a senior official says there is political will to speed up the Mercosur agreement, but the Brazilian meat suspension continues and poultry and honey are under review",
+    "texto": "Delphine Pronk, the EU Director-General for External Relations for the Americas, told Estadão during her visit to Brazil that there is political will to speed up application of the agreement. By her figures, Brazilian exports to Europe grew more than 30% since 1 May 2026 and European exports to Brazil, 4%. Brazilian meat has been suspended since September because the country left the list of countries enabled under the EU antimicrobials rule; talks continue and the EU says it is willing to hear Brazilian proposals. A possible reopening for poultry and honey is under technical review and she did not anticipate a decision. She did not confirm whether the European Parliament can ratify the agreement in May 2027.",
+    "revisar": "If you export Brazilian meat, poultry or honey to the EU, keep shipments on hold and follow the January decisions; for other Mercosur products, the agreement keeps applying provisionally since 1 May."
+   }
+  },
   {
    "fecha": "2026-12-09",
    "titulo": "UE: los Estados miembros no aprueban reabrir la importación de carne de ave y miel de Brasil; la suspensión sigue y hay nueva reunión en enero",
@@ -213,36 +241,6 @@
     "titulo": "Mercosur and EU: the ministerial meeting did not settle the quota split; Paraguay asks for 25% per country and quota stays first come, first served",
     "texto": "On 3 December in Montevideo, Uruguayan foreign minister Mario Lubetkin said, next to European commissioner Maros Sefcovic, that there is no agreement on export quotas to the EU and that a flexibilisation process is under way. Paraguay proposes an equal split, 25% per country. Argentina, Brazil and Uruguay prefer a split based on production capacity and export history. Meanwhile access works on a first-come basis. According to Economia.com.py, the split covers beef, poultry, pork, sugar, ethanol, rice and honey; in beef the annual Mercosur quota is 99,000 tonnes at a 7.5% preferential tariff, phased in, and only 11,000 tonnes were opened in the first period of 2026. Argentina takes the Mercosur pro tempore presidency and will have to seek an understanding.",
     "revisar": "If you export beef, honey, rice or sugar to the EU, until there is a split the quota runs out first come, first served: coordinate shipments and certificates with your importer without waiting for the deal."
-   }
-  },
-  {
-   "fecha": "2026-12-02",
-   "titulo": "Mercosur y UE: Sefcovic dice en Punta del Este que el reparto de cuotas de carne, aves y azúcar se resolverá; mañana se reúne con los cancilleres",
-   "texto": "Según EFE (2 de diciembre), en el foro empresarial de Punta del Este el comisario europeo de Comercio, Maros Sefcovic, dijo que el reparto de las cuotas de exportación del Mercosur a la UE es uno de los pasos más complejos y que confía en una solución. Los socios del Mercosur aún no definen qué porcentaje corresponde a cada país en carne, aves y azúcar. Sefcovic citó un aumento de 27 % en las exportaciones del Mercosur a la UE y de 9 % en las europeas al Mercosur, desde que el acuerdo se aplica de forma provisional (1 de mayo). La ratificación del Parlamento Europeo sigue pendiente. El jueves 3 de diciembre se reúne en Montevideo con los cancilleres del Mercosur. Argentina asume la presidencia pro tempore por seis meses.",
-   "revisar": "Si exportas carne, aves o azúcar a la UE, pregunta a tu autoridad o asociación sectorial cómo se repartirá el cupo antes de comprometer volúmenes.",
-   "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes"
-   ],
-   "fuente": [
-    "EFE vía ABC Color",
-    "https://www.abc.com.py/internacionales/2026/12/02/comisario-europeo-cree-que-el-mercosur-resolvera-la-distribucion-de-cuotas-de-exportacion/"
-   ],
-   "en": {
-    "titulo": "Mercosur and EU: Sefcovic says in Punta del Este that the split of beef, poultry and sugar quotas will be resolved; he meets foreign ministers tomorrow",
-    "texto": "According to EFE (2 December), at the business forum in Punta del Este the European trade commissioner, Maros Sefcovic, said that splitting Mercosur's export quotas to the EU is one of the most complex steps and that he is confident of a solution. Mercosur members have not yet set each country's share of beef, poultry and sugar. Sefcovic cited a 27% rise in Mercosur exports to the EU and 9% in European exports to Mercosur since the agreement began applying provisionally (1 May). European Parliament ratification is still pending. On Thursday 3 December he meets the Mercosur foreign ministers in Montevideo. Argentina takes the pro tempore presidency for six months.",
-    "revisar": "If you export beef, poultry or sugar to the EU, ask your authority or trade association how the quota will be split before committing volumes."
    }
   }
  ],
@@ -887,6 +885,36 @@
  ],
  "archivo": {
   "reg": [
+   {
+    "fecha": "2026-12-02",
+    "titulo": "Mercosur y UE: Sefcovic dice en Punta del Este que el reparto de cuotas de carne, aves y azúcar se resolverá; mañana se reúne con los cancilleres",
+    "texto": "Según EFE (2 de diciembre), en el foro empresarial de Punta del Este el comisario europeo de Comercio, Maros Sefcovic, dijo que el reparto de las cuotas de exportación del Mercosur a la UE es uno de los pasos más complejos y que confía en una solución. Los socios del Mercosur aún no definen qué porcentaje corresponde a cada país en carne, aves y azúcar. Sefcovic citó un aumento de 27 % en las exportaciones del Mercosur a la UE y de 9 % en las europeas al Mercosur, desde que el acuerdo se aplica de forma provisional (1 de mayo). La ratificación del Parlamento Europeo sigue pendiente. El jueves 3 de diciembre se reúne en Montevideo con los cancilleres del Mercosur. Argentina asume la presidencia pro tempore por seis meses.",
+    "revisar": "Si exportas carne, aves o azúcar a la UE, pregunta a tu autoridad o asociación sectorial cómo se repartirá el cupo antes de comprometer volúmenes.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes"
+    ],
+    "fuente": [
+     "EFE vía ABC Color",
+     "https://www.abc.com.py/internacionales/2026/12/02/comisario-europeo-cree-que-el-mercosur-resolvera-la-distribucion-de-cuotas-de-exportacion/"
+    ],
+    "en": {
+     "titulo": "Mercosur and EU: Sefcovic says in Punta del Este that the split of beef, poultry and sugar quotas will be resolved; he meets foreign ministers tomorrow",
+     "texto": "According to EFE (2 December), at the business forum in Punta del Este the European trade commissioner, Maros Sefcovic, said that splitting Mercosur's export quotas to the EU is one of the most complex steps and that he is confident of a solution. Mercosur members have not yet set each country's share of beef, poultry and sugar. Sefcovic cited a 27% rise in Mercosur exports to the EU and 9% in European exports to Mercosur since the agreement began applying provisionally (1 May). European Parliament ratification is still pending. On Thursday 3 December he meets the Mercosur foreign ministers in Montevideo. Argentina takes the pro tempore presidency for six months.",
+     "revisar": "If you export beef, poultry or sugar to the EU, ask your authority or trade association how the quota will be split before committing volumes."
+    }
+   },
    {
     "fecha": "2026-10-02",
     "titulo": "EE.UU.: la FDA cierra la investigación de Cyclospora ligada a lechuga de México y anuncia un plan para 2027",
