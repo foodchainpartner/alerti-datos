@@ -1,6 +1,60 @@
 {
- "revisado": "2026-12-10",
+ "revisado": "2026-12-13",
  "reg": [
+  {
+   "fecha": "2026-12-13",
+   "titulo": "Brasil responde con indignación a la decisión de la UE sobre carne de ave y miel y habla de intereses proteccionistas",
+   "texto": "Según AFP (13 de diciembre), los ministerios de Agricultura y Relaciones Exteriores de Brasil emitieron una nota conjunta en la que dicen haber recibido con indignación y decepción que los Estados miembros no aprobaran reabrir la importación de carne de ave y miel. Acusan al bloque de anteponer intereses proteccionistas a los criterios técnicos y científicos, y señalan que algunos miembros condicionan la reanudación a concesiones comerciales indebidas, sin dar detalles. La nota no anuncia represalias. La suspensión sigue; el caso pasa a un comité de apelación y habrá nueva reunión en enero. La carne de vacuno brasileña también sigue suspendida desde septiembre.",
+   "revisar": "Si exportas carne de ave, miel o vacuno de Brasil a la UE, no cuentes con una reapertura antes de enero y revisa con tu cliente europeo cuánto stock y qué proveedores alternativos tiene.",
+   "markets": [
+    "br",
+    "mercosur",
+    "eu",
+    "ue"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "miel"
+   ],
+   "fuente": [
+    "AFP vía La Nación (Paraguay)",
+    "https://www.lanacion.com.py/mundo/2026/12/13/ue-mantiene-suspendidas-las-importaciones-de-carne-de-ave-brasilena-por-falta-de-consenso/"
+   ],
+   "en": {
+    "titulo": "Brazil reacts with indignation to the EU decision on poultry and honey and speaks of protectionist interests",
+    "texto": "According to AFP (13 December), Brazil's agriculture and foreign affairs ministries issued a joint note saying they received with indignation and disappointment that member states did not approve reopening poultry and honey imports. They accuse the bloc of putting protectionist interests ahead of technical and scientific criteria, and say some members are conditioning resumption on undue trade concessions, without giving details. The note announces no retaliation. The suspension continues; the case goes to an appeal committee and another meeting is planned for January. Brazilian beef also remains suspended since September.",
+    "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not count on a reopening before January and check with your European customer how much stock and which alternative suppliers they have."
+   }
+  },
+  {
+   "fecha": "2026-12-11",
+   "titulo": "Mercosur cierra el semestre con 148 normas aprobadas y dice que falta definir cómo se administran las cuotas con la UE",
+   "texto": "Según Europa Press (11 de diciembre), el Mercosur aprobó 148 normas en el segundo semestre bajo la presidencia pro tempore de Uruguay. Sobre el acuerdo con la UE, los presidentes reconocen trabajos pendientes, sobre todo en la administración de los contingentes arancelarios, y expresan preocupación por ciertas medidas comerciales restrictivas europeas. El acuerdo con la AELC (Islandia, Liechtenstein, Noruega y Suiza) ya rige para Brasil y Uruguay, y el de Singapur para Brasil, Paraguay y Uruguay; Argentina lo aplicará desde el 1 de enero de 2027.",
+   "revisar": "Si exportas desde Mercosur a Suiza, Noruega o Singapur, pregunta a tu agente de aduanas si ya puedes pedir la preferencia arancelaria desde tu país.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [],
+   "fuente": [
+    "Europa Press vía Infobae",
+    "https://infobae.com/america/agencias/2026/12/11/mercosur-aprueba-148-normas-y-avanza-en-la-aplicacion-del-acuerdo-con-la-union-europea"
+   ],
+   "en": {
+    "titulo": "Mercosur closes the semester with 148 norms approved and says how quotas with the EU will be administered is still undefined",
+    "texto": "According to Europa Press (11 December), Mercosur approved 148 norms in the second half under Uruguay's pro tempore presidency. On the EU agreement, the presidents acknowledge pending work, mainly on the administration of tariff quotas, and voice concern about certain restrictive European trade measures. The agreement with EFTA (Iceland, Liechtenstein, Norway and Switzerland) already applies to Brazil and Uruguay, and the Singapore one to Brazil, Paraguay and Uruguay; Argentina will apply it from 1 January 2027.",
+    "revisar": "If you export from Mercosur to Switzerland, Norway or Singapore, ask your customs agent whether you can already claim the tariff preference from your country."
+   }
+  },
   {
    "fecha": "2026-12-10",
    "titulo": "UE: un alto cargo europeo dice que hay voluntad de acelerar el acuerdo con el Mercosur, pero la suspensión de carne de Brasil sigue y la de pollo y miel se evalúa",
@@ -27,6 +81,30 @@
     "titulo": "EU: a senior official says there is political will to speed up the Mercosur agreement, but the Brazilian meat suspension continues and poultry and honey are under review",
     "texto": "Delphine Pronk, the EU Director-General for External Relations for the Americas, told Estadão during her visit to Brazil that there is political will to speed up application of the agreement. By her figures, Brazilian exports to Europe grew more than 30% since 1 May 2026 and European exports to Brazil, 4%. Brazilian meat has been suspended since September because the country left the list of countries enabled under the EU antimicrobials rule; talks continue and the EU says it is willing to hear Brazilian proposals. A possible reopening for poultry and honey is under technical review and she did not anticipate a decision. She did not confirm whether the European Parliament can ratify the agreement in May 2027.",
     "revisar": "If you export Brazilian meat, poultry or honey to the EU, keep shipments on hold and follow the January decisions; for other Mercosur products, the agreement keeps applying provisionally since 1 May."
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Perú aprueba su primera norma técnica de calidad y rotulado para alimentos balanceados de perros y gatos (NTP 108.001:2026)",
+   "texto": "Inacal aprobó la NTP 108.001:2026 con requisitos generales y de rotulado para alimentos balanceados completos de perros y gatos. Pide envases sellados de primer uso con rótulos legibles en español, ingredientes de mayor a menor peso con la especie en los de origen animal, mínimos de proteína y grasa cruda y máximos de fibra y humedad, indicación de alimento completo respaldado por perfiles AAFCO o FEDIAF y de la etapa de vida, lote, vencimiento, planta, país de origen y registro de Senasa. La publicidad no debe inducir a error. La nota no informa fecha de entrada en vigor ni plazo de adecuación.",
+   "revisar": "Si exportas alimento para mascotas a Perú, compara tus rótulos con la norma y pregunta a tu importador si la usa como referencia para el registro en Senasa.",
+   "markets": [
+    "pe"
+   ],
+   "topics": [
+    "etiquetado"
+   ],
+   "cats": [
+    "animal"
+   ],
+   "fuente": [
+    "Infobae",
+    "https://www.infobae.com/peru/2026/12/10/aprueban-etiquetado-para-alimentos-balanceados-completos-destinados-a-perros-y-gatos-en-peru-en-que-consiste/"
+   ],
+   "en": {
+    "titulo": "Peru approves its first technical standard on quality and labelling for complete dog and cat food (NTP 108.001:2026)",
+    "texto": "Inacal approved NTP 108.001:2026 with general and labelling requirements for complete dog and cat food. It requires sealed first-use packs with legible Spanish labels, ingredients in descending weight order with the species named for animal-origin ones, minimum crude protein and fat and maximum fibre and moisture, a statement of complete food backed by AAFCO or FEDIAF profiles and the life stage, batch, expiry, plant, country of origin and Senasa registration. Advertising must not mislead. The report gives no entry-into-force date or adaptation period.",
+    "revisar": "If you export pet food to Peru, compare your labels with the standard and ask your importer whether Senasa uses it as a reference for registration."
    }
   },
   {
@@ -106,141 +184,6 @@
     "titulo": "Paraguay asks the EU that its residue and production rules not block access for Paraguayan products, and demands a fair quota split",
     "texto": "According to ABC Color (7 December), at the Mercosur summit of 4 December in Montevideo, foreign minister Rubén Ramírez Lezcano asked commissioner Maroš Šefčovič for effective and balanced implementation of the interim agreement and progress on managing tariff-rate quotas. He named EU regulatory initiatives as a risk, with maximum residue limits and production conditions as examples. President Pedro Alliana asked for a fair distribution of quotas among Mercosur countries. The article names no specific rules or products and gives no deadlines.",
     "revisar": "If you export from Paraguay to the EU, check your residues and production traceability against current EU limits before committing volumes."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "titulo": "UE y Mercosur: el comercio de mercancías crece 18 % en los primeros cinco meses del acuerdo y las frutas europeas suben cerca de 30 % con arancel de 10 % a 0",
-   "texto": "Según Agronews Castilla y León (6 de diciembre), con datos que la Comisión Europea difundió el 4 de diciembre, el comercio bilateral de mercancías creció 18 % en los primeros cinco meses de aplicación provisional del acuerdo (desde el 1 de mayo). Las exportaciones europeas de manzanas, peras, ciruelas, melocotones y nectarinas subieron cerca de 30 %, con un arancel que pasó de 10 % a 0. Entre las importaciones desde el Mercosur aumentaron las proteaginosas. La nota advierte que los datos agregados no permiten medir el efecto sobre cada explotación, ni sobre precios o rentabilidad.",
-   "revisar": "Si exportas fruta fresca o proteaginosas entre la UE y el Mercosur, revisa el arancel y el cupo que te corresponden y confirma con tu importador que el certificado de origen está al día.",
-   "markets": [
-    "eu",
-    "mercosur",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "frescos"
-   ],
-   "fuente": [
-    "Agronews Castilla y León",
-    "https://www.agronewscastillayleon.com/acuerdo-ue-mercosur-comercio-agricultura-diciembre-2026"
-   ],
-   "en": {
-    "titulo": "EU and Mercosur: goods trade grows 18% in the first five months of the agreement and European fruit rises about 30% with a tariff cut from 10% to 0",
-    "texto": "According to Agronews Castilla y León (6 December), citing data the European Commission released on 4 December, bilateral goods trade grew 18% in the first five months of provisional application (from 1 May). European exports of apples, pears, plums, peaches and nectarines rose about 30%, with the tariff falling from 10% to 0. Among imports from Mercosur, protein crops increased. The article warns that aggregate data cannot show the effect on individual farms, nor on prices or profitability.",
-    "revisar": "If you export fresh fruit or protein crops between the EU and Mercosur, check the tariff and quota that apply to you and confirm with your importer that the certificate of origin is up to date."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "titulo": "Mercosur: Argentina asume la presidencia pro tempore y promete quitar trabas para que los exportadores usen el acuerdo con la UE",
-   "texto": "Según Agrofy (4 de diciembre), Javier Milei asumió la presidencia pro tempore del Mercosur en la Cumbre 69, en Montevideo, y dijo que el primer paso es cumplir lo ya firmado e implementar los compromisos comerciales vigentes. El acuerdo con la UE se aplica de forma provisional desde el 1 de mayo. Argentina dijo que eliminará obstáculos burocráticos para que los exportadores aprovechen las diferencias arancelarias pactadas, e impulsará una revisión del arancel externo común, la simplificación de trámites y un mecanismo de transparencia para los nuevos acuerdos. La nota no menciona cuotas ni productos específicos.",
-   "revisar": "Si exportas desde Argentina, pregunta a tu despachante qué trámites de exportación a la UE se van a simplificar y cuándo; si exportas desde otro país del Mercosur, sigue qué decide cada gobierno sobre los trámites propios.",
-   "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "Agrofy News",
-    "https://news.agrofy.com.ar/noticia/217144/milei-asumio-presidencia-pro-tempore-mercosur-pidio-cumplir-acuerdo-union-europea-libertad-cerrar-nu"
-   ],
-   "en": {
-    "titulo": "Mercosur: Argentina takes the pro tempore presidency and promises to remove obstacles so exporters can use the EU agreement",
-    "texto": "According to Agrofy (4 December), Javier Milei took over the Mercosur pro tempore presidency at Summit 69 in Montevideo and said the first step is to comply with what has been signed and implement the trade commitments already in force. The EU agreement has applied provisionally since 1 May. Argentina said it will remove bureaucratic obstacles so exporters can take advantage of the agreed tariff differences, and will push for a review of the common external tariff, simpler procedures and a transparency mechanism for new agreements. The article does not mention quotas or specific products.",
-    "revisar": "If you export from Argentina, ask your customs broker which export procedures to the EU will be simplified and when; if you export from another Mercosur country, follow what your own government decides on its procedures."
-   }
-  },
-  {
-   "fecha": "2026-12-04",
-   "titulo": "EE. UU.: proponen una definición oficial de alimento ultraprocesado; comentarios hasta el 4 de enero de 2027",
-   "texto": "Según Food Safety News (4 de diciembre), el expediente FDA-2025-N-1793 propone que un alimento procesado sea ultraprocesado si contiene un colorante certificado o un edulcorante no nutritivo, o un conservante químico o un ingrediente añadido que aporte dulzor, sabor o textura. Quedan fuera los preparados para lactantes, los alimentos medicinales, los que cumplen la definición de \"saludable\" de la FDA, los alimentos integrales y los de un solo ingrediente. Los comentarios se reciben en regulations.gov hasta el 4 de enero de 2027.",
-   "revisar": "Si exportas alimentos procesados a EE. UU., revisa tus fórmulas contra esos criterios (colorantes, edulcorantes, conservantes, saborizantes) y decide si presentas comentarios antes del 4 de enero.",
-   "markets": [
-    "us"
-   ],
-   "topics": [
-    "etiquetado",
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "Food Safety News",
-    "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
-   ],
-   "en": {
-    "titulo": "US: an official definition of ultra-processed food is proposed; comments due 4 January 2027",
-    "texto": "According to Food Safety News (4 December), docket FDA-2025-N-1793 proposes that a processed food be ultra-processed if it contains a certified colour or a non-nutritive sweetener, or a chemical preservative or an added ingredient that provides sweetness, flavour or texture. Infant formula, medical foods, foods that meet FDA's \"healthy\" definition, whole foods and single-ingredient foods are excluded. Comments are open on regulations.gov until 4 January 2027.",
-    "revisar": "If you export processed foods to the US, check your formulas against those criteria (colours, sweeteners, preservatives, flavourings) and decide whether to file comments before 4 January."
-   }
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "UE: se publica la reforma farmacéutica (Reglamento 2026/2648 y Directiva 2026/2649); entra en vigor el 23 de diciembre y se aplica por completo en diciembre de 2028",
-   "texto": "Según la AEMPS (nota del 3 de diciembre), la nueva legislación farmacéutica de la UE entra en vigor el 23 de diciembre y algunas disposiciones se aplican desde esa fecha, como los entornos de pruebas regulatorios (regulatory sandboxes). El paquete se aplica por completo en diciembre de 2028, salvo excepciones al período general de transición. Cambios clave: la evaluación de nuevos medicamentos baja de 210 a 180 días; los comités científicos de la EMA pasan de cinco a dos (CHMP y PRAC); se crea un bono transferible de exclusividad de datos para antimicrobianos, con consulta pública abierta hasta el 31 de enero de 2027; y los laboratorios deberán avisar antes de problemas de suministro y tener planes obligatorios de prevención de desabastecimiento para medicamentos de receta.",
-   "revisar": "Si exportas medicamentos a la UE, revisa con tu equipo regulatorio qué disposiciones aplican desde el 23 de diciembre y cuáles esperan a 2028, y evalúa si tu empresa debe presentar comentarios en la consulta sobre antimicrobianos.",
-   "markets": [
-    "eu",
-    "es",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "farmacia"
-   ],
-   "fuente": [
-    "AEMPS",
-    "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/"
-   ],
-   "en": {
-    "titulo": "EU: the pharmaceutical reform is published (Regulation 2026/2648 and Directive 2026/2649); it enters into force on 23 December and applies fully in December 2028",
-    "texto": "According to AEMPS (note of 3 December), the new EU pharmaceutical legislation enters into force on 23 December and some provisions apply from that date, such as regulatory sandboxes. The package applies in full in December 2028, with exceptions to the general transition period. Key changes: assessment of new medicines falls from 210 to 180 days; EMA scientific committees go from five to two (CHMP and PRAC); a transferable data exclusivity voucher is created for antimicrobials, with a public consultation open until 31 January 2027; and manufacturers must give earlier notice of supply problems and have mandatory shortage-prevention plans for prescription medicines.",
-    "revisar": "If you export medicines to the EU, check with your regulatory team which provisions apply from 23 December and which wait until 2028, and decide whether your company should file comments in the antimicrobials consultation."
-   }
-  },
-  {
-   "fecha": "2026-12-03",
-   "titulo": "Mercosur y UE: la reunión ministerial no cerró el reparto de cuotas; Paraguay pide 25 % para cada país y el cupo sigue por orden de llegada",
-   "texto": "El 3 de diciembre, en Montevideo, el canciller uruguayo Mario Lubetkin dijo junto al comisario europeo Maros Sefcovic que no hay acuerdo sobre las cuotas de exportación a la UE y que hay un proceso de flexibilización en curso. Paraguay propone repartirlas en partes iguales, 25 % cada país. Argentina, Brasil y Uruguay prefieren un reparto según capacidad productiva e historial exportador. Mientras tanto, el acceso funciona por orden de llegada. Según Economía.com.py, el reparto cubre carne, aves, cerdo, azúcar, etanol, arroz y miel; en carne vacuna la cuota anual del Mercosur es de 99.000 toneladas con arancel preferencial de 7,5 %, aplicada de forma gradual, y solo 11.000 toneladas se abrieron en el primer período de 2026. Argentina asume la presidencia pro tempore del Mercosur y le tocará buscar el entendimiento.",
-   "revisar": "Si exportas carne, miel, arroz o azúcar a la UE, hasta que haya reparto el cupo se agota por orden de llegada: coordina embarques y certificados con tu importador sin esperar el acuerdo.",
-   "markets": [
-    "mercosur",
-    "ar",
-    "br",
-    "uy",
-    "py",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes",
-    "miel",
-    "cereales"
-   ],
-   "fuente": [
-    "Yahoo Noticias y Economía.com.py",
-    "https://es-us.noticias.yahoo.com/mercosur-logra-acordar-cuotas-exportaci%C3%B3n-195922295.html"
-   ],
-   "en": {
-    "titulo": "Mercosur and EU: the ministerial meeting did not settle the quota split; Paraguay asks for 25% per country and quota stays first come, first served",
-    "texto": "On 3 December in Montevideo, Uruguayan foreign minister Mario Lubetkin said, next to European commissioner Maros Sefcovic, that there is no agreement on export quotas to the EU and that a flexibilisation process is under way. Paraguay proposes an equal split, 25% per country. Argentina, Brazil and Uruguay prefer a split based on production capacity and export history. Meanwhile access works on a first-come basis. According to Economia.com.py, the split covers beef, poultry, pork, sugar, ethanol, rice and honey; in beef the annual Mercosur quota is 99,000 tonnes at a 7.5% preferential tariff, phased in, and only 11,000 tonnes were opened in the first period of 2026. Argentina takes the Mercosur pro tempore presidency and will have to seek an understanding.",
-    "revisar": "If you export beef, honey, rice or sugar to the EU, until there is a split the quota runs out first come, first served: coordinate shipments and certificates with your importer without waiting for the deal."
    }
   }
  ],
@@ -424,29 +367,6 @@
   }
  ],
  "plazos": [
-  {
-   "f": "2026-12-11",
-   "lbl": "11 dic 2026",
-   "m": [
-    "us"
-   ],
-   "tema": "Cannabis",
-   "tit": "EE. UU.: la prohibición federal de productos de cáñamo con THC entra en su fase general; desde el 12 de noviembre ya rige la fase de cannabinoides sintéticos (solo se permiten 0,4 mg de THC total por envase)",
-   "fu": [
-    "Marijuana Moment",
-    "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/"
-   ],
-   "pub": "12 nov 2026",
-   "cats": [
-    "cannabis"
-   ],
-   "en": {
-    "lbl": "11 Dec 2026",
-    "tema": "Cannabis",
-    "pub": "12 Nov 2026",
-    "tit": "US: the federal ban on hemp products with THC enters its general phase; the synthetic cannabinoid phase has applied since 12 November (only 0.4 mg of total THC per package is allowed)"
-   }
-  },
   {
    "f": "2026-12-23",
    "lbl": "23 dic 2026",
@@ -885,6 +805,141 @@
  ],
  "archivo": {
   "reg": [
+   {
+    "fecha": "2026-12-04",
+    "titulo": "UE y Mercosur: el comercio de mercancías crece 18 % en los primeros cinco meses del acuerdo y las frutas europeas suben cerca de 30 % con arancel de 10 % a 0",
+    "texto": "Según Agronews Castilla y León (6 de diciembre), con datos que la Comisión Europea difundió el 4 de diciembre, el comercio bilateral de mercancías creció 18 % en los primeros cinco meses de aplicación provisional del acuerdo (desde el 1 de mayo). Las exportaciones europeas de manzanas, peras, ciruelas, melocotones y nectarinas subieron cerca de 30 %, con un arancel que pasó de 10 % a 0. Entre las importaciones desde el Mercosur aumentaron las proteaginosas. La nota advierte que los datos agregados no permiten medir el efecto sobre cada explotación, ni sobre precios o rentabilidad.",
+    "revisar": "Si exportas fruta fresca o proteaginosas entre la UE y el Mercosur, revisa el arancel y el cupo que te corresponden y confirma con tu importador que el certificado de origen está al día.",
+    "markets": [
+     "eu",
+     "mercosur",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "frescos"
+    ],
+    "fuente": [
+     "Agronews Castilla y León",
+     "https://www.agronewscastillayleon.com/acuerdo-ue-mercosur-comercio-agricultura-diciembre-2026"
+    ],
+    "en": {
+     "titulo": "EU and Mercosur: goods trade grows 18% in the first five months of the agreement and European fruit rises about 30% with a tariff cut from 10% to 0",
+     "texto": "According to Agronews Castilla y León (6 December), citing data the European Commission released on 4 December, bilateral goods trade grew 18% in the first five months of provisional application (from 1 May). European exports of apples, pears, plums, peaches and nectarines rose about 30%, with the tariff falling from 10% to 0. Among imports from Mercosur, protein crops increased. The article warns that aggregate data cannot show the effect on individual farms, nor on prices or profitability.",
+     "revisar": "If you export fresh fruit or protein crops between the EU and Mercosur, check the tariff and quota that apply to you and confirm with your importer that the certificate of origin is up to date."
+    }
+   },
+   {
+    "fecha": "2026-12-04",
+    "titulo": "Mercosur: Argentina asume la presidencia pro tempore y promete quitar trabas para que los exportadores usen el acuerdo con la UE",
+    "texto": "Según Agrofy (4 de diciembre), Javier Milei asumió la presidencia pro tempore del Mercosur en la Cumbre 69, en Montevideo, y dijo que el primer paso es cumplir lo ya firmado e implementar los compromisos comerciales vigentes. El acuerdo con la UE se aplica de forma provisional desde el 1 de mayo. Argentina dijo que eliminará obstáculos burocráticos para que los exportadores aprovechen las diferencias arancelarias pactadas, e impulsará una revisión del arancel externo común, la simplificación de trámites y un mecanismo de transparencia para los nuevos acuerdos. La nota no menciona cuotas ni productos específicos.",
+    "revisar": "Si exportas desde Argentina, pregunta a tu despachante qué trámites de exportación a la UE se van a simplificar y cuándo; si exportas desde otro país del Mercosur, sigue qué decide cada gobierno sobre los trámites propios.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [],
+    "fuente": [
+     "Agrofy News",
+     "https://news.agrofy.com.ar/noticia/217144/milei-asumio-presidencia-pro-tempore-mercosur-pidio-cumplir-acuerdo-union-europea-libertad-cerrar-nu"
+    ],
+    "en": {
+     "titulo": "Mercosur: Argentina takes the pro tempore presidency and promises to remove obstacles so exporters can use the EU agreement",
+     "texto": "According to Agrofy (4 December), Javier Milei took over the Mercosur pro tempore presidency at Summit 69 in Montevideo and said the first step is to comply with what has been signed and implement the trade commitments already in force. The EU agreement has applied provisionally since 1 May. Argentina said it will remove bureaucratic obstacles so exporters can take advantage of the agreed tariff differences, and will push for a review of the common external tariff, simpler procedures and a transparency mechanism for new agreements. The article does not mention quotas or specific products.",
+     "revisar": "If you export from Argentina, ask your customs broker which export procedures to the EU will be simplified and when; if you export from another Mercosur country, follow what your own government decides on its procedures."
+    }
+   },
+   {
+    "fecha": "2026-12-04",
+    "titulo": "EE. UU.: proponen una definición oficial de alimento ultraprocesado; comentarios hasta el 4 de enero de 2027",
+    "texto": "Según Food Safety News (4 de diciembre), el expediente FDA-2025-N-1793 propone que un alimento procesado sea ultraprocesado si contiene un colorante certificado o un edulcorante no nutritivo, o un conservante químico o un ingrediente añadido que aporte dulzor, sabor o textura. Quedan fuera los preparados para lactantes, los alimentos medicinales, los que cumplen la definición de \"saludable\" de la FDA, los alimentos integrales y los de un solo ingrediente. Los comentarios se reciben en regulations.gov hasta el 4 de enero de 2027.",
+    "revisar": "Si exportas alimentos procesados a EE. UU., revisa tus fórmulas contra esos criterios (colorantes, edulcorantes, conservantes, saborizantes) y decide si presentas comentarios antes del 4 de enero.",
+    "markets": [
+     "us"
+    ],
+    "topics": [
+     "etiquetado",
+     "cambios"
+    ],
+    "cats": [],
+    "fuente": [
+     "Food Safety News",
+     "https://www.foodsafetynews.com/2026/12/link-available-to-file-comments-on-proposed-definition-of-ultra-processed-foods/"
+    ],
+    "en": {
+     "titulo": "US: an official definition of ultra-processed food is proposed; comments due 4 January 2027",
+     "texto": "According to Food Safety News (4 December), docket FDA-2025-N-1793 proposes that a processed food be ultra-processed if it contains a certified colour or a non-nutritive sweetener, or a chemical preservative or an added ingredient that provides sweetness, flavour or texture. Infant formula, medical foods, foods that meet FDA's \"healthy\" definition, whole foods and single-ingredient foods are excluded. Comments are open on regulations.gov until 4 January 2027.",
+     "revisar": "If you export processed foods to the US, check your formulas against those criteria (colours, sweeteners, preservatives, flavourings) and decide whether to file comments before 4 January."
+    }
+   },
+   {
+    "fecha": "2026-12-03",
+    "titulo": "UE: se publica la reforma farmacéutica (Reglamento 2026/2648 y Directiva 2026/2649); entra en vigor el 23 de diciembre y se aplica por completo en diciembre de 2028",
+    "texto": "Según la AEMPS (nota del 3 de diciembre), la nueva legislación farmacéutica de la UE entra en vigor el 23 de diciembre y algunas disposiciones se aplican desde esa fecha, como los entornos de pruebas regulatorios (regulatory sandboxes). El paquete se aplica por completo en diciembre de 2028, salvo excepciones al período general de transición. Cambios clave: la evaluación de nuevos medicamentos baja de 210 a 180 días; los comités científicos de la EMA pasan de cinco a dos (CHMP y PRAC); se crea un bono transferible de exclusividad de datos para antimicrobianos, con consulta pública abierta hasta el 31 de enero de 2027; y los laboratorios deberán avisar antes de problemas de suministro y tener planes obligatorios de prevención de desabastecimiento para medicamentos de receta.",
+    "revisar": "Si exportas medicamentos a la UE, revisa con tu equipo regulatorio qué disposiciones aplican desde el 23 de diciembre y cuáles esperan a 2028, y evalúa si tu empresa debe presentar comentarios en la consulta sobre antimicrobianos.",
+    "markets": [
+     "eu",
+     "es",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "farmacia"
+    ],
+    "fuente": [
+     "AEMPS",
+     "https://www.aemps.gob.es/informa/la-aemps-informa-de-la-entrada-en-vigor-de-la-nueva-legislacion-farmaceutica-de-la-ue-que-moderniza-el-marco-regulador-de-los-medicamentos/"
+    ],
+    "en": {
+     "titulo": "EU: the pharmaceutical reform is published (Regulation 2026/2648 and Directive 2026/2649); it enters into force on 23 December and applies fully in December 2028",
+     "texto": "According to AEMPS (note of 3 December), the new EU pharmaceutical legislation enters into force on 23 December and some provisions apply from that date, such as regulatory sandboxes. The package applies in full in December 2028, with exceptions to the general transition period. Key changes: assessment of new medicines falls from 210 to 180 days; EMA scientific committees go from five to two (CHMP and PRAC); a transferable data exclusivity voucher is created for antimicrobials, with a public consultation open until 31 January 2027; and manufacturers must give earlier notice of supply problems and have mandatory shortage-prevention plans for prescription medicines.",
+     "revisar": "If you export medicines to the EU, check with your regulatory team which provisions apply from 23 December and which wait until 2028, and decide whether your company should file comments in the antimicrobials consultation."
+    }
+   },
+   {
+    "fecha": "2026-12-03",
+    "titulo": "Mercosur y UE: la reunión ministerial no cerró el reparto de cuotas; Paraguay pide 25 % para cada país y el cupo sigue por orden de llegada",
+    "texto": "El 3 de diciembre, en Montevideo, el canciller uruguayo Mario Lubetkin dijo junto al comisario europeo Maros Sefcovic que no hay acuerdo sobre las cuotas de exportación a la UE y que hay un proceso de flexibilización en curso. Paraguay propone repartirlas en partes iguales, 25 % cada país. Argentina, Brasil y Uruguay prefieren un reparto según capacidad productiva e historial exportador. Mientras tanto, el acceso funciona por orden de llegada. Según Economía.com.py, el reparto cubre carne, aves, cerdo, azúcar, etanol, arroz y miel; en carne vacuna la cuota anual del Mercosur es de 99.000 toneladas con arancel preferencial de 7,5 %, aplicada de forma gradual, y solo 11.000 toneladas se abrieron en el primer período de 2026. Argentina asume la presidencia pro tempore del Mercosur y le tocará buscar el entendimiento.",
+    "revisar": "Si exportas carne, miel, arroz o azúcar a la UE, hasta que haya reparto el cupo se agota por orden de llegada: coordina embarques y certificados con tu importador sin esperar el acuerdo.",
+    "markets": [
+     "mercosur",
+     "ar",
+     "br",
+     "uy",
+     "py",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "miel",
+     "cereales"
+    ],
+    "fuente": [
+     "Yahoo Noticias y Economía.com.py",
+     "https://es-us.noticias.yahoo.com/mercosur-logra-acordar-cuotas-exportaci%C3%B3n-195922295.html"
+    ],
+    "en": {
+     "titulo": "Mercosur and EU: the ministerial meeting did not settle the quota split; Paraguay asks for 25% per country and quota stays first come, first served",
+     "texto": "On 3 December in Montevideo, Uruguayan foreign minister Mario Lubetkin said, next to European commissioner Maros Sefcovic, that there is no agreement on export quotas to the EU and that a flexibilisation process is under way. Paraguay proposes an equal split, 25% per country. Argentina, Brazil and Uruguay prefer a split based on production capacity and export history. Meanwhile access works on a first-come basis. According to Economia.com.py, the split covers beef, poultry, pork, sugar, ethanol, rice and honey; in beef the annual Mercosur quota is 99,000 tonnes at a 7.5% preferential tariff, phased in, and only 11,000 tonnes were opened in the first period of 2026. Argentina takes the Mercosur pro tempore presidency and will have to seek an understanding.",
+     "revisar": "If you export beef, honey, rice or sugar to the EU, until there is a split the quota runs out first come, first served: coordinate shipments and certificates with your importer without waiting for the deal."
+    }
+   },
    {
     "fecha": "2026-12-02",
     "titulo": "Mercosur y UE: Sefcovic dice en Punta del Este que el reparto de cuotas de carne, aves y azúcar se resolverá; mañana se reúne con los cancilleres",
@@ -3324,6 +3379,29 @@
    }
   ],
   "plazos": [
+   {
+    "f": "2026-12-11",
+    "lbl": "11 dic 2026",
+    "m": [
+     "us"
+    ],
+    "tema": "Cannabis",
+    "tit": "EE. UU.: la prohibición federal de productos de cáñamo con THC entra en su fase general; desde el 12 de noviembre ya rige la fase de cannabinoides sintéticos (solo se permiten 0,4 mg de THC total por envase)",
+    "fu": [
+     "Marijuana Moment",
+     "https://www.marijuanamoment.net/first-phase-of-renewed-federal-hemp-product-ban-takes-effect-as-industry-pushes-congress-for-regulatory-alternative/"
+    ],
+    "pub": "12 nov 2026",
+    "cats": [
+     "cannabis"
+    ],
+    "en": {
+     "lbl": "11 Dec 2026",
+     "tema": "Cannabis",
+     "pub": "12 Nov 2026",
+     "tit": "US: the federal ban on hemp products with THC enters its general phase; the synthetic cannabinoid phase has applied since 12 November (only 0.4 mg of total THC per package is allowed)"
+    }
+   },
    {
     "f": "2026-11-17",
     "lbl": "17 nov 2026",
