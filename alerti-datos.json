@@ -1,10 +1,10 @@
 {
- "revisado": "2026-12-13",
+ "revisado": "2026-12-15",
  "reg": [
   {
    "fecha": "2026-12-13",
    "titulo": "Brasil responde con indignación a la decisión de la UE sobre carne de ave y miel y habla de intereses proteccionistas",
-   "texto": "Según AFP (13 de diciembre), los ministerios de Agricultura y Relaciones Exteriores de Brasil emitieron una nota conjunta en la que dicen haber recibido con indignación y decepción que los Estados miembros no aprobaran reabrir la importación de carne de ave y miel. Acusan al bloque de anteponer intereses proteccionistas a los criterios técnicos y científicos, y señalan que algunos miembros condicionan la reanudación a concesiones comerciales indebidas, sin dar detalles. La nota no anuncia represalias. La suspensión sigue; el caso pasa a un comité de apelación y habrá nueva reunión en enero. La carne de vacuno brasileña también sigue suspendida desde septiembre.",
+   "texto": "Según AFP (13 de diciembre), los ministerios de Agricultura y Relaciones Exteriores de Brasil emitieron una nota conjunta en la que dicen haber recibido con indignación y decepción que los Estados miembros no aprobaran reabrir la importación de carne de ave y miel. Acusan al bloque de anteponer intereses proteccionistas a los criterios técnicos y científicos, y señalan que algunos miembros condicionan la reanudación a concesiones comerciales indebidas, sin dar detalles. Según una nota posterior (agrodigital, 14 de diciembre), la nota conjunta es del 9 de diciembre, cuestiona la transparencia del procedimiento en el comité permanente (SCoPAFF) y su compatibilidad con la OMC y el acuerdo provisional, y dice que el Gobierno evalúa medidas comerciales y de reciprocidad, sin concretarlas. La suspensión sigue; el caso pasa a un comité de apelación y habrá nueva reunión en enero. La carne de vacuno brasileña también sigue suspendida desde septiembre.",
    "revisar": "Si exportas carne de ave, miel o vacuno de Brasil a la UE, no cuentes con una reapertura antes de enero y revisa con tu cliente europeo cuánto stock y qué proveedores alternativos tiene.",
    "markets": [
     "br",
@@ -25,7 +25,7 @@
    ],
    "en": {
     "titulo": "Brazil reacts with indignation to the EU decision on poultry and honey and speaks of protectionist interests",
-    "texto": "According to AFP (13 December), Brazil's agriculture and foreign affairs ministries issued a joint note saying they received with indignation and disappointment that member states did not approve reopening poultry and honey imports. They accuse the bloc of putting protectionist interests ahead of technical and scientific criteria, and say some members are conditioning resumption on undue trade concessions, without giving details. The note announces no retaliation. The suspension continues; the case goes to an appeal committee and another meeting is planned for January. Brazilian beef also remains suspended since September.",
+    "texto": "According to AFP (13 December), Brazil's agriculture and foreign affairs ministries issued a joint note saying they received with indignation and disappointment that member states did not approve reopening poultry and honey imports. They accuse the bloc of putting protectionist interests ahead of technical and scientific criteria, and say some members are conditioning resumption on undue trade concessions, without giving details. According to a later report (agrodigital, 14 December), the joint note is dated 9 December, questions the transparency of the procedure in the standing committee (SCoPAFF) and its compatibility with the WTO and the provisional agreement, and says the Government is evaluating trade and reciprocity measures, without specifying them. The suspension continues; the case goes to an appeal committee and another meeting is planned for January. Brazilian beef also remains suspended since September.",
     "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not count on a reopening before January and check with your European customer how much stock and which alternative suppliers they have."
    }
   },
@@ -53,6 +53,31 @@
     "titulo": "Mercosur closes the semester with 148 norms approved and says how quotas with the EU will be administered is still undefined",
     "texto": "According to Europa Press (11 December), Mercosur approved 148 norms in the second half under Uruguay's pro tempore presidency. On the EU agreement, the presidents acknowledge pending work, mainly on the administration of tariff quotas, and voice concern about certain restrictive European trade measures. The agreement with EFTA (Iceland, Liechtenstein, Norway and Switzerland) already applies to Brazil and Uruguay, and the Singapore one to Brazil, Paraguay and Uruguay; Argentina will apply it from 1 January 2027.",
     "revisar": "If you export from Mercosur to Switzerland, Norway or Singapore, ask your customs agent whether you can already claim the tariff preference from your country."
+   }
+  },
+  {
+   "fecha": "2026-12-10",
+   "titulo": "Argentina: la ANMAT prohíbe en todo el país tres quemadores de grasa y fórmulas similares sin registro ni elaborador identificado",
+   "texto": "La Disposición 7778/2026, publicada en el Boletín Oficial el 10 de diciembre, prohíbe la comercialización, el uso y la distribución de Quemador Natural, Quemador de Grasa y Quemador Gym, que se vendían por Instagram, Facebook, WhatsApp y MercadoLibre. El alcance incluye otros quemadores de grasa o fórmulas similares que no tengan lote, vencimiento, registro sanitario o identificación del elaborador. La ANMAT actuó tras recibir denuncias: los envases prometían bajar de peso, acelerar el metabolismo o reducir la ansiedad sin datos que permitan verificar seguridad, eficacia o calidad.",
+   "revisar": "Si vendes suplementos para bajar de peso en Argentina, revisa que todos tus productos y publicaciones muestren registro, lote, vencimiento y elaborador, también en venta por redes y marketplaces.",
+   "markets": [
+    "ar"
+   ],
+   "topics": [
+    "fraude",
+    "etiquetado"
+   ],
+   "cats": [
+    "suplementos"
+   ],
+   "fuente": [
+    "El Cronista",
+    "https://cronista.com/informacion-gral/por-la-disposicion-77782026-queda-prohibida-la-comercializacion-de-formulas-que-prometen-adelgazar-acelerar-el-metabolismo-y-reducir-la-ansiedad"
+   ],
+   "en": {
+    "titulo": "Argentina: ANMAT bans three fat burners nationwide, and similar formulas without registration or an identified manufacturer",
+    "texto": "Disposition 7778/2026, published in the Official Gazette on 10 December, bans the sale, use and distribution of Quemador Natural, Quemador de Grasa and Quemador Gym, which were sold through Instagram, Facebook, WhatsApp and MercadoLibre. The scope includes other fat burners or similar formulas that lack a batch number, expiry date, health registration or manufacturer identification. ANMAT acted after receiving complaints: the packs promised weight loss, a faster metabolism or reduced anxiety with no data to verify safety, efficacy or quality.",
+    "revisar": "If you sell weight-loss supplements in Argentina, check that all your products and listings show registration, batch, expiry and manufacturer, including sales through social media and marketplaces."
    }
   },
   {
@@ -109,6 +134,38 @@
   },
   {
    "fecha": "2026-12-09",
+   "titulo": "UE: el Reglamento 2026/2695 fija límites máximos de hidrocarburos aromáticos de aceites minerales (MOAH) en alimentos desde el 1 de enero de 2027",
+   "texto": "El Reglamento (UE) 2026/2695 de la Comisión, de 8 de diciembre de 2026, modifica el Reglamento 2023/915 y fija límites máximos de MOAH. Se aplica desde el 1 de enero de 2027 y escalona algunos límites hasta 2030. Ejemplos citados: 0,5 mg/kg en legumbres, granos de cereales y leche; 2 mg/kg en semillas oleaginosas y frutos de cáscara; 4 mg/kg en aceites de oliva desde el 1 de marzo de 2027 y 2 mg/kg desde el 1 de enero de 2028; 6 mg/kg en aceites de cacahuete, sésamo y coco en 2027, 4 en 2028 y 2 en 2030. Los límites varían según el alimento. La prensa cita también aceites y grasas, cacao, especias, algunos tés e infusiones, alimentos infantiles y suplementos. Los alimentos comercializados legalmente antes de la fecha de cada límite pueden seguir en el mercado hasta su fecha de consumo preferente o de caducidad. No se fijan límites para MOSH.",
+   "revisar": "Si vendes a la UE aceites, frutos secos, cereales, legumbres, lácteos u otros alimentos del reglamento, pide a tu laboratorio un análisis de MOAH y revisa envases, tintas y lubricantes de planta como posibles fuentes antes del 1 de enero.",
+   "markets": [
+    "eu",
+    "ue",
+    "es"
+   ],
+   "topics": [
+    "contaminantes",
+    "limites"
+   ],
+   "cats": [
+    "aceites",
+    "frutos",
+    "cereales",
+    "lacteos",
+    "especias",
+    "cacaocafe"
+   ],
+   "fuente": [
+    "Empresa Exterior (confirmado en Valencia News)",
+    "https://empresaexterior.com/la-union-europea-fija-limites-vinculantes-a-los-hidrocarburos-moah-en-alimentos-a-partir-de-enero-de-2027/"
+   ],
+   "en": {
+    "titulo": "EU: Regulation 2026/2695 sets maximum levels of mineral oil aromatic hydrocarbons (MOAH) in food from 1 January 2027",
+    "texto": "Commission Regulation (EU) 2026/2695 of 8 December 2026 amends Regulation 2023/915 and sets maximum levels for MOAH. It applies from 1 January 2027 and phases in some limits up to 2030. Examples reported: 0.5 mg/kg in pulses, cereal grains and milk; 2 mg/kg in oilseeds and nuts; 4 mg/kg in olive oils from 1 March 2027 and 2 mg/kg from 1 January 2028; 6 mg/kg in peanut, sesame and coconut oils in 2027, 4 in 2028 and 2 in 2030. Limits vary by food. The press also lists oils and fats, cocoa, spices, some teas and infusions, infant foods and supplements. Food legally placed on the market before each limit's date may stay on the market until its best-before or use-by date. No limits are set for MOSH.",
+    "revisar": "If you sell oils, nuts, cereals, pulses, dairy or other foods covered by the regulation to the EU, ask your laboratory for a MOAH analysis and review packaging, inks and plant lubricants as possible sources before 1 January."
+   }
+  },
+  {
+   "fecha": "2026-12-09",
    "titulo": "UE: los Estados miembros no aprueban reabrir la importación de carne de ave y miel de Brasil; la suspensión sigue y hay nueva reunión en enero",
    "texto": "Según AFP (9 de diciembre), la Comisión Europea propuso volver a incluir a Brasil en la lista de países autorizados a exportar carne de ave y miel a la UE, pero los Estados miembros no alcanzaron la mayoría cualificada y varios, entre ellos Francia, se abstuvieron. La suspensión comenzó a principios de septiembre, cuando Bruselas pidió garantías contra el uso abusivo de antibióticos en la ganadería. Una auditoría de carne de ave y miel hecha entre el 24 de agosto y el 4 de septiembre dio resultados satisfactorios. Las importaciones de carne de vacuno brasileña también están suspendidas desde septiembre, con un plazo más largo para reanudarlas. En 2025 Brasil aportó cerca de 29 % de la carne de ave importada por la UE y cerca de una cuarta parte de la de vacuno. Bruselas planea recurrir la decisión y hay una nueva reunión prevista para enero.",
    "revisar": "Si exportas carne de ave, miel o carne de vacuno de Brasil a la UE, no comprometas embarques hasta la reunión de enero; si compras en la UE, busca proveedores alternativos y pide garantías sobre el uso de antibióticos.",
@@ -159,77 +216,10 @@
     "texto": "According to Madres Hoy (8 December), the alert, sent through the SCIRI system, covers 25 lots from seven brands: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. They are sunflower seeds, nut mixes and aperitif cocktails in several formats, for possible glass fragments. Initial distribution reached most of Spain and regional authorities are checking that the lots are withdrawn from sale.",
     "revisar": "If you buy or pack nuts and seeds for Spain, ask your supplier for the foreign-body detection report and check the origin of the lot."
    }
-  },
-  {
-   "fecha": "2026-12-07",
-   "titulo": "Paraguay pide a la UE que sus normas de residuos y producción no frenen el acceso de productos paraguayos y reclama reparto justo de cuotas",
-   "texto": "Según ABC Color (7 de diciembre), en la cumbre del Mercosur del 4 de diciembre en Montevideo el canciller Rubén Ramírez Lezcano pidió al comisario Maroš Šefčovič una implementación efectiva y equilibrada del acuerdo interino y avanzar en la administración de los contingentes arancelarios. Citó como riesgo las iniciativas regulatorias de la UE, con los límites máximos de residuos y las condiciones de producción como ejemplos. El presidente Pedro Alliana pidió una distribución justa de las cuotas entre los países del Mercosur. La nota no nombra normas ni productos concretos ni da plazos.",
-   "revisar": "Si exportas desde Paraguay a la UE, revisa tus residuos y la trazabilidad de producción contra los límites vigentes de la UE antes de comprometer volúmenes.",
-   "markets": [
-    "py",
-    "mercosur",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "limites",
-    "cambios"
-   ],
-   "cats": [],
-   "fuente": [
-    "ABC Color",
-    "https://www.abc.com.py/politica/2026/12/07/cancilleria-insiste-a-la-union-europea-sobre-regulaciones-a-productos-paraguayos/"
-   ],
-   "en": {
-    "titulo": "Paraguay asks the EU that its residue and production rules not block access for Paraguayan products, and demands a fair quota split",
-    "texto": "According to ABC Color (7 December), at the Mercosur summit of 4 December in Montevideo, foreign minister Rubén Ramírez Lezcano asked commissioner Maroš Šefčovič for effective and balanced implementation of the interim agreement and progress on managing tariff-rate quotas. He named EU regulatory initiatives as a risk, with maximum residue limits and production conditions as examples. President Pedro Alliana asked for a fair distribution of quotas among Mercosur countries. The article names no specific rules or products and gives no deadlines.",
-    "revisar": "If you export from Paraguay to the EU, check your residues and production traceability against current EU limits before committing volumes."
-   }
   }
  ],
  "emp": [],
  "ev": [
-  {
-   "ini": "2026-12-15",
-   "fin": "2026-12-15",
-   "nombre": "Taller RAPS en línea: estudios de desempeño bajo IVDR",
-   "lugar": "En línea",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "online",
-   "cats": [
-    "farmacia"
-   ],
-   "texto": "Guía práctica sobre los estudios de desempeño bajo el reglamento europeo de diagnóstico in vitro (IVDR), para equipos de farmacéuticas y biotecnología.",
-   "url": "https://www.raps.org/learn-develop/events/raps-workshop-understanding-performance-studies-under-ivdr-a-practical-guide-for-pharma-biotech-teams.html",
-   "fuente": "RAPS",
-   "en": {
-    "nombre": "RAPS online workshop: performance studies under IVDR",
-    "lugar": "Online",
-    "texto": "Practical guide to performance studies under the EU in vitro diagnostic regulation (IVDR), for pharma and biotech teams."
-   }
-  },
-  {
-   "ini": "2026-12-16",
-   "fin": "2026-12-16",
-   "nombre": "Masterclass AINIA: legislación alimentaria 2027 en la UE y España",
-   "lugar": "En línea, 09:30 a 10:30 hora de España (100 €)",
-   "markets": [
-    "eu",
-    "es"
-   ],
-   "tipo": "inocuidad",
-   "cats": [],
-   "texto": "Masterclass de 60 minutos de AINIA sobre el panorama regulatorio 2027: nuevos límites de MOAH, el paquete de simplificación Food and Feed Safety Omnibus X, el nuevo modelo europeo para materiales en contacto con alimentos, alegaciones ambientales y nuevos alimentos. Inscripción hasta el 15 de diciembre a las 15:00 (hora de España).",
-   "url": "https://formacion.ainia.es/curso/legislacion-alimentaria-2027/",
-   "fuente": "AINIA",
-   "en": {
-    "nombre": "AINIA masterclass: food legislation 2027 in the EU and Spain",
-    "lugar": "Online, 09:30 to 10:30 Spanish time (EUR 100)",
-    "texto": "60-minute AINIA masterclass on the 2027 regulatory outlook: new MOAH limits, the Food and Feed Safety Omnibus X simplification package, the new European model for food contact materials, environmental claims and novel foods. Registration closes 15 December at 15:00 (Spanish time)."
-   }
-  },
   {
    "ini": "2027-01-06",
    "fin": "2027-01-08",
@@ -390,6 +380,36 @@
     "tema": "Changes",
     "pub": "3 Dec 2026",
     "tit": "EU: the pharmaceutical reform enters into force (Regulation 2026/2648 and Directive 2026/2649)"
+   }
+  },
+  {
+   "f": "2027-01-01",
+   "lbl": "1 ene 2027",
+   "m": [
+    "eu",
+    "ue",
+    "es"
+   ],
+   "tema": "Cambios",
+   "cats": [
+    "aceites",
+    "frutos",
+    "cereales",
+    "lacteos",
+    "especias",
+    "cacaocafe"
+   ],
+   "tit": "UE: empiezan a aplicarse los límites máximos de MOAH del Reglamento 2026/2695 (aceite de oliva desde el 1 de marzo de 2027)",
+   "fu": [
+    "Empresa Exterior",
+    "https://empresaexterior.com/la-union-europea-fija-limites-vinculantes-a-los-hidrocarburos-moah-en-alimentos-a-partir-de-enero-de-2027/"
+   ],
+   "pub": "9 dic 2026",
+   "en": {
+    "lbl": "1 Jan 2027",
+    "tema": "Changes",
+    "pub": "9 Dec 2026",
+    "tit": "EU: the MOAH maximum levels of Regulation 2026/2695 start to apply (olive oil from 1 March 2027)"
    }
   },
   {
@@ -805,6 +825,32 @@
  ],
  "archivo": {
   "reg": [
+   {
+    "fecha": "2026-12-07",
+    "titulo": "Paraguay pide a la UE que sus normas de residuos y producción no frenen el acceso de productos paraguayos y reclama reparto justo de cuotas",
+    "texto": "Según ABC Color (7 de diciembre), en la cumbre del Mercosur del 4 de diciembre en Montevideo el canciller Rubén Ramírez Lezcano pidió al comisario Maroš Šefčovič una implementación efectiva y equilibrada del acuerdo interino y avanzar en la administración de los contingentes arancelarios. Citó como riesgo las iniciativas regulatorias de la UE, con los límites máximos de residuos y las condiciones de producción como ejemplos. El presidente Pedro Alliana pidió una distribución justa de las cuotas entre los países del Mercosur. La nota no nombra normas ni productos concretos ni da plazos.",
+    "revisar": "Si exportas desde Paraguay a la UE, revisa tus residuos y la trazabilidad de producción contra los límites vigentes de la UE antes de comprometer volúmenes.",
+    "markets": [
+     "py",
+     "mercosur",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "limites",
+     "cambios"
+    ],
+    "cats": [],
+    "fuente": [
+     "ABC Color",
+     "https://www.abc.com.py/politica/2026/12/07/cancilleria-insiste-a-la-union-europea-sobre-regulaciones-a-productos-paraguayos/"
+    ],
+    "en": {
+     "titulo": "Paraguay asks the EU that its residue and production rules not block access for Paraguayan products, and demands a fair quota split",
+     "texto": "According to ABC Color (7 December), at the Mercosur summit of 4 December in Montevideo, foreign minister Rubén Ramírez Lezcano asked commissioner Maroš Šefčovič for effective and balanced implementation of the interim agreement and progress on managing tariff-rate quotas. He named EU regulatory initiatives as a risk, with maximum residue limits and production conditions as examples. President Pedro Alliana asked for a fair distribution of quotas among Mercosur countries. The article names no specific rules or products and gives no deadlines.",
+     "revisar": "If you export from Paraguay to the EU, check your residues and production traceability against current EU limits before committing volumes."
+    }
+   },
    {
     "fecha": "2026-12-04",
     "titulo": "UE y Mercosur: el comercio de mercancías crece 18 % en los primeros cinco meses del acuerdo y las frutas europeas suben cerca de 30 % con arancel de 10 % a 0",
@@ -2839,6 +2885,47 @@
    }
   ],
   "ev": [
+   {
+    "ini": "2026-12-15",
+    "fin": "2026-12-15",
+    "nombre": "Taller RAPS en línea: estudios de desempeño bajo IVDR",
+    "lugar": "En línea",
+    "markets": [
+     "ue"
+    ],
+    "tipo": "online",
+    "cats": [
+     "farmacia"
+    ],
+    "texto": "Guía práctica sobre los estudios de desempeño bajo el reglamento europeo de diagnóstico in vitro (IVDR), para equipos de farmacéuticas y biotecnología.",
+    "url": "https://www.raps.org/learn-develop/events/raps-workshop-understanding-performance-studies-under-ivdr-a-practical-guide-for-pharma-biotech-teams.html",
+    "fuente": "RAPS",
+    "en": {
+     "nombre": "RAPS online workshop: performance studies under IVDR",
+     "lugar": "Online",
+     "texto": "Practical guide to performance studies under the EU in vitro diagnostic regulation (IVDR), for pharma and biotech teams."
+    }
+   },
+   {
+    "ini": "2026-12-16",
+    "fin": "2026-12-16",
+    "nombre": "Masterclass AINIA: legislación alimentaria 2027 en la UE y España",
+    "lugar": "En línea, 09:30 a 10:30 hora de España (100 €)",
+    "markets": [
+     "eu",
+     "es"
+    ],
+    "tipo": "inocuidad",
+    "cats": [],
+    "texto": "Masterclass de 60 minutos de AINIA sobre el panorama regulatorio 2027: nuevos límites de MOAH, el paquete de simplificación Food and Feed Safety Omnibus X, el nuevo modelo europeo para materiales en contacto con alimentos, alegaciones ambientales y nuevos alimentos. Inscripción hasta el 15 de diciembre a las 15:00 (hora de España).",
+    "url": "https://formacion.ainia.es/curso/legislacion-alimentaria-2027/",
+    "fuente": "AINIA",
+    "en": {
+     "nombre": "AINIA masterclass: food legislation 2027 in the EU and Spain",
+     "lugar": "Online, 09:30 to 10:30 Spanish time (EUR 100)",
+     "texto": "60-minute AINIA masterclass on the 2027 regulatory outlook: new MOAH limits, the Food and Feed Safety Omnibus X simplification package, the new European model for food contact materials, environmental claims and novel foods. Registration closes 15 December at 15:00 (Spanish time)."
+    }
+   },
    {
     "ini": "2026-10-29",
     "fin": "2026-10-29",
