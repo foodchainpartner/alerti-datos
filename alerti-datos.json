@@ -2,6 +2,30 @@
  "revisado": "2026-12-15",
  "reg": [
   {
+   "fecha": "2026-12-15",
+   "titulo": "Argentina: la ANMAT prohíbe inyectables sin registro vendidos como péptidos, retatrutida y tirzepatida",
+   "texto": "La Disposición 7873/2026, publicada hoy en el Boletín Oficial, prohíbe en todo el país el uso, la venta, la publicidad y la distribución de inyectables ofrecidos como péptidos, retatrutida o tirzepatida sin autorización sanitaria o de fabricantes e importadores no autorizados, incluidas plataformas de comercio electrónico y cuentas en redes. Nombra retatrutida, tirzepatida, tesamorelina, TB500 y GHK-Cu, y las marcas AP Labs, NEO 7 y Primepeptides. No prohíbe toda la tirzepatide: Mounjaro KwikPen está registrado y solo se vende en farmacias con receta. La ANMAT dice no tener información fiable sobre origen, composición ni condiciones de fabricación, y que el contenido puede no coincidir con la etiqueta o estar contaminado.",
+   "revisar": "Si vendes o distribuyes productos para bajar de peso o control de apetito en Argentina, verifica que cada uno tenga registro sanitario y vendedor identificado, también en tiendas en línea y redes.",
+   "markets": [
+    "ar"
+   ],
+   "topics": [
+    "fraude"
+   ],
+   "cats": [
+    "farmacia"
+   ],
+   "fuente": [
+    "Diario Huarpe",
+    "https://www.diariohuarpe.com/nota/anmat-prohibio-peptidos-retatrutida-y-tirzepatida-sin-registro-sanitario-20261215084000"
+   ],
+   "en": {
+    "titulo": "Argentina: ANMAT bans unregistered injectables sold as peptides, retatrutide and tirzepatide",
+    "texto": "Disposition 7873/2026, published today in the Official Gazette, bans nationwide the use, sale, advertising and distribution of injectables offered as peptides, retatrutide or tirzepatide without health authorisation or from unauthorised manufacturers and importers, including e-commerce platforms and social media accounts. It names retatrutide, tirzepatide, tesamorelin, TB500 and GHK-Cu, and the brands AP Labs, NEO 7 and Primepeptides. It does not ban all tirzepatide: Mounjaro KwikPen is registered and sold only in pharmacies with a prescription. ANMAT says it has no reliable information on origin, composition or manufacturing conditions, and that contents may not match the label or may be contaminated.",
+    "revisar": "If you sell or distribute weight-loss or appetite-control products in Argentina, check that each has health registration and an identified seller, including online shops and social media."
+   }
+  },
+  {
    "fecha": "2026-12-13",
    "titulo": "Brasil responde con indignación a la decisión de la UE sobre carne de ave y miel y habla de intereses proteccionistas",
    "texto": "Según AFP (13 de diciembre), los ministerios de Agricultura y Relaciones Exteriores de Brasil emitieron una nota conjunta en la que dicen haber recibido con indignación y decepción que los Estados miembros no aprobaran reabrir la importación de carne de ave y miel. Acusan al bloque de anteponer intereses proteccionistas a los criterios técnicos y científicos, y señalan que algunos miembros condicionan la reanudación a concesiones comerciales indebidas, sin dar detalles. Según una nota posterior (agrodigital, 14 de diciembre), la nota conjunta es del 9 de diciembre, cuestiona la transparencia del procedimiento en el comité permanente (SCoPAFF) y su compatibilidad con la OMC y el acuerdo provisional, y dice que el Gobierno evalúa medidas comerciales y de reciprocidad, sin concretarlas. La suspensión sigue; el caso pasa a un comité de apelación y habrá nueva reunión en enero. La carne de vacuno brasileña también sigue suspendida desde septiembre.",
