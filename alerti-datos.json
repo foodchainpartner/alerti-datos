@@ -250,7 +250,32 @@
    }
   }
  ],
- "emp": [],
+ "emp": [
+  {
+   "fecha": "2026-12-15",
+   "titulo": "Argentina: Newsan Food inaugura en Ushuaia una planta de procesamiento de pescados y mariscos con una inversión de USD 1,5 millones",
+   "texto": "Newsan Food inauguró una planta en Ushuaia para procesar mejillones, centollón, calamar y otras especies, con una inversión de USD 1,5 millones en infraestructura industrial y equipamiento. La empresa dice que busca cumplir estándares internacionales de calidad, inocuidad y trazabilidad y que generará empleo formal en la ciudad. La nota no informa capacidad, cantidad de empleos, mercados de exportación ni habilitaciones sanitarias.",
+   "revisar": "Si compras pescados y mariscos de Tierra del Fuego, pregunta a tu proveedor qué habilitación del Senasa tiene la nueva planta antes de calificarla como proveedor.",
+   "markets": [
+    "ar"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "pescados"
+   ],
+   "fuente": [
+    "MDZ",
+    "https://www.mdzol.com/economia/2026/12/15/newsan-invirtio-us15-millones-en-una-planta-de-procesamiento-de-pescados-en-ushuaia-2002356.html"
+   ],
+   "en": {
+    "titulo": "Argentina: Newsan Food opens a fish and seafood processing plant in Ushuaia with a USD 1.5 million investment",
+    "texto": "Newsan Food opened a plant in Ushuaia to process mussels, king crab (centollón), squid and other species, with a USD 1.5 million investment in industrial infrastructure and equipment. The company says it aims to meet international standards for quality, safety and traceability and that it will create formal jobs in the city. The report gives no capacity, number of jobs, export markets or health authorisations.",
+    "revisar": "If you buy fish and seafood from Tierra del Fuego, ask your supplier which Senasa authorisation the new plant holds before qualifying it as a supplier."
+   }
+  }
+ ],
  "ev": [
   {
    "ini": "2027-01-06",
