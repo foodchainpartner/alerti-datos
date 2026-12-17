@@ -1,6 +1,39 @@
 {
- "revisado": "2026-12-15",
+ "revisado": "2026-12-16",
  "reg": [
+  {
+   "fecha": "2026-12-14",
+   "titulo": "UE: el primer informe de seguimiento del acuerdo con el Mercosur no ve efectos negativos graves y las cuotas de carne, aves y miel se usan a distinto ritmo",
+   "texto": "La Comisión Europea publicó hacia el 14 de diciembre su primer informe de seguimiento (SWD(2026)365) sobre importaciones sensibles del Mercosur entre el 1 de mayo y el 26 de octubre de 2026. Concluye que no hay efectos negativos graves para los productores europeos y que ningún Estado miembro ni sector pidió investigar o aplicar salvaguardias. Uso de cuotas al 26 de octubre: vacuno fresco 50,2 %, vacuno congelado 46,9 %, aves deshuesadas 49 %, aves con hueso 22,7 %, etanol 53,5 % y miel 71,5 %. La cuota de arroz (6.666 t) se agotó, sin desviarse de los volúmenes de años previos, y los precios del arroz del Mercosur subieron cerca de 20 %. Las importaciones de limón del Mercosur fueron unas 89.000 t entre enero y agosto, 25 % más que en 2025, sobre todo de Argentina. La Comisión seguirá vigilando y podrá usar salvaguardias si se cumplen las condiciones. El informe debe ir al Parlamento y al Consejo cada seis meses.",
+   "revisar": "Si exportas arroz, miel, aves, carne, etanol o limones del Mercosur a la UE, sigue el uso de las cuotas: una cuota agotada o sobre el 70 % puede cambiar tus tiempos de embarque y tu precio.",
+   "markets": [
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py",
+    "eu",
+    "ue"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes",
+    "miel",
+    "frescos",
+    "cereales"
+   ],
+   "fuente": [
+    "Bichos de Campo (informe de la Comisión Europea)",
+    "https://bichosdecampo.com/era-para-tanto-pese-al-temor-de-los-productores-la-comision-europea-no-detecto-efectos-negativos-graves-en-su-mercado-en-los-primeros-5-meses-de-la-aplicacion-del-acuerdo-con"
+   ],
+   "en": {
+    "titulo": "EU: the first monitoring report on the Mercosur agreement finds no serious negative effects, and beef, poultry and honey quotas are being used at different paces",
+    "texto": "The European Commission published around 14 December its first monitoring report (SWD(2026)365) on sensitive imports from Mercosur between 1 May and 26 October 2026. It concludes there are no serious negative effects on European producers and that no member state or sector asked for an investigation or safeguards. Quota use at 26 October: fresh beef 50.2%, frozen beef 46.9%, deboned poultry 49%, bone-in poultry 22.7%, ethanol 53.5% and honey 71.5%. The rice quota (6,666 t) was used up, without deviating from prior-year volumes, and Mercosur rice prices rose about 20%. Mercosur lemon imports were around 89,000 t from January to August, 25% more than in 2025, mainly from Argentina. The Commission will keep monitoring and may use safeguards if conditions are met. The report must go to Parliament and the Council every six months.",
+    "revisar": "If you export rice, honey, poultry, beef, ethanol or lemons from Mercosur to the EU, track quota use: an exhausted quota or one above 70% can change your shipping timing and price."
+   }
+  },
   {
    "fecha": "2026-12-15",
    "titulo": "Argentina: la ANMAT prohíbe inyectables sin registro vendidos como péptidos, retatrutida y tirzepatida",
@@ -214,31 +247,6 @@
     "titulo": "EU: member states do not approve reopening imports of Brazilian poultry and honey; the suspension continues and another meeting is set for January",
     "texto": "According to AFP (9 December), the European Commission proposed putting Brazil back on the list of countries authorised to export poultry and honey to the EU, but member states did not reach a qualified majority and several, including France, abstained. The suspension began in early September, when Brussels asked for guarantees against the abusive use of antibiotics in livestock. An audit of poultry and honey carried out between 24 August and 4 September gave satisfactory results. Brazilian beef imports have also been suspended since September, with a longer timeline for resuming them. In 2025 Brazil supplied about 29% of the poultry the EU imported and about a quarter of its beef. Brussels plans to appeal the decision and another meeting is planned for January.",
     "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not commit shipments until the January meeting; if you buy in the EU, look for alternative suppliers and ask for guarantees on antibiotic use."
-   }
-  },
-  {
-   "fecha": "2026-12-08",
-   "titulo": "España: alerta de la AESAN por posible vidrio en 25 lotes de pipas, mezclas de frutos secos y cócteles de aperitivo de siete marcas",
-   "texto": "Según Madres Hoy (8 de diciembre), la alerta, comunicada por el sistema SCIRI, afecta a 25 lotes de siete marcas: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour y Medina. Son pipas, mezclas de frutos secos y cócteles de aperitivo en distintos formatos, por la posible presencia de fragmentos de vidrio. La distribución inicial llegó a la mayor parte de España y las autoridades autonómicas comprueban que los lotes se retiren de la venta.",
-   "revisar": "Si compras o envasas frutos secos y semillas para España, pide a tu proveedor el informe de detección de cuerpos extraños y revisa el origen del lote.",
-   "markets": [
-    "es",
-    "eu"
-   ],
-   "topics": [
-    "contaminantes"
-   ],
-   "cats": [
-    "frutos"
-   ],
-   "fuente": [
-    "Madres Hoy",
-    "https://madreshoy.com/la-aesan-alerta-de-posible-vidrio-en-25-lotes-de-frutos-secos-de-siete-marcas-y-pide-no-consumirlos/"
-   ],
-   "en": {
-    "titulo": "Spain: AESAN alert for possible glass in 25 lots of sunflower seeds, nut mixes and aperitif cocktails from seven brands",
-    "texto": "According to Madres Hoy (8 December), the alert, sent through the SCIRI system, covers 25 lots from seven brands: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. They are sunflower seeds, nut mixes and aperitif cocktails in several formats, for possible glass fragments. Initial distribution reached most of Spain and regional authorities are checking that the lots are withdrawn from sale.",
-    "revisar": "If you buy or pack nuts and seeds for Spain, ask your supplier for the foreign-body detection report and check the origin of the lot."
    }
   }
  ],
@@ -849,6 +857,31 @@
  ],
  "archivo": {
   "reg": [
+   {
+    "fecha": "2026-12-08",
+    "titulo": "España: alerta de la AESAN por posible vidrio en 25 lotes de pipas, mezclas de frutos secos y cócteles de aperitivo de siete marcas",
+    "texto": "Según Madres Hoy (8 de diciembre), la alerta, comunicada por el sistema SCIRI, afecta a 25 lotes de siete marcas: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour y Medina. Son pipas, mezclas de frutos secos y cócteles de aperitivo en distintos formatos, por la posible presencia de fragmentos de vidrio. La distribución inicial llegó a la mayor parte de España y las autoridades autonómicas comprueban que los lotes se retiren de la venta.",
+    "revisar": "Si compras o envasas frutos secos y semillas para España, pide a tu proveedor el informe de detección de cuerpos extraños y revisa el origen del lote.",
+    "markets": [
+     "es",
+     "eu"
+    ],
+    "topics": [
+     "contaminantes"
+    ],
+    "cats": [
+     "frutos"
+    ],
+    "fuente": [
+     "Madres Hoy",
+     "https://madreshoy.com/la-aesan-alerta-de-posible-vidrio-en-25-lotes-de-frutos-secos-de-siete-marcas-y-pide-no-consumirlos/"
+    ],
+    "en": {
+     "titulo": "Spain: AESAN alert for possible glass in 25 lots of sunflower seeds, nut mixes and aperitif cocktails from seven brands",
+     "texto": "According to Madres Hoy (8 December), the alert, sent through the SCIRI system, covers 25 lots from seven brands: Auchan, El Corte Inglés, Lidl, Borges, Alipende, Carrefour and Medina. They are sunflower seeds, nut mixes and aperitif cocktails in several formats, for possible glass fragments. Initial distribution reached most of Spain and regional authorities are checking that the lots are withdrawn from sale.",
+     "revisar": "If you buy or pack nuts and seeds for Spain, ask your supplier for the foreign-body detection report and check the origin of the lot."
+    }
+   },
    {
     "fecha": "2026-12-07",
     "titulo": "Paraguay pide a la UE que sus normas de residuos y producción no frenen el acceso de productos paraguayos y reclama reparto justo de cuotas",
