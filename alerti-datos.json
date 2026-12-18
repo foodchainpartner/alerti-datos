@@ -1,6 +1,62 @@
 {
- "revisado": "2026-12-16",
+ "revisado": "2026-12-18",
  "reg": [
+  {
+   "fecha": "2026-12-17",
+   "titulo": "UE-Mercosur: el ICEX estima un ahorro de 4.000 millones de euros al año en aranceles para empresas europeas, 500 millones para las españolas",
+   "texto": "Según un análisis del ICEX recogido por Europa Press, el acuerdo con el Mercosur ahorraría a las empresas de la UE unos 4.000 millones de euros al año en aranceles, de los cuales unos 500 millones corresponderían a empresas españolas (12,5 % del total). Los aranceles industriales del Mercosur, cerca del 11 %, bajarían hasta cerca del 1 %. En agroalimentación, el aceite de oliva paga hoy 9 % en Brasil, Uruguay y Paraguay y 31,5 % en Argentina, con eliminación gradual en hasta 15 años; el vino y las bebidas espirituosas, hoy con aranceles de 20 % a 35 %, también verían reducida su carga. El acuerdo se aplica de forma provisional desde el 1 de mayo de 2026.",
+   "revisar": "Si exportas aceite de oliva, vino o bebidas espirituosas de la UE al Mercosur, pide a tu importador el calendario de reducción arancelaria de tu partida y comprueba el certificado de origen que exige el acuerdo.",
+   "markets": [
+    "es",
+    "eu",
+    "ue",
+    "mercosur",
+    "ar",
+    "br",
+    "uy",
+    "py"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "aceites",
+    "alcohol"
+   ],
+   "fuente": [
+    "Infobae (Europa Press, ICEX)",
+    "https://infobae.com/espana/2026/12/17/de-los-4000-millones-que-ahorrara-la-ue-con-el-acuerdo-de-mercosur-500-millones-seran-para-las-empresas-espanolas"
+   ],
+   "en": {
+    "titulo": "EU-Mercosur: ICEX estimates annual tariff savings of EUR 4 billion for European companies, EUR 500 million for Spanish ones",
+    "texto": "According to an ICEX analysis reported by Europa Press, the Mercosur agreement would save EU companies about EUR 4 billion a year in tariffs, of which about EUR 500 million would go to Spanish companies (12.5% of the total). Mercosur industrial tariffs, near 11%, would fall to about 1%. In food, olive oil currently pays 9% in Brazil, Uruguay and Paraguay and 31.5% in Argentina, with phase-out over up to 15 years; wine and spirits, now at tariffs of 20% to 35%, would also see a lower burden. The agreement has applied provisionally since 1 May 2026.",
+    "revisar": "If you export olive oil, wine or spirits from the EU to Mercosur, ask your importer for the tariff reduction schedule for your tariff line and check the certificate of origin the agreement requires."
+   }
+  },
+  {
+   "fecha": "2026-12-15",
+   "titulo": "Argentina: la ANMAT prohíbe inyectables sin registro vendidos como péptidos, retatrutida y tirzepatida",
+   "texto": "La Disposición 7873/2026, publicada hoy en el Boletín Oficial, prohíbe en todo el país el uso, la venta, la publicidad y la distribución de inyectables ofrecidos como péptidos, retatrutida o tirzepatida sin autorización sanitaria o de fabricantes e importadores no autorizados, incluidas plataformas de comercio electrónico y cuentas en redes. Nombra retatrutida, tirzepatida, tesamorelina, TB500 y GHK-Cu, y las marcas AP Labs, NEO 7 y Primepeptides. No prohíbe toda la tirzepatide: Mounjaro KwikPen está registrado y solo se vende en farmacias con receta. La ANMAT dice no tener información fiable sobre origen, composición ni condiciones de fabricación, y que el contenido puede no coincidir con la etiqueta o estar contaminado.",
+   "revisar": "Si vendes o distribuyes productos para bajar de peso o control de apetito en Argentina, verifica que cada uno tenga registro sanitario y vendedor identificado, también en tiendas en línea y redes.",
+   "markets": [
+    "ar"
+   ],
+   "topics": [
+    "fraude"
+   ],
+   "cats": [
+    "farmacia"
+   ],
+   "fuente": [
+    "Diario Huarpe",
+    "https://www.diariohuarpe.com/nota/anmat-prohibio-peptidos-retatrutida-y-tirzepatida-sin-registro-sanitario-20261215084000"
+   ],
+   "en": {
+    "titulo": "Argentina: ANMAT bans unregistered injectables sold as peptides, retatrutide and tirzepatide",
+    "texto": "Disposition 7873/2026, published today in the Official Gazette, bans nationwide the use, sale, advertising and distribution of injectables offered as peptides, retatrutide or tirzepatide without health authorisation or from unauthorised manufacturers and importers, including e-commerce platforms and social media accounts. It names retatrutide, tirzepatide, tesamorelin, TB500 and GHK-Cu, and the brands AP Labs, NEO 7 and Primepeptides. It does not ban all tirzepatide: Mounjaro KwikPen is registered and sold only in pharmacies with a prescription. ANMAT says it has no reliable information on origin, composition or manufacturing conditions, and that contents may not match the label or may be contaminated.",
+    "revisar": "If you sell or distribute weight-loss or appetite-control products in Argentina, check that each has health registration and an identified seller, including online shops and social media."
+   }
+  },
   {
    "fecha": "2026-12-14",
    "titulo": "UE: el primer informe de seguimiento del acuerdo con el Mercosur no ve efectos negativos graves y las cuotas de carne, aves y miel se usan a distinto ritmo",
@@ -35,30 +91,6 @@
    }
   },
   {
-   "fecha": "2026-12-15",
-   "titulo": "Argentina: la ANMAT prohíbe inyectables sin registro vendidos como péptidos, retatrutida y tirzepatida",
-   "texto": "La Disposición 7873/2026, publicada hoy en el Boletín Oficial, prohíbe en todo el país el uso, la venta, la publicidad y la distribución de inyectables ofrecidos como péptidos, retatrutida o tirzepatida sin autorización sanitaria o de fabricantes e importadores no autorizados, incluidas plataformas de comercio electrónico y cuentas en redes. Nombra retatrutida, tirzepatida, tesamorelina, TB500 y GHK-Cu, y las marcas AP Labs, NEO 7 y Primepeptides. No prohíbe toda la tirzepatide: Mounjaro KwikPen está registrado y solo se vende en farmacias con receta. La ANMAT dice no tener información fiable sobre origen, composición ni condiciones de fabricación, y que el contenido puede no coincidir con la etiqueta o estar contaminado.",
-   "revisar": "Si vendes o distribuyes productos para bajar de peso o control de apetito en Argentina, verifica que cada uno tenga registro sanitario y vendedor identificado, también en tiendas en línea y redes.",
-   "markets": [
-    "ar"
-   ],
-   "topics": [
-    "fraude"
-   ],
-   "cats": [
-    "farmacia"
-   ],
-   "fuente": [
-    "Diario Huarpe",
-    "https://www.diariohuarpe.com/nota/anmat-prohibio-peptidos-retatrutida-y-tirzepatida-sin-registro-sanitario-20261215084000"
-   ],
-   "en": {
-    "titulo": "Argentina: ANMAT bans unregistered injectables sold as peptides, retatrutide and tirzepatide",
-    "texto": "Disposition 7873/2026, published today in the Official Gazette, bans nationwide the use, sale, advertising and distribution of injectables offered as peptides, retatrutide or tirzepatide without health authorisation or from unauthorised manufacturers and importers, including e-commerce platforms and social media accounts. It names retatrutide, tirzepatide, tesamorelin, TB500 and GHK-Cu, and the brands AP Labs, NEO 7 and Primepeptides. It does not ban all tirzepatide: Mounjaro KwikPen is registered and sold only in pharmacies with a prescription. ANMAT says it has no reliable information on origin, composition or manufacturing conditions, and that contents may not match the label or may be contaminated.",
-    "revisar": "If you sell or distribute weight-loss or appetite-control products in Argentina, check that each has health registration and an identified seller, including online shops and social media."
-   }
-  },
-  {
    "fecha": "2026-12-13",
    "titulo": "Brasil responde con indignación a la decisión de la UE sobre carne de ave y miel y habla de intereses proteccionistas",
    "texto": "Según AFP (13 de diciembre), los ministerios de Agricultura y Relaciones Exteriores de Brasil emitieron una nota conjunta en la que dicen haber recibido con indignación y decepción que los Estados miembros no aprobaran reabrir la importación de carne de ave y miel. Acusan al bloque de anteponer intereses proteccionistas a los criterios técnicos y científicos, y señalan que algunos miembros condicionan la reanudación a concesiones comerciales indebidas, sin dar detalles. Según una nota posterior (agrodigital, 14 de diciembre), la nota conjunta es del 9 de diciembre, cuestiona la transparencia del procedimiento en el comité permanente (SCoPAFF) y su compatibilidad con la OMC y el acuerdo provisional, y dice que el Gobierno evalúa medidas comerciales y de reciprocidad, sin concretarlas. La suspensión sigue; el caso pasa a un comité de apelación y habrá nueva reunión en enero. La carne de vacuno brasileña también sigue suspendida desde septiembre.",
@@ -88,6 +120,31 @@
   },
   {
    "fecha": "2026-12-11",
+   "titulo": "EE. UU.: el USDA reabrirá el puerto de Del Rio al ganado vivo mexicano el 25 de enero de 2027, mientras el gusano barrenador sigue en aumento",
+   "texto": "El USDA anunció el 11 de diciembre que el puerto de Del Rio, Texas, reabrirá a la entrada de ganado vivo mexicano el 25 de enero de 2027, con el mismo proceso y protocolos de otros puertos terrestres. Ya habían reabierto los de Nuevo México y Arizona. Estados Unidos suspendió estas importaciones a fines de 2024 por el gusano barrenador. Hay unos 240 casos confirmados en Texas, Arizona y Nuevo México desde junio, y los casos se triplicaron en noviembre frente a octubre; el USDA dice que no detendrá los envíos. México enviaba más de un millón de cabezas al año.",
+   "revisar": "Si compras o vendes carne bovina entre México y EE. UU., considera que la oferta de ganado de engorda puede recuperarse desde fines de enero y que un nuevo cierre depende de la evolución del gusano barrenador.",
+   "markets": [
+    "us",
+    "mx"
+   ],
+   "topics": [
+    "cambios"
+   ],
+   "cats": [
+    "carnes"
+   ],
+   "fuente": [
+    "Insurance Journal (AP)",
+    "https://www.insurancejournal.com/news/southcentral/2026/12/14/895745.htm"
+   ],
+   "en": {
+    "titulo": "US: USDA to reopen the Del Rio port to Mexican live cattle on 25 January 2027 while screwworm keeps rising",
+    "texto": "USDA announced on 11 December that the Del Rio, Texas port will reopen to Mexican live cattle on 25 January 2027, with the same process and protocols as other land ports. The New Mexico and Arizona ports had already reopened. The US suspended these imports in late 2024 because of screwworm. There are about 240 confirmed cases in Texas, Arizona and New Mexico since June, and cases tripled in November compared with October; USDA says it will not stop shipments. Mexico used to send more than a million head a year.",
+    "revisar": "If you buy or sell beef between Mexico and the US, note that feeder cattle supply may recover from late January and that a new closure depends on how screwworm evolves."
+   }
+  },
+  {
+   "fecha": "2026-12-11",
    "titulo": "Mercosur cierra el semestre con 148 normas aprobadas y dice que falta definir cómo se administran las cuotas con la UE",
    "texto": "Según Europa Press (11 de diciembre), el Mercosur aprobó 148 normas en el segundo semestre bajo la presidencia pro tempore de Uruguay. Sobre el acuerdo con la UE, los presidentes reconocen trabajos pendientes, sobre todo en la administración de los contingentes arancelarios, y expresan preocupación por ciertas medidas comerciales restrictivas europeas. El acuerdo con la AELC (Islandia, Liechtenstein, Noruega y Suiza) ya rige para Brasil y Uruguay, y el de Singapur para Brasil, Paraguay y Uruguay; Argentina lo aplicará desde el 1 de enero de 2027.",
    "revisar": "Si exportas desde Mercosur a Suiza, Noruega o Singapur, pregunta a tu agente de aduanas si ya puedes pedir la preferencia arancelaria desde tu país.",
@@ -110,143 +167,6 @@
     "titulo": "Mercosur closes the semester with 148 norms approved and says how quotas with the EU will be administered is still undefined",
     "texto": "According to Europa Press (11 December), Mercosur approved 148 norms in the second half under Uruguay's pro tempore presidency. On the EU agreement, the presidents acknowledge pending work, mainly on the administration of tariff quotas, and voice concern about certain restrictive European trade measures. The agreement with EFTA (Iceland, Liechtenstein, Norway and Switzerland) already applies to Brazil and Uruguay, and the Singapore one to Brazil, Paraguay and Uruguay; Argentina will apply it from 1 January 2027.",
     "revisar": "If you export from Mercosur to Switzerland, Norway or Singapore, ask your customs agent whether you can already claim the tariff preference from your country."
-   }
-  },
-  {
-   "fecha": "2026-12-10",
-   "titulo": "Argentina: la ANMAT prohíbe en todo el país tres quemadores de grasa y fórmulas similares sin registro ni elaborador identificado",
-   "texto": "La Disposición 7778/2026, publicada en el Boletín Oficial el 10 de diciembre, prohíbe la comercialización, el uso y la distribución de Quemador Natural, Quemador de Grasa y Quemador Gym, que se vendían por Instagram, Facebook, WhatsApp y MercadoLibre. El alcance incluye otros quemadores de grasa o fórmulas similares que no tengan lote, vencimiento, registro sanitario o identificación del elaborador. La ANMAT actuó tras recibir denuncias: los envases prometían bajar de peso, acelerar el metabolismo o reducir la ansiedad sin datos que permitan verificar seguridad, eficacia o calidad.",
-   "revisar": "Si vendes suplementos para bajar de peso en Argentina, revisa que todos tus productos y publicaciones muestren registro, lote, vencimiento y elaborador, también en venta por redes y marketplaces.",
-   "markets": [
-    "ar"
-   ],
-   "topics": [
-    "fraude",
-    "etiquetado"
-   ],
-   "cats": [
-    "suplementos"
-   ],
-   "fuente": [
-    "El Cronista",
-    "https://cronista.com/informacion-gral/por-la-disposicion-77782026-queda-prohibida-la-comercializacion-de-formulas-que-prometen-adelgazar-acelerar-el-metabolismo-y-reducir-la-ansiedad"
-   ],
-   "en": {
-    "titulo": "Argentina: ANMAT bans three fat burners nationwide, and similar formulas without registration or an identified manufacturer",
-    "texto": "Disposition 7778/2026, published in the Official Gazette on 10 December, bans the sale, use and distribution of Quemador Natural, Quemador de Grasa and Quemador Gym, which were sold through Instagram, Facebook, WhatsApp and MercadoLibre. The scope includes other fat burners or similar formulas that lack a batch number, expiry date, health registration or manufacturer identification. ANMAT acted after receiving complaints: the packs promised weight loss, a faster metabolism or reduced anxiety with no data to verify safety, efficacy or quality.",
-    "revisar": "If you sell weight-loss supplements in Argentina, check that all your products and listings show registration, batch, expiry and manufacturer, including sales through social media and marketplaces."
-   }
-  },
-  {
-   "fecha": "2026-12-10",
-   "titulo": "UE: un alto cargo europeo dice que hay voluntad de acelerar el acuerdo con el Mercosur, pero la suspensión de carne de Brasil sigue y la de pollo y miel se evalúa",
-   "texto": "Delphine Pronk, directora general de Relaciones Exteriores de la UE para las Américas, dijo a Estadão durante su visita a Brasil que existe voluntad política para acelerar la aplicación del acuerdo. Según sus datos, las exportaciones brasileñas a Europa crecieron más de 30 % desde el 1 de mayo de 2026 y las europeas a Brasil, 4 %. La carne de Brasil sigue suspendida desde septiembre porque el país salió de la lista de países habilitados por la norma europea sobre antimicrobianos; las conversaciones continúan y la UE dice estar dispuesta a escuchar propuestas brasileñas. La posible reapertura de pollo y miel se evalúa técnicamente y no adelantó una decisión. No confirmó si el Parlamento Europeo podrá ratificar el acuerdo en mayo de 2027.",
-   "revisar": "Si exportas carne, pollo o miel de Brasil a la UE, mantén los embarques en pausa y sigue las decisiones de enero; si exportas otros productos del Mercosur, el acuerdo sigue aplicándose de forma provisional desde el 1 de mayo.",
-   "markets": [
-    "br",
-    "mercosur",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes",
-    "miel"
-   ],
-   "fuente": [
-    "Prensa Mercosur (basado en Estadão)",
-    "https://prensamercosur.org/2026/12/10/mercosur-la-union-europea-defiende-acelerar-el-acuerdo-comercial-pero-reconoce-que-las-restricciones-a-productos-brasilenos-siguen-sin-resolverse/"
-   ],
-   "en": {
-    "titulo": "EU: a senior official says there is political will to speed up the Mercosur agreement, but the Brazilian meat suspension continues and poultry and honey are under review",
-    "texto": "Delphine Pronk, the EU Director-General for External Relations for the Americas, told Estadão during her visit to Brazil that there is political will to speed up application of the agreement. By her figures, Brazilian exports to Europe grew more than 30% since 1 May 2026 and European exports to Brazil, 4%. Brazilian meat has been suspended since September because the country left the list of countries enabled under the EU antimicrobials rule; talks continue and the EU says it is willing to hear Brazilian proposals. A possible reopening for poultry and honey is under technical review and she did not anticipate a decision. She did not confirm whether the European Parliament can ratify the agreement in May 2027.",
-    "revisar": "If you export Brazilian meat, poultry or honey to the EU, keep shipments on hold and follow the January decisions; for other Mercosur products, the agreement keeps applying provisionally since 1 May."
-   }
-  },
-  {
-   "fecha": "2026-12-10",
-   "titulo": "Perú aprueba su primera norma técnica de calidad y rotulado para alimentos balanceados de perros y gatos (NTP 108.001:2026)",
-   "texto": "Inacal aprobó la NTP 108.001:2026 con requisitos generales y de rotulado para alimentos balanceados completos de perros y gatos. Pide envases sellados de primer uso con rótulos legibles en español, ingredientes de mayor a menor peso con la especie en los de origen animal, mínimos de proteína y grasa cruda y máximos de fibra y humedad, indicación de alimento completo respaldado por perfiles AAFCO o FEDIAF y de la etapa de vida, lote, vencimiento, planta, país de origen y registro de Senasa. La publicidad no debe inducir a error. La nota no informa fecha de entrada en vigor ni plazo de adecuación.",
-   "revisar": "Si exportas alimento para mascotas a Perú, compara tus rótulos con la norma y pregunta a tu importador si la usa como referencia para el registro en Senasa.",
-   "markets": [
-    "pe"
-   ],
-   "topics": [
-    "etiquetado"
-   ],
-   "cats": [
-    "animal"
-   ],
-   "fuente": [
-    "Infobae",
-    "https://www.infobae.com/peru/2026/12/10/aprueban-etiquetado-para-alimentos-balanceados-completos-destinados-a-perros-y-gatos-en-peru-en-que-consiste/"
-   ],
-   "en": {
-    "titulo": "Peru approves its first technical standard on quality and labelling for complete dog and cat food (NTP 108.001:2026)",
-    "texto": "Inacal approved NTP 108.001:2026 with general and labelling requirements for complete dog and cat food. It requires sealed first-use packs with legible Spanish labels, ingredients in descending weight order with the species named for animal-origin ones, minimum crude protein and fat and maximum fibre and moisture, a statement of complete food backed by AAFCO or FEDIAF profiles and the life stage, batch, expiry, plant, country of origin and Senasa registration. Advertising must not mislead. The report gives no entry-into-force date or adaptation period.",
-    "revisar": "If you export pet food to Peru, compare your labels with the standard and ask your importer whether Senasa uses it as a reference for registration."
-   }
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "UE: el Reglamento 2026/2695 fija límites máximos de hidrocarburos aromáticos de aceites minerales (MOAH) en alimentos desde el 1 de enero de 2027",
-   "texto": "El Reglamento (UE) 2026/2695 de la Comisión, de 8 de diciembre de 2026, modifica el Reglamento 2023/915 y fija límites máximos de MOAH. Se aplica desde el 1 de enero de 2027 y escalona algunos límites hasta 2030. Ejemplos citados: 0,5 mg/kg en legumbres, granos de cereales y leche; 2 mg/kg en semillas oleaginosas y frutos de cáscara; 4 mg/kg en aceites de oliva desde el 1 de marzo de 2027 y 2 mg/kg desde el 1 de enero de 2028; 6 mg/kg en aceites de cacahuete, sésamo y coco en 2027, 4 en 2028 y 2 en 2030. Los límites varían según el alimento. La prensa cita también aceites y grasas, cacao, especias, algunos tés e infusiones, alimentos infantiles y suplementos. Los alimentos comercializados legalmente antes de la fecha de cada límite pueden seguir en el mercado hasta su fecha de consumo preferente o de caducidad. No se fijan límites para MOSH.",
-   "revisar": "Si vendes a la UE aceites, frutos secos, cereales, legumbres, lácteos u otros alimentos del reglamento, pide a tu laboratorio un análisis de MOAH y revisa envases, tintas y lubricantes de planta como posibles fuentes antes del 1 de enero.",
-   "markets": [
-    "eu",
-    "ue",
-    "es"
-   ],
-   "topics": [
-    "contaminantes",
-    "limites"
-   ],
-   "cats": [
-    "aceites",
-    "frutos",
-    "cereales",
-    "lacteos",
-    "especias",
-    "cacaocafe"
-   ],
-   "fuente": [
-    "Empresa Exterior (confirmado en Valencia News)",
-    "https://empresaexterior.com/la-union-europea-fija-limites-vinculantes-a-los-hidrocarburos-moah-en-alimentos-a-partir-de-enero-de-2027/"
-   ],
-   "en": {
-    "titulo": "EU: Regulation 2026/2695 sets maximum levels of mineral oil aromatic hydrocarbons (MOAH) in food from 1 January 2027",
-    "texto": "Commission Regulation (EU) 2026/2695 of 8 December 2026 amends Regulation 2023/915 and sets maximum levels for MOAH. It applies from 1 January 2027 and phases in some limits up to 2030. Examples reported: 0.5 mg/kg in pulses, cereal grains and milk; 2 mg/kg in oilseeds and nuts; 4 mg/kg in olive oils from 1 March 2027 and 2 mg/kg from 1 January 2028; 6 mg/kg in peanut, sesame and coconut oils in 2027, 4 in 2028 and 2 in 2030. Limits vary by food. The press also lists oils and fats, cocoa, spices, some teas and infusions, infant foods and supplements. Food legally placed on the market before each limit's date may stay on the market until its best-before or use-by date. No limits are set for MOSH.",
-    "revisar": "If you sell oils, nuts, cereals, pulses, dairy or other foods covered by the regulation to the EU, ask your laboratory for a MOAH analysis and review packaging, inks and plant lubricants as possible sources before 1 January."
-   }
-  },
-  {
-   "fecha": "2026-12-09",
-   "titulo": "UE: los Estados miembros no aprueban reabrir la importación de carne de ave y miel de Brasil; la suspensión sigue y hay nueva reunión en enero",
-   "texto": "Según AFP (9 de diciembre), la Comisión Europea propuso volver a incluir a Brasil en la lista de países autorizados a exportar carne de ave y miel a la UE, pero los Estados miembros no alcanzaron la mayoría cualificada y varios, entre ellos Francia, se abstuvieron. La suspensión comenzó a principios de septiembre, cuando Bruselas pidió garantías contra el uso abusivo de antibióticos en la ganadería. Una auditoría de carne de ave y miel hecha entre el 24 de agosto y el 4 de septiembre dio resultados satisfactorios. Las importaciones de carne de vacuno brasileña también están suspendidas desde septiembre, con un plazo más largo para reanudarlas. En 2025 Brasil aportó cerca de 29 % de la carne de ave importada por la UE y cerca de una cuarta parte de la de vacuno. Bruselas planea recurrir la decisión y hay una nueva reunión prevista para enero.",
-   "revisar": "Si exportas carne de ave, miel o carne de vacuno de Brasil a la UE, no comprometas embarques hasta la reunión de enero; si compras en la UE, busca proveedores alternativos y pide garantías sobre el uso de antibióticos.",
-   "markets": [
-    "br",
-    "mercosur",
-    "eu",
-    "ue"
-   ],
-   "topics": [
-    "cambios"
-   ],
-   "cats": [
-    "carnes",
-    "miel"
-   ],
-   "fuente": [
-    "AFP vía Yahoo Noticias",
-    "https://es-us.noticias.yahoo.com/ue-mantiene-suspensi%C3%B3n-importaci%C3%B3n-carne-132849580.html"
-   ],
-   "en": {
-    "titulo": "EU: member states do not approve reopening imports of Brazilian poultry and honey; the suspension continues and another meeting is set for January",
-    "texto": "According to AFP (9 December), the European Commission proposed putting Brazil back on the list of countries authorised to export poultry and honey to the EU, but member states did not reach a qualified majority and several, including France, abstained. The suspension began in early September, when Brussels asked for guarantees against the abusive use of antibiotics in livestock. An audit of poultry and honey carried out between 24 August and 4 September gave satisfactory results. Brazilian beef imports have also been suspended since September, with a longer timeline for resuming them. In 2025 Brazil supplied about 29% of the poultry the EU imported and about a quarter of its beef. Brussels plans to appeal the decision and another meeting is planned for January.",
-    "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not commit shipments until the January meeting; if you buy in the EU, look for alternative suppliers and ask for guarantees on antibiotic use."
    }
   }
  ],
@@ -411,6 +331,57 @@
    "texto": "Feria internacional de frutas y hortalizas frescas, con exportadores de Latinoamérica y compradores europeos. Es una de las citas del año para reunirse con importadores de la UE.",
    "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
    "fuente": "Serviscomplet (calendario de ferias 2027)"
+  },
+  {
+   "ini": "2027-02-15",
+   "fin": "2027-02-17",
+   "nombre": "Wine Paris y Be Spirits 2027",
+   "lugar": "París, Francia",
+   "markets": [
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "alcohol"
+   ],
+   "texto": "Feria de vinos y destilados de Vinexposium.",
+   "url": "https://wineparis.com/newfront",
+   "fuente": "Vinexposium",
+   "en": {
+    "nombre": "Wine Paris and Be Spirits 2027",
+    "lugar": "Paris, France",
+    "texto": "Vinexposium wine and spirits fair."
+   }
+  },
+  {
+   "ini": "2027-02-16",
+   "fin": "2027-02-18",
+   "nombre": "Anuga Select Ibérica 2027",
+   "lugar": "Madrid, España (IFEMA)",
+   "markets": [
+    "es"
+   ],
+   "tipo": "sector",
+   "cats": [],
+   "texto": "Primera edición española de Anuga, para el sector de alimentación y bebidas. Se celebra junto con Nutraceuticals Europe (17 y 18 de febrero).",
+   "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
+   "fuente": "Serviscomplet (calendario de ferias 2027)"
+  },
+  {
+   "ini": "2027-02-16",
+   "fin": "2027-02-19",
+   "nombre": "BIOFACH 2027",
+   "lugar": "Núremberg, Alemania",
+   "markets": [
+    "ue"
+   ],
+   "tipo": "sector",
+   "cats": [
+    "organicos"
+   ],
+   "texto": "Feria mundial de alimentos orgánicos. Útil para exportadores a la Unión Europea que necesitan certificación orgánica.",
+   "url": "https://www.biofach.de/en",
+   "fuente": "BIOFACH"
   }
  ],
  "plazos": [
@@ -487,6 +458,27 @@
     "tema": "Labelling",
     "pub": "4 Dec 2026",
     "tit": "US: deadline to comment on the proposed definition of ultra-processed food (docket FDA-2025-N-1793)"
+   }
+  },
+  {
+   "f": "2027-01-08",
+   "lbl": "8 ene 2027",
+   "m": [
+    "us"
+   ],
+   "tema": "Cambios",
+   "cats": [],
+   "tit": "EE. UU.: nueva fecha límite para comentar la propuesta de la FDA de notificación obligatoria de sustancias GRAS (prórroga de 30 días)",
+   "fu": [
+    "DLA Piper (resumen semanal)",
+    "https://www.dlapiper.com/en/insights/publications/food-and-beverage-news-and-trends/2026/food-and-beverage-news-and-trends-december-18-2026"
+   ],
+   "pub": "9 dic 2026",
+   "en": {
+    "lbl": "8 Jan 2027",
+    "tema": "Changes",
+    "pub": "9 Dec 2026",
+    "tit": "US: new deadline to comment on FDA's proposal for mandatory notification of GRAS substances (30-day extension)"
    }
   },
   {
@@ -602,57 +594,6 @@
   }
  ],
  "ev_futuro": [
-  {
-   "ini": "2027-02-15",
-   "fin": "2027-02-17",
-   "nombre": "Wine Paris y Be Spirits 2027",
-   "lugar": "París, Francia",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "alcohol"
-   ],
-   "texto": "Feria de vinos y destilados de Vinexposium.",
-   "url": "https://wineparis.com/newfront",
-   "fuente": "Vinexposium",
-   "en": {
-    "nombre": "Wine Paris and Be Spirits 2027",
-    "lugar": "Paris, France",
-    "texto": "Vinexposium wine and spirits fair."
-   }
-  },
-  {
-   "ini": "2027-02-16",
-   "fin": "2027-02-18",
-   "nombre": "Anuga Select Ibérica 2027",
-   "lugar": "Madrid, España (IFEMA)",
-   "markets": [
-    "es"
-   ],
-   "tipo": "sector",
-   "cats": [],
-   "texto": "Primera edición española de Anuga, para el sector de alimentación y bebidas. Se celebra junto con Nutraceuticals Europe (17 y 18 de febrero).",
-   "url": "https://www.serviscomplet.com/info-ferias/informacion/ferias-de-alimentacion-2027/",
-   "fuente": "Serviscomplet (calendario de ferias 2027)"
-  },
-  {
-   "ini": "2027-02-16",
-   "fin": "2027-02-19",
-   "nombre": "BIOFACH 2027",
-   "lugar": "Núremberg, Alemania",
-   "markets": [
-    "ue"
-   ],
-   "tipo": "sector",
-   "cats": [
-    "organicos"
-   ],
-   "texto": "Feria mundial de alimentos orgánicos. Útil para exportadores a la Unión Europea que necesitan certificación orgánica.",
-   "url": "https://www.biofach.de/en",
-   "fuente": "BIOFACH"
-  },
   {
    "ini": "2027-02-17",
    "fin": "2027-02-18",
@@ -882,6 +823,143 @@
  ],
  "archivo": {
   "reg": [
+   {
+    "fecha": "2026-12-10",
+    "titulo": "Argentina: la ANMAT prohíbe en todo el país tres quemadores de grasa y fórmulas similares sin registro ni elaborador identificado",
+    "texto": "La Disposición 7778/2026, publicada en el Boletín Oficial el 10 de diciembre, prohíbe la comercialización, el uso y la distribución de Quemador Natural, Quemador de Grasa y Quemador Gym, que se vendían por Instagram, Facebook, WhatsApp y MercadoLibre. El alcance incluye otros quemadores de grasa o fórmulas similares que no tengan lote, vencimiento, registro sanitario o identificación del elaborador. La ANMAT actuó tras recibir denuncias: los envases prometían bajar de peso, acelerar el metabolismo o reducir la ansiedad sin datos que permitan verificar seguridad, eficacia o calidad.",
+    "revisar": "Si vendes suplementos para bajar de peso en Argentina, revisa que todos tus productos y publicaciones muestren registro, lote, vencimiento y elaborador, también en venta por redes y marketplaces.",
+    "markets": [
+     "ar"
+    ],
+    "topics": [
+     "fraude",
+     "etiquetado"
+    ],
+    "cats": [
+     "suplementos"
+    ],
+    "fuente": [
+     "El Cronista",
+     "https://cronista.com/informacion-gral/por-la-disposicion-77782026-queda-prohibida-la-comercializacion-de-formulas-que-prometen-adelgazar-acelerar-el-metabolismo-y-reducir-la-ansiedad"
+    ],
+    "en": {
+     "titulo": "Argentina: ANMAT bans three fat burners nationwide, and similar formulas without registration or an identified manufacturer",
+     "texto": "Disposition 7778/2026, published in the Official Gazette on 10 December, bans the sale, use and distribution of Quemador Natural, Quemador de Grasa and Quemador Gym, which were sold through Instagram, Facebook, WhatsApp and MercadoLibre. The scope includes other fat burners or similar formulas that lack a batch number, expiry date, health registration or manufacturer identification. ANMAT acted after receiving complaints: the packs promised weight loss, a faster metabolism or reduced anxiety with no data to verify safety, efficacy or quality.",
+     "revisar": "If you sell weight-loss supplements in Argentina, check that all your products and listings show registration, batch, expiry and manufacturer, including sales through social media and marketplaces."
+    }
+   },
+   {
+    "fecha": "2026-12-10",
+    "titulo": "UE: un alto cargo europeo dice que hay voluntad de acelerar el acuerdo con el Mercosur, pero la suspensión de carne de Brasil sigue y la de pollo y miel se evalúa",
+    "texto": "Delphine Pronk, directora general de Relaciones Exteriores de la UE para las Américas, dijo a Estadão durante su visita a Brasil que existe voluntad política para acelerar la aplicación del acuerdo. Según sus datos, las exportaciones brasileñas a Europa crecieron más de 30 % desde el 1 de mayo de 2026 y las europeas a Brasil, 4 %. La carne de Brasil sigue suspendida desde septiembre porque el país salió de la lista de países habilitados por la norma europea sobre antimicrobianos; las conversaciones continúan y la UE dice estar dispuesta a escuchar propuestas brasileñas. La posible reapertura de pollo y miel se evalúa técnicamente y no adelantó una decisión. No confirmó si el Parlamento Europeo podrá ratificar el acuerdo en mayo de 2027.",
+    "revisar": "Si exportas carne, pollo o miel de Brasil a la UE, mantén los embarques en pausa y sigue las decisiones de enero; si exportas otros productos del Mercosur, el acuerdo sigue aplicándose de forma provisional desde el 1 de mayo.",
+    "markets": [
+     "br",
+     "mercosur",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "miel"
+    ],
+    "fuente": [
+     "Prensa Mercosur (basado en Estadão)",
+     "https://prensamercosur.org/2026/12/10/mercosur-la-union-europea-defiende-acelerar-el-acuerdo-comercial-pero-reconoce-que-las-restricciones-a-productos-brasilenos-siguen-sin-resolverse/"
+    ],
+    "en": {
+     "titulo": "EU: a senior official says there is political will to speed up the Mercosur agreement, but the Brazilian meat suspension continues and poultry and honey are under review",
+     "texto": "Delphine Pronk, the EU Director-General for External Relations for the Americas, told Estadão during her visit to Brazil that there is political will to speed up application of the agreement. By her figures, Brazilian exports to Europe grew more than 30% since 1 May 2026 and European exports to Brazil, 4%. Brazilian meat has been suspended since September because the country left the list of countries enabled under the EU antimicrobials rule; talks continue and the EU says it is willing to hear Brazilian proposals. A possible reopening for poultry and honey is under technical review and she did not anticipate a decision. She did not confirm whether the European Parliament can ratify the agreement in May 2027.",
+     "revisar": "If you export Brazilian meat, poultry or honey to the EU, keep shipments on hold and follow the January decisions; for other Mercosur products, the agreement keeps applying provisionally since 1 May."
+    }
+   },
+   {
+    "fecha": "2026-12-10",
+    "titulo": "Perú aprueba su primera norma técnica de calidad y rotulado para alimentos balanceados de perros y gatos (NTP 108.001:2026)",
+    "texto": "Inacal aprobó la NTP 108.001:2026 con requisitos generales y de rotulado para alimentos balanceados completos de perros y gatos. Pide envases sellados de primer uso con rótulos legibles en español, ingredientes de mayor a menor peso con la especie en los de origen animal, mínimos de proteína y grasa cruda y máximos de fibra y humedad, indicación de alimento completo respaldado por perfiles AAFCO o FEDIAF y de la etapa de vida, lote, vencimiento, planta, país de origen y registro de Senasa. La publicidad no debe inducir a error. La nota no informa fecha de entrada en vigor ni plazo de adecuación.",
+    "revisar": "Si exportas alimento para mascotas a Perú, compara tus rótulos con la norma y pregunta a tu importador si la usa como referencia para el registro en Senasa.",
+    "markets": [
+     "pe"
+    ],
+    "topics": [
+     "etiquetado"
+    ],
+    "cats": [
+     "animal"
+    ],
+    "fuente": [
+     "Infobae",
+     "https://www.infobae.com/peru/2026/12/10/aprueban-etiquetado-para-alimentos-balanceados-completos-destinados-a-perros-y-gatos-en-peru-en-que-consiste/"
+    ],
+    "en": {
+     "titulo": "Peru approves its first technical standard on quality and labelling for complete dog and cat food (NTP 108.001:2026)",
+     "texto": "Inacal approved NTP 108.001:2026 with general and labelling requirements for complete dog and cat food. It requires sealed first-use packs with legible Spanish labels, ingredients in descending weight order with the species named for animal-origin ones, minimum crude protein and fat and maximum fibre and moisture, a statement of complete food backed by AAFCO or FEDIAF profiles and the life stage, batch, expiry, plant, country of origin and Senasa registration. Advertising must not mislead. The report gives no entry-into-force date or adaptation period.",
+     "revisar": "If you export pet food to Peru, compare your labels with the standard and ask your importer whether Senasa uses it as a reference for registration."
+    }
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "UE: el Reglamento 2026/2695 fija límites máximos de hidrocarburos aromáticos de aceites minerales (MOAH) en alimentos desde el 1 de enero de 2027",
+    "texto": "El Reglamento (UE) 2026/2695 de la Comisión, de 8 de diciembre de 2026, modifica el Reglamento 2023/915 y fija límites máximos de MOAH. Se aplica desde el 1 de enero de 2027 y escalona algunos límites hasta 2030. Ejemplos citados: 0,5 mg/kg en legumbres, granos de cereales y leche; 2 mg/kg en semillas oleaginosas y frutos de cáscara; 4 mg/kg en aceites de oliva desde el 1 de marzo de 2027 y 2 mg/kg desde el 1 de enero de 2028; 6 mg/kg en aceites de cacahuete, sésamo y coco en 2027, 4 en 2028 y 2 en 2030. Los límites varían según el alimento. La prensa cita también aceites y grasas, cacao, especias, algunos tés e infusiones, alimentos infantiles y suplementos. Los alimentos comercializados legalmente antes de la fecha de cada límite pueden seguir en el mercado hasta su fecha de consumo preferente o de caducidad. No se fijan límites para MOSH.",
+    "revisar": "Si vendes a la UE aceites, frutos secos, cereales, legumbres, lácteos u otros alimentos del reglamento, pide a tu laboratorio un análisis de MOAH y revisa envases, tintas y lubricantes de planta como posibles fuentes antes del 1 de enero.",
+    "markets": [
+     "eu",
+     "ue",
+     "es"
+    ],
+    "topics": [
+     "contaminantes",
+     "limites"
+    ],
+    "cats": [
+     "aceites",
+     "frutos",
+     "cereales",
+     "lacteos",
+     "especias",
+     "cacaocafe"
+    ],
+    "fuente": [
+     "Empresa Exterior (confirmado en Valencia News)",
+     "https://empresaexterior.com/la-union-europea-fija-limites-vinculantes-a-los-hidrocarburos-moah-en-alimentos-a-partir-de-enero-de-2027/"
+    ],
+    "en": {
+     "titulo": "EU: Regulation 2026/2695 sets maximum levels of mineral oil aromatic hydrocarbons (MOAH) in food from 1 January 2027",
+     "texto": "Commission Regulation (EU) 2026/2695 of 8 December 2026 amends Regulation 2023/915 and sets maximum levels for MOAH. It applies from 1 January 2027 and phases in some limits up to 2030. Examples reported: 0.5 mg/kg in pulses, cereal grains and milk; 2 mg/kg in oilseeds and nuts; 4 mg/kg in olive oils from 1 March 2027 and 2 mg/kg from 1 January 2028; 6 mg/kg in peanut, sesame and coconut oils in 2027, 4 in 2028 and 2 in 2030. Limits vary by food. The press also lists oils and fats, cocoa, spices, some teas and infusions, infant foods and supplements. Food legally placed on the market before each limit's date may stay on the market until its best-before or use-by date. No limits are set for MOSH.",
+     "revisar": "If you sell oils, nuts, cereals, pulses, dairy or other foods covered by the regulation to the EU, ask your laboratory for a MOAH analysis and review packaging, inks and plant lubricants as possible sources before 1 January."
+    }
+   },
+   {
+    "fecha": "2026-12-09",
+    "titulo": "UE: los Estados miembros no aprueban reabrir la importación de carne de ave y miel de Brasil; la suspensión sigue y hay nueva reunión en enero",
+    "texto": "Según AFP (9 de diciembre), la Comisión Europea propuso volver a incluir a Brasil en la lista de países autorizados a exportar carne de ave y miel a la UE, pero los Estados miembros no alcanzaron la mayoría cualificada y varios, entre ellos Francia, se abstuvieron. La suspensión comenzó a principios de septiembre, cuando Bruselas pidió garantías contra el uso abusivo de antibióticos en la ganadería. Una auditoría de carne de ave y miel hecha entre el 24 de agosto y el 4 de septiembre dio resultados satisfactorios. Las importaciones de carne de vacuno brasileña también están suspendidas desde septiembre, con un plazo más largo para reanudarlas. En 2025 Brasil aportó cerca de 29 % de la carne de ave importada por la UE y cerca de una cuarta parte de la de vacuno. Bruselas planea recurrir la decisión y hay una nueva reunión prevista para enero.",
+    "revisar": "Si exportas carne de ave, miel o carne de vacuno de Brasil a la UE, no comprometas embarques hasta la reunión de enero; si compras en la UE, busca proveedores alternativos y pide garantías sobre el uso de antibióticos.",
+    "markets": [
+     "br",
+     "mercosur",
+     "eu",
+     "ue"
+    ],
+    "topics": [
+     "cambios"
+    ],
+    "cats": [
+     "carnes",
+     "miel"
+    ],
+    "fuente": [
+     "AFP vía Yahoo Noticias",
+     "https://es-us.noticias.yahoo.com/ue-mantiene-suspensi%C3%B3n-importaci%C3%B3n-carne-132849580.html"
+    ],
+    "en": {
+     "titulo": "EU: member states do not approve reopening imports of Brazilian poultry and honey; the suspension continues and another meeting is set for January",
+     "texto": "According to AFP (9 December), the European Commission proposed putting Brazil back on the list of countries authorised to export poultry and honey to the EU, but member states did not reach a qualified majority and several, including France, abstained. The suspension began in early September, when Brussels asked for guarantees against the abusive use of antibiotics in livestock. An audit of poultry and honey carried out between 24 August and 4 September gave satisfactory results. Brazilian beef imports have also been suspended since September, with a longer timeline for resuming them. In 2025 Brazil supplied about 29% of the poultry the EU imported and about a quarter of its beef. Brussels plans to appeal the decision and another meeting is planned for January.",
+     "revisar": "If you export Brazilian poultry, honey or beef to the EU, do not commit shipments until the January meeting; if you buy in the EU, look for alternative suppliers and ask for guarantees on antibiotic use."
+    }
+   },
    {
     "fecha": "2026-12-08",
     "titulo": "España: alerta de la AESAN por posible vidrio en 25 lotes de pipas, mezclas de frutos secos y cócteles de aperitivo de siete marcas",
